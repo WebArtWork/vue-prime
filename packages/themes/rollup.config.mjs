@@ -174,8 +174,9 @@ function addThemes() {
         path.resolve(__dirname, process.env.INPUT_DIR + 'presets'),
         (file) => file === 'index.js',
         (file, filePath, folderPath) => {
-            const searchFolder = '/' + process.env.INPUT_DIR;
-            const folderName = folderPath.substring(folderPath.indexOf(searchFolder) + searchFolder.length);
+            const searchFolder = '/' + process.env.INPUT_DIR.split(path.sep).join('/');
+            const normalizedFolderPath = folderPath.split(path.sep).join('/');
+            const folderName = normalizedFolderPath.substring(normalizedFolderPath.indexOf(searchFolder) + searchFolder.length);
             const input = process.env.INPUT_DIR + folderName + '/' + file;
             const output = process.env.OUTPUT_DIR + folderName.replace('presets/', '') + '/index';
 

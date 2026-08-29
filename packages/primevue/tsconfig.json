@@ -1,26 +1,41 @@
 {
     "compilerOptions": {
-        "target": "es5",
-        "lib": ["dom", "dom.iterable", "esnext"],
+        "target": "ES2022",
+        "lib": [
+            "DOM",
+            "DOM.Iterable",
+            "ESNext"
+        ],
         "allowJs": true,
         "skipLibCheck": false,
         "strict": true,
         "forceConsistentCasingInFileNames": true,
         "noEmit": true,
         "esModuleInterop": true,
-        "module": "esnext",
-        "moduleResolution": "node",
+        "module": "ESNext",
+        "moduleResolution": "bundler",
         "resolveJsonModule": true,
-        "isolatedModules": false,
+        "isolatedModules": true,
         "jsx": "preserve",
         "incremental": true,
-        "baseUrl": ".",
         "paths": {
-            "@wawjs/vue-prime/*": ["./src/*"],
-            "@wawjs/vue-prime-core/*": ["../../packages/core/src/*"],
-            "@wawjs/vue-prime-icons/*": ["../../packages/icons/src/*"]
+            "@wawjs/vue-prime/*": [
+                "./src/*"
+            ],
+            "@wawjs/vue-prime-core/*": [
+                "../../packages/core/src/*"
+            ],
+            "@wawjs/vue-prime-icons/*": [
+                "../../packages/icons/src/*"
+            ]
         }
     },
-    "include": ["**/*.ts", "src/*"],
-    "exclude": ["node_modules", "dist"]
+    "include": [
+        "**/*.ts",
+        "src/*"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist"
+    ]
 }

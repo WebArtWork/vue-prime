@@ -352,6 +352,6 @@
         "@wawjs/vue-prime-icons": "*"
     },
     "engines": {
-        "node": ">=12.11.0"
+        "node": ">=20"
     }
 }

@@ -103,6 +103,6 @@
         "@wawjs/vue-prime-core": "*"
     },
     "engines": {
-        "node": ">=12.11.0"
+        "node": ">=20"
     }
 }

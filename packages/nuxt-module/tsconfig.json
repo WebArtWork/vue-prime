@@ -1,13 +1,24 @@
 {
     "compilerOptions": {
-        "module": "es2022",
-        "moduleResolution": "Node",
-        "baseUrl": ".",
+        "module": "ESNext",
+        "moduleResolution": "bundler",
         "paths": {
-            "@wawjs/vue-prime/*": ["../../packages/primevue/src/*"],
-            "@wawjs/vue-prime-metadata/*": ["../../packages/metadata/src/*"],
-            "@wawjs/vue-prime-auto-import-resolver/*": ["../../packages/auto-import-resolver/src/*"]
-        }
+            "@wawjs/vue-prime/*": [
+                "../../packages/primevue/src/*"
+            ],
+            "@wawjs/vue-prime-metadata/*": [
+                "../../packages/metadata/src/*"
+            ],
+            "@wawjs/vue-prime-auto-import-resolver/*": [
+                "../../packages/auto-import-resolver/src/*"
+            ]
+        },
+        "strict": false,
+        "ignoreDeprecations": "6.0"
     },
-    "exclude": ["dist", "node_modules", "playground"]
+    "exclude": [
+        "dist",
+        "node_modules",
+        "playground"
+    ]
 }

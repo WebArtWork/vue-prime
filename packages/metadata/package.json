@@ -39,9 +39,10 @@
         "dev:link": "npm link"
     },
     "devDependencies": {
-        "tsup": "^8.1.0"
+        "tsup": "^8.5.1"
     },
     "engines": {
-        "node": ">=12.11.0"
-    }
+        "node": ">=20"
+    },
+    "type": "module"
 }

@@ -87,6 +87,6 @@
         "@wawjs/css-prime-themes": "^1.1.0"
     },
     "engines": {
-        "node": ">=12.11.0"
+        "node": ">=20"
     }
 }

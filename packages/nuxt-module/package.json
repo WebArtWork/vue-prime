@@ -43,13 +43,12 @@
         ]
     },
     "publishConfig": {
-        "main": "./dist/module.cjs",
-        "types": "./dist/types.d.ts",
+        "main": "./dist/module.mjs",
+        "types": "./dist/types.d.mts",
         "exports": {
             ".": {
-                "types": "./dist/types.d.ts",
-                "import": "./dist/module.mjs",
-                "require": "./dist/module.cjs"
+                "types": "./dist/types.d.mts",
+                "import": "./dist/module.mjs"
             }
         },
         "access": "public"
@@ -65,27 +64,27 @@
         "dev:link": "npm link"
     },
     "dependencies": {
-        "@nuxt/kit": "^3",
+        "@nuxt/kit": "^4.5.2",
         "@wawjs/css-prime-styled": "^1.1.0",
         "@wawjs/css-prime-utils": "^1.1.0",
         "@wawjs/vue-prime": "*",
         "@wawjs/vue-prime-auto-import-resolver": "*",
         "@wawjs/vue-prime-metadata": "*",
         "@wawjs/vue-prime-forms": "*",
-        "unplugin-vue-components": "28.4.1",
-        "pathe": "^1.1.2"
+        "unplugin-vue-components": "^32.1.0",
+        "pathe": "^2.0.3"
     },
     "devDependencies": {
         "@wawjs/css-prime-themes": "^1.1.0",
-        "@nuxt/devtools": "^2.1.0",
-        "@nuxt/module-builder": "^0.8.4",
-        "@nuxt/schema": "^3",
-        "@types/node": "latest",
-        "changelogen": "^0.6.0",
-        "nuxt": "3.15.4",
-        "vue-tsc": "~2.1.6"
+        "@nuxt/devtools": "^3.4.2",
+        "@nuxt/module-builder": "^1.0.3",
+        "@nuxt/schema": "^4.5.2",
+        "@types/node": "^26.4.0",
+        "changelogen": "^0.6.2",
+        "nuxt": "^4.5.2",
+        "vue-tsc": "^3.3.11"
     },
     "engines": {
-        "node": ">=12.11.0"
+        "node": ">=20"
     }
 }
