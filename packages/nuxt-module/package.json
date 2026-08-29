@@ -62,10 +62,7 @@
         "dev": "nuxi dev playground",
         "dev:build": "nuxi build playground",
         "dev:prepare": "nuxt-module-build build --stub && nuxt-module-build prepare && nuxi prepare playground",
-        "dev:link": "pnpm link --global && npm link",
-        "test": "vitest run",
-        "test:watch": "vitest watch",
-        "test:types": "vue-tsc --noEmit && cd playground && vue-tsc --noEmit"
+        "dev:link": "pnpm link --global && npm link"
     },
     "dependencies": {
         "@nuxt/kit": "^3",
@@ -81,14 +78,11 @@
     "devDependencies": {
         "@primeuix/themes": "catalog:",
         "@nuxt/devtools": "^2.1.0",
-        "@nuxt/eslint-config": "^1.1.0",
         "@nuxt/module-builder": "^0.8.4",
         "@nuxt/schema": "^3",
-        "@nuxt/test-utils": "^3",
         "@types/node": "latest",
         "changelogen": "^0.6.0",
         "nuxt": "catalog:app",
-        "vitest": "^3.0.7",
         "vue-tsc": "~2.1.6"
     },
     "engines": {
