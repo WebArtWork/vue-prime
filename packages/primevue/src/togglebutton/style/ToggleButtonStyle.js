@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/togglebutton';
+import { style } from '@wawjs/css-prime-styles/togglebutton';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

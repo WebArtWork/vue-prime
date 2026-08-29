@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/lara/treeselect';
+export { default } from '@wawjs/css-prime-themes/lara/treeselect';

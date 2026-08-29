@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/material/overlaybadge';
+export { default } from '@wawjs/css-prime-themes/material/overlaybadge';

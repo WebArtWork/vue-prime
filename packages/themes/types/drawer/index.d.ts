@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/drawer';
+export * from '@wawjs/css-prime-themes/types/drawer';

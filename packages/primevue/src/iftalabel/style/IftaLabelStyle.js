@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/iftalabel';
+import { style } from '@wawjs/css-prime-styles/iftalabel';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

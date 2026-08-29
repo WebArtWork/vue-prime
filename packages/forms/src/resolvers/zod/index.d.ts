@@ -1,1 +1,1 @@
-export * from '@primeuix/forms/resolvers/zod';
+export * from '@wawjs/css-prime-forms/resolvers/zod';

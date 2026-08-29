@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/toast';
+export * from '@wawjs/css-prime-themes/types/toast';

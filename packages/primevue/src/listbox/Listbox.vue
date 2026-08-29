@@ -131,9 +131,9 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { findSingle, focus, getFirstFocusableElement, isElement } from '@primeuix/utils/dom';
-import { equals, findLastIndex, isNotEmpty, isPrintableCharacter, resolveFieldData } from '@primeuix/utils/object';
+import { cn } from '@wawjs/css-prime-utils';
+import { findSingle, focus, getFirstFocusableElement, isElement } from '@wawjs/css-prime-utils/dom';
+import { equals, findLastIndex, isNotEmpty, isPrintableCharacter, resolveFieldData } from '@wawjs/css-prime-utils/object';
 import { FilterService } from '@primevue/core/api';
 import BlankIcon from '@primevue/icons/blank';
 import CheckIcon from '@primevue/icons/check';

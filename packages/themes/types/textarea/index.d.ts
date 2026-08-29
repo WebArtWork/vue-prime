@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/textarea';
+export * from '@wawjs/css-prime-themes/types/textarea';

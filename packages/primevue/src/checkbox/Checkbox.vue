@@ -31,8 +31,8 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { contains, equals } from '@primeuix/utils/object';
+import { cn } from '@wawjs/css-prime-utils';
+import { contains, equals } from '@wawjs/css-prime-utils/object';
 import CheckIcon from '@primevue/icons/check';
 import MinusIcon from '@primevue/icons/minus';
 import BaseCheckbox from './BaseCheckbox.vue';

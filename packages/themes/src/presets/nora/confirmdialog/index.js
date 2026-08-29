@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/nora/confirmdialog';
+export { default } from '@wawjs/css-prime-themes/nora/confirmdialog';

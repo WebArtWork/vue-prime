@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/megamenu';
+export * from '@wawjs/css-prime-themes/types/megamenu';

@@ -71,8 +71,8 @@
 </template>
 
 <script>
-import { addClass, find, findSingle, getAttribute, removeClass, setAttribute } from '@primeuix/utils/dom';
-import { localeComparator, sort } from '@primeuix/utils/object';
+import { addClass, find, findSingle, getAttribute, removeClass, setAttribute } from '@wawjs/css-prime-utils/dom';
+import { localeComparator, sort } from '@wawjs/css-prime-utils/object';
 import BaseComponent from '@primevue/core/basecomponent';
 import ChevronDownIcon from '@primevue/icons/chevrondown';
 import ChevronLeftIcon from '@primevue/icons/chevronleft';

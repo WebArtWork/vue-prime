@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/aura/dataview';
+export { default } from '@wawjs/css-prime-themes/aura/dataview';

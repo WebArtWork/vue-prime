@@ -100,7 +100,7 @@
 </template>
 
 <script>
-import { find, findSingle, getAttribute, getOuterHeight, getOuterWidth } from '@primeuix/utils';
+import { find, findSingle, getAttribute, getOuterHeight, getOuterWidth } from '@wawjs/css-prime-utils';
 import BaseComponent from '@primevue/core/basecomponent';
 import CheckIcon from '@primevue/icons/check';
 import ChevronDownIcon from '@primevue/icons/chevrondown';

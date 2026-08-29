@@ -58,8 +58,8 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { isFunction, resolveFieldData } from '@primeuix/utils/object';
+import { cn } from '@wawjs/css-prime-utils';
+import { isFunction, resolveFieldData } from '@wawjs/css-prime-utils/object';
 import SearchIcon from '@primevue/icons/search';
 import SpinnerIcon from '@primevue/icons/spinner';
 import IconField from 'primevue/iconfield';

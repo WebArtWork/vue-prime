@@ -166,8 +166,8 @@
 </template>
 
 <script>
-import { find, scrollInView, setAttribute } from '@primeuix/utils/dom';
-import { findIndexInList, isEmpty } from '@primeuix/utils/object';
+import { find, scrollInView, setAttribute } from '@wawjs/css-prime-utils/dom';
+import { findIndexInList, isEmpty } from '@wawjs/css-prime-utils/object';
 import AngleDoubleDownIcon from '@primevue/icons/angledoubledown';
 import AngleDoubleLeftIcon from '@primevue/icons/angledoubleleft';
 import AngleDoubleRightIcon from '@primevue/icons/angledoubleright';

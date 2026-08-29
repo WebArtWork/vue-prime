@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/knob';
+import { style } from '@wawjs/css-prime-styles/knob';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

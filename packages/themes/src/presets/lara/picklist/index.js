@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/lara/picklist';
+export { default } from '@wawjs/css-prime-themes/lara/picklist';

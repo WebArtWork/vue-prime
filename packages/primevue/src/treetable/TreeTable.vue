@@ -209,9 +209,9 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { addStyle, clearSelection, find, getAttribute, getIndex, getOffset, getOuterWidth, isRTL, setAttribute } from '@primeuix/utils/dom';
-import { localeComparator, resolveFieldData, sort } from '@primeuix/utils/object';
+import { cn } from '@wawjs/css-prime-utils';
+import { addStyle, clearSelection, find, getAttribute, getIndex, getOffset, getOuterWidth, isRTL, setAttribute } from '@wawjs/css-prime-utils/dom';
+import { localeComparator, resolveFieldData, sort } from '@wawjs/css-prime-utils/object';
 import { FilterService } from '@primevue/core/api';
 import { getVNodeProp, HelperSet } from '@primevue/core/utils';
 import SpinnerIcon from '@primevue/icons/spinner';

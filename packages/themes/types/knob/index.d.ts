@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/knob';
+export * from '@wawjs/css-prime-themes/types/knob';

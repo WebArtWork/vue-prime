@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/ripple';
+import { style } from '@wawjs/css-prime-styles/ripple';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

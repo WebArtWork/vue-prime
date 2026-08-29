@@ -23,7 +23,7 @@
 </template>
 
 <script>
-import { blockBodyScroll, unblockBodyScroll } from '@primeuix/utils/dom';
+import { blockBodyScroll, unblockBodyScroll } from '@wawjs/css-prime-utils/dom';
 
 export default {
     data() {

@@ -11,8 +11,8 @@
 </template>
 
 <script>
-import { getWindowScrollTop } from '@primeuix/utils/dom';
-import { ZIndex } from '@primeuix/utils/zindex';
+import { getWindowScrollTop } from '@wawjs/css-prime-utils/dom';
+import { ZIndex } from '@wawjs/css-prime-utils/zindex';
 import ChevronUpIcon from '@primevue/icons/chevronup';
 import Button from 'primevue/button';
 import BaseScrollTop from './BaseScrollTop.vue';

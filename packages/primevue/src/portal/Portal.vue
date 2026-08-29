@@ -10,7 +10,7 @@
 </template>
 
 <script>
-import { isClient } from '@primeuix/utils/dom';
+import { isClient } from '@wawjs/css-prime-utils/dom';
 
 export default {
     name: 'Portal',

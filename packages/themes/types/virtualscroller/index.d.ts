@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/virtualscroller';
+export * from '@wawjs/css-prime-themes/types/virtualscroller';

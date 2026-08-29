@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/tabmenu';
+export * from '@wawjs/css-prime-themes/types/tabmenu';

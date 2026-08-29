@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/aura/galleria';
+export { default } from '@wawjs/css-prime-themes/aura/galleria';

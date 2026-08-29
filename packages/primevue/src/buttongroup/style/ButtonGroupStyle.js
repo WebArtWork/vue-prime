@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/buttongroup';
+import { style } from '@wawjs/css-prime-styles/buttongroup';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/material/panelmenu';
+export { default } from '@wawjs/css-prime-themes/material/panelmenu';

@@ -38,7 +38,7 @@
 </template>
 
 <script>
-import { usePreset } from '@primeuix/themes';
+import { usePreset } from '@wawjs/css-prime-themes';
 
 export default {
     inject: ['designerService'],

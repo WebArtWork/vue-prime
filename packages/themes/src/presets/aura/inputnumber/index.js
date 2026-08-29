@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/aura/inputnumber';
+export { default } from '@wawjs/css-prime-themes/aura/inputnumber';

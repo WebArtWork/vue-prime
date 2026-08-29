@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/panelmenu';
+import { style } from '@wawjs/css-prime-styles/panelmenu';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

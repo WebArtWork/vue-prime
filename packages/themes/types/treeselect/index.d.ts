@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/treeselect';
+export * from '@wawjs/css-prime-themes/types/treeselect';

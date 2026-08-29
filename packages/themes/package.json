@@ -83,8 +83,8 @@
         "dev:link": "npm link"
     },
     "dependencies": {
-        "@primeuix/styled": "^0.7.4",
-        "@primeuix/themes": "^2.0.3"
+        "@wawjs/css-prime-styled": "^1.1.0",
+        "@wawjs/css-prime-themes": "^1.1.0"
     },
     "engines": {
         "node": ">=12.11.0"

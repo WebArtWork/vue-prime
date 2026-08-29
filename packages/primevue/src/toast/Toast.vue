@@ -26,10 +26,10 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { setAttribute } from '@primeuix/utils/dom';
-import { isEmpty } from '@primeuix/utils/object';
-import { ZIndex } from '@primeuix/utils/zindex';
+import { cn } from '@wawjs/css-prime-utils';
+import { setAttribute } from '@wawjs/css-prime-utils/dom';
+import { isEmpty } from '@wawjs/css-prime-utils/object';
+import { ZIndex } from '@wawjs/css-prime-utils/zindex';
 import Portal from 'primevue/portal';
 import ToastEventBus from 'primevue/toasteventbus';
 import BaseToast from './BaseToast.vue';

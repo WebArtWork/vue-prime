@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/splitter';
+export * from '@wawjs/css-prime-themes/types/splitter';

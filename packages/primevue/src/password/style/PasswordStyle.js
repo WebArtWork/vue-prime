@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/password';
+import { style } from '@wawjs/css-prime-styles/password';
 import BaseStyle from '@primevue/core/base/style';
 
 const inlineStyles = {

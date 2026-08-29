@@ -41,7 +41,7 @@
     },
     "dependencies": {
         "@docsearch/js": "^3",
-        "@primeuix/themes": "^2.0.3",
+        "@wawjs/css-prime-themes": "^1.1.0",
         "@primevue/core": "*",
         "@primevue/forms": "*",
         "@primevue/nuxt-module": "*",

@@ -1,1 +1,1 @@
-export * from '@primeuix/forms/resolvers/yup';
+export * from '@wawjs/css-prime-forms/resolvers/yup';

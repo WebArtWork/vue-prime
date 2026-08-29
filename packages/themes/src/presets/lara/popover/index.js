@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/lara/popover';
+export { default } from '@wawjs/css-prime-themes/lara/popover';

@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/toast';
+import { style } from '@wawjs/css-prime-styles/toast';
 import BaseStyle from '@primevue/core/base/style';
 
 // Position

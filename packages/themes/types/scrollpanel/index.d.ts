@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/scrollpanel';
+export * from '@wawjs/css-prime-themes/types/scrollpanel';

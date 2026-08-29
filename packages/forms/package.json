@@ -52,8 +52,8 @@
         "dev:link": "npm link"
     },
     "dependencies": {
-        "@primeuix/utils": "^0.6.2",
-        "@primeuix/forms": "^0.1.0",
+        "@wawjs/css-prime-utils": "^1.1.0",
+        "@wawjs/css-prime-forms": "^1.1.0",
         "@primevue/core": "*"
     },
     "engines": {

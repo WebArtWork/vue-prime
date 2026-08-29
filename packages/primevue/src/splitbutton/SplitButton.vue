@@ -63,7 +63,7 @@
 </template>
 
 <script>
-import { isEmpty } from '@primeuix/utils/object';
+import { isEmpty } from '@wawjs/css-prime-utils/object';
 import ChevronDownIcon from '@primevue/icons/chevrondown';
 import Button from 'primevue/button';
 import TieredMenu from 'primevue/tieredmenu';

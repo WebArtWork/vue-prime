@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/treeselect';
+import { style } from '@wawjs/css-prime-styles/treeselect';
 import BaseStyle from '@primevue/core/base/style';
 
 const inlineStyles = {

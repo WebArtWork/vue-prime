@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/iconfield';
+import { style } from '@wawjs/css-prime-styles/iconfield';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

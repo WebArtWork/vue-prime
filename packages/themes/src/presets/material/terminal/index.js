@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/material/terminal';
+export { default } from '@wawjs/css-prime-themes/material/terminal';

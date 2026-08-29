@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/checkboxgroup';
+import { style } from '@wawjs/css-prime-styles/checkboxgroup';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

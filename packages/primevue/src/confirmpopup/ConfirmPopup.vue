@@ -58,9 +58,9 @@
 </template>
 
 <script>
-import { $dt } from '@primeuix/styled';
-import { absolutePosition, addClass, focus, getOffset, isTouchDevice } from '@primeuix/utils/dom';
-import { ZIndex } from '@primeuix/utils/zindex';
+import { $dt } from '@wawjs/css-prime-styled';
+import { absolutePosition, addClass, focus, getOffset, isTouchDevice } from '@wawjs/css-prime-utils/dom';
+import { ZIndex } from '@wawjs/css-prime-utils/zindex';
 import { ConnectedOverlayScrollHandler } from '@primevue/core/utils';
 import Button from 'primevue/button';
 import ConfirmationEventBus from 'primevue/confirmationeventbus';

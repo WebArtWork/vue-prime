@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/fileupload';
+export * from '@wawjs/css-prime-themes/types/fileupload';

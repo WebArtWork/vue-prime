@@ -7,8 +7,8 @@
 </template>
 
 <script>
-import { $dt } from '@primeuix/styled';
-import { setCSSProperty } from '@primeuix/utils/dom';
+import { $dt } from '@wawjs/css-prime-styled';
+import { setCSSProperty } from '@wawjs/css-prime-utils/dom';
 import BaseImageCompare from './BaseImageCompare.vue';
 
 export default {

@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/editor';
+export * from '@wawjs/css-prime-themes/types/editor';

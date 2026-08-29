@@ -5,7 +5,7 @@
 </template>
 
 <script setup>
-import { isNotEmpty } from '@primeuix/utils';
+import { isNotEmpty } from '@wawjs/css-prime-utils';
 import { computed, inject } from 'vue';
 
 const props = defineProps({

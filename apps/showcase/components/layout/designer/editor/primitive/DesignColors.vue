@@ -20,7 +20,7 @@
 </template>
 
 <script>
-import { palette } from '@primeuix/themes';
+import { palette } from '@wawjs/css-prime-themes';
 
 export default {
     inject: ['designerService'],

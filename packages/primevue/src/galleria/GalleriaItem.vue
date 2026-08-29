@@ -36,7 +36,7 @@
 </template>
 
 <script>
-import { find, findSingle, getAttribute } from '@primeuix/utils/dom';
+import { find, findSingle, getAttribute } from '@wawjs/css-prime-utils/dom';
 import BaseComponent from '@primevue/core/basecomponent';
 import ChevronLeftIcon from '@primevue/icons/chevronleft';
 import ChevronRightIcon from '@primevue/icons/chevronright';

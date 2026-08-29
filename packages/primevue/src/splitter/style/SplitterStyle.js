@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/splitter';
+import { style } from '@wawjs/css-prime-styles/splitter';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

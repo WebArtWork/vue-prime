@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/timeline';
+export * from '@wawjs/css-prime-themes/types/timeline';

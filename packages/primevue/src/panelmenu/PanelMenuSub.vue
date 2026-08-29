@@ -74,7 +74,7 @@
 </template>
 
 <script>
-import { isNotEmpty, resolve } from '@primeuix/utils/object';
+import { isNotEmpty, resolve } from '@wawjs/css-prime-utils/object';
 import BaseComponent from '@primevue/core/basecomponent';
 import ChevronDownIcon from '@primevue/icons/chevrondown';
 import ChevronRightIcon from '@primevue/icons/chevronright';

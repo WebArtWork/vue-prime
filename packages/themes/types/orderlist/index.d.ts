@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/orderlist';
+export * from '@wawjs/css-prime-themes/types/orderlist';

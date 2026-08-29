@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/carousel';
+import { style } from '@wawjs/css-prime-styles/carousel';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

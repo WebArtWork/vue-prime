@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/material/iftalabel';
+export { default } from '@wawjs/css-prime-themes/material/iftalabel';

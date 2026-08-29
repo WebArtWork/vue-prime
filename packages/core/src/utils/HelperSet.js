@@ -1,4 +1,4 @@
-import { isNotEmpty } from '@primeuix/utils/object';
+import { isNotEmpty } from '@wawjs/css-prime-utils/object';
 
 export default class {
     helpers;

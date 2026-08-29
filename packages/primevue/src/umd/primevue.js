@@ -8,7 +8,7 @@ export { default as BaseIcon } from '@primevue/icons/baseicon';
 export { default as BaseIconStyle } from '@primevue/icons/baseicon/style';
 
 // Themes
-export * from '@primeuix/styled';
+export * from '@wawjs/css-prime-styled';
 
 // Utils
 export * from '../utils/Utils.js';

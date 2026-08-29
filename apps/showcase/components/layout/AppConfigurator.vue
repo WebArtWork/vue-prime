@@ -53,11 +53,11 @@
 
 <script>
 import EventBus from '@/app/AppEventBus';
-import { $t, updatePreset, updateSurfacePalette } from '@primeuix/themes';
-import Aura from '@primeuix/themes/aura';
-import Lara from '@primeuix/themes/lara';
-import Material from '@primeuix/themes/material';
-import Nora from '@primeuix/themes/nora';
+import { $t, updatePreset, updateSurfacePalette } from '@wawjs/css-prime-themes';
+import Aura from '@wawjs/css-prime-themes/aura';
+import Lara from '@wawjs/css-prime-themes/lara';
+import Material from '@wawjs/css-prime-themes/material';
+import Nora from '@wawjs/css-prime-themes/nora';
 
 const presets = {
     Aura,

@@ -55,8 +55,8 @@
 </template>
 
 <script>
-import { find, findSingle } from '@primeuix/utils/dom';
-import { resolve } from '@primeuix/utils/object';
+import { find, findSingle } from '@wawjs/css-prime-utils/dom';
+import { resolve } from '@wawjs/css-prime-utils/object';
 import BaseComponent from '@primevue/core/basecomponent';
 import Ripple from 'primevue/ripple';
 import Tooltip from 'primevue/tooltip';

@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/lara/selectbutton';
+export { default } from '@wawjs/css-prime-themes/lara/selectbutton';

@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/iconfield';
+export * from '@wawjs/css-prime-themes/types/iconfield';

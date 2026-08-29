@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/nora/dialog';
+export { default } from '@wawjs/css-prime-themes/nora/dialog';

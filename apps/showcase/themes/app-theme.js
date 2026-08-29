@@ -1,8 +1,8 @@
 // @ts-ignore
-import '@primeuix/styles'; // When styles change, the app will hot reload.
+import '@wawjs/css-prime-styles'; // When styles change, the app will hot reload.
 
-import { definePreset } from '@primeuix/themes';
-import Aura from '@primeuix/themes/aura';
+import { definePreset } from '@wawjs/css-prime-themes';
+import Aura from '@wawjs/css-prime-themes/aura';
 
 export const NoirPreset = definePreset(Aura, {
     semantic: {

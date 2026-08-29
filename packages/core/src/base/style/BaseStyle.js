@@ -1,6 +1,6 @@
-import { css as Css, Theme, dt } from '@primeuix/styled';
-import { style } from '@primeuix/styles/base';
-import { isNotEmpty, minifyCSS, resolve } from '@primeuix/utils/object';
+import { css as Css, Theme, dt } from '@wawjs/css-prime-styled';
+import { style } from '@wawjs/css-prime-styles/base';
+import { isNotEmpty, minifyCSS, resolve } from '@wawjs/css-prime-utils/object';
 import { useStyle } from '@primevue/core/usestyle';
 
 const css = ({ dt }) => `

@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/galleria';
+export * from '@wawjs/css-prime-themes/types/galleria';

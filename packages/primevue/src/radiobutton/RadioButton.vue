@@ -26,8 +26,8 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { equals } from '@primeuix/utils/object';
+import { cn } from '@wawjs/css-prime-utils';
+import { equals } from '@wawjs/css-prime-utils/object';
 import BaseRadioButton from './BaseRadioButton.vue';
 
 export default {

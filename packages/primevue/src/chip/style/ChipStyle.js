@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/chip';
+import { style } from '@wawjs/css-prime-styles/chip';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

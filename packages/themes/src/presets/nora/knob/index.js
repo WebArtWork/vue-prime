@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/nora/knob';
+export { default } from '@wawjs/css-prime-themes/nora/knob';

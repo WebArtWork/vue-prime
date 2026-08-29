@@ -1,4 +1,4 @@
-import { isClient } from '@primeuix/utils/dom';
+import { isClient } from '@wawjs/css-prime-utils/dom';
 
 const CodeHighlight = {
     mounted(el, binding) {

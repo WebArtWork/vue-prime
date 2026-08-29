@@ -60,8 +60,8 @@
 </template>
 
 <script>
-import { addClass, focus, isAttributeEquals } from '@primeuix/utils/dom';
-import { ZIndex } from '@primeuix/utils/zindex';
+import { addClass, focus, isAttributeEquals } from '@wawjs/css-prime-utils/dom';
+import { ZIndex } from '@wawjs/css-prime-utils/zindex';
 import EyeIcon from '@primevue/icons/eye';
 import RefreshIcon from '@primevue/icons/refresh';
 import SearchMinusIcon from '@primevue/icons/searchminus';

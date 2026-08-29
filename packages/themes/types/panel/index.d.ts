@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/panel';
+export * from '@wawjs/css-prime-themes/types/panel';

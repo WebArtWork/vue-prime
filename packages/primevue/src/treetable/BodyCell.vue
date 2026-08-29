@@ -41,8 +41,8 @@
 </template>
 
 <script>
-import { getNextElementSibling, getOuterWidth, getPreviousElementSibling } from '@primeuix/utils/dom';
-import { resolveFieldData } from '@primeuix/utils/object';
+import { getNextElementSibling, getOuterWidth, getPreviousElementSibling } from '@wawjs/css-prime-utils/dom';
+import { resolveFieldData } from '@wawjs/css-prime-utils/object';
 import BaseComponent from '@primevue/core/basecomponent';
 import { getVNodeProp } from '@primevue/core/utils';
 import CheckIcon from '@primevue/icons/check';

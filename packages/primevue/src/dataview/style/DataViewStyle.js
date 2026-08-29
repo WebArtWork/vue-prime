@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/dataview';
+import { style } from '@wawjs/css-prime-styles/dataview';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

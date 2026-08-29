@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/radiobutton';
+import { style } from '@wawjs/css-prime-styles/radiobutton';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

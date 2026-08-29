@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/image';
+import { style } from '@wawjs/css-prime-styles/image';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

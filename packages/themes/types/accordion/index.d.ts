@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/accordion';
+export * from '@wawjs/css-prime-themes/types/accordion';

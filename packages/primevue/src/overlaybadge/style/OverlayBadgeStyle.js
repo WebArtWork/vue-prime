@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/overlaybadge';
+import { style } from '@wawjs/css-prime-styles/overlaybadge';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

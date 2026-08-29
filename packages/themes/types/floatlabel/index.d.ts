@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/floatlabel';
+export * from '@wawjs/css-prime-themes/types/floatlabel';

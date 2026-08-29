@@ -1,1 +1,1 @@
-export * from '@primeuix/forms/resolvers/valibot';
+export * from '@wawjs/css-prime-forms/resolvers/valibot';

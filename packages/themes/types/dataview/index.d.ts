@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/dataview';
+export * from '@wawjs/css-prime-themes/types/dataview';

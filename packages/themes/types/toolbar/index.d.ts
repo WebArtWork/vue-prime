@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/toolbar';
+export * from '@wawjs/css-prime-themes/types/toolbar';

@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/colorpicker';
+export * from '@wawjs/css-prime-themes/types/colorpicker';

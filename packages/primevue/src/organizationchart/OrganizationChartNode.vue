@@ -52,7 +52,7 @@
 </template>
 
 <script>
-import { isAttributeEquals } from '@primeuix/utils/dom';
+import { isAttributeEquals } from '@wawjs/css-prime-utils/dom';
 import BaseComponent from '@primevue/core/basecomponent';
 import ChevronDownIcon from '@primevue/icons/chevrondown';
 import ChevronUpIcon from '@primevue/icons/chevronup';

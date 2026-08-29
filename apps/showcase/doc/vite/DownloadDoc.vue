@@ -12,13 +12,13 @@ export default {
             code: {
                 basic: `
 # Using npm
-npm install primevue @primeuix/themes
+npm install primevue @wawjs/css-prime-themes
 
 # Using yarn
-yarn add primevue @primeuix/themes
+yarn add primevue @wawjs/css-prime-themes
 
 # Using pnpm
-pnpm add primevue @primeuix/themes
+pnpm add primevue @wawjs/css-prime-themes
 `
             }
         };

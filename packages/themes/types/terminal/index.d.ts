@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/terminal';
+export * from '@wawjs/css-prime-themes/types/terminal';

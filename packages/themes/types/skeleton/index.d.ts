@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/skeleton';
+export * from '@wawjs/css-prime-themes/types/skeleton';

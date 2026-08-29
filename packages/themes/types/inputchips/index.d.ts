@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/inputchips';
+export * from '@wawjs/css-prime-themes/types/inputchips';

@@ -99,7 +99,7 @@
         "dev:link": "npm link"
     },
     "dependencies": {
-        "@primeuix/utils": "^0.6.2",
+        "@wawjs/css-prime-utils": "^1.1.0",
         "@primevue/core": "*"
     },
     "engines": {

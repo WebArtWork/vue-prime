@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/lara/base';
+export { default } from '@wawjs/css-prime-themes/lara/base';

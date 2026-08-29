@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/inputgroup';
+export * from '@wawjs/css-prime-themes/types/inputgroup';

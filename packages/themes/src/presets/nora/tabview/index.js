@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/nora/tabview';
+export { default } from '@wawjs/css-prime-themes/nora/tabview';

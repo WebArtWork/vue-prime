@@ -44,7 +44,7 @@
 </template>
 
 <script>
-import { findSingle, getHeight, getWidth, isVisible } from '@primeuix/utils/dom';
+import { findSingle, getHeight, getWidth, isVisible } from '@wawjs/css-prime-utils/dom';
 import SpinnerIcon from '@primevue/icons/spinner';
 import BaseVirtualScroller from './BaseVirtualScroller.vue';
 

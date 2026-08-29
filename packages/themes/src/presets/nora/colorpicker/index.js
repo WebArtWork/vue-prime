@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/nora/colorpicker';
+export { default } from '@wawjs/css-prime-themes/nora/colorpicker';

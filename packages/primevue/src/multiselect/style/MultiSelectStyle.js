@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/multiselect';
+import { style } from '@wawjs/css-prime-styles/multiselect';
 import BaseStyle from '@primevue/core/base/style';
 
 const inlineStyles = {

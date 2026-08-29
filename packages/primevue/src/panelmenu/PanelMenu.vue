@@ -55,8 +55,8 @@
 </template>
 
 <script>
-import { findSingle, focus, getAttribute } from '@primeuix/utils/dom';
-import { equals, isNotEmpty, resolve } from '@primeuix/utils/object';
+import { findSingle, focus, getAttribute } from '@wawjs/css-prime-utils/dom';
+import { equals, isNotEmpty, resolve } from '@wawjs/css-prime-utils/object';
 import ChevronDownIcon from '@primevue/icons/chevrondown';
 import ChevronRightIcon from '@primevue/icons/chevronright';
 import { mergeProps } from 'vue';

@@ -10,7 +10,7 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
+import { cn } from '@wawjs/css-prime-utils';
 import BaseProgressBar from './BaseProgressBar.vue';
 
 export default {

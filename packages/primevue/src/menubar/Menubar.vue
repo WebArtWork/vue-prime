@@ -57,9 +57,9 @@
 </template>
 
 <script>
-import { findSingle, focus, isTouchDevice } from '@primeuix/utils/dom';
-import { findLastIndex, isEmpty, isNotEmpty, isPrintableCharacter, resolve } from '@primeuix/utils/object';
-import { ZIndex } from '@primeuix/utils/zindex';
+import { findSingle, focus, isTouchDevice } from '@wawjs/css-prime-utils/dom';
+import { findLastIndex, isEmpty, isNotEmpty, isPrintableCharacter, resolve } from '@wawjs/css-prime-utils/object';
+import { ZIndex } from '@wawjs/css-prime-utils/zindex';
 import BarsIcon from '@primevue/icons/bars';
 import BaseMenubar from './BaseMenubar.vue';
 import MenubarSub from './MenubarSub.vue';

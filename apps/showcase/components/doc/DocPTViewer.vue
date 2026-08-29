@@ -23,7 +23,7 @@
 </template>
 
 <script>
-import { addClass, find, removeClass } from '@primeuix/utils/dom';
+import { addClass, find, removeClass } from '@wawjs/css-prime-utils/dom';
 import { defaultOptions } from '@primevue/core/config';
 
 export default {

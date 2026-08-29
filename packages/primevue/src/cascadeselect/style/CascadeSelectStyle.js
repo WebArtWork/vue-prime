@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/cascadeselect';
+import { style } from '@wawjs/css-prime-styles/cascadeselect';
 import BaseStyle from '@primevue/core/base/style';
 
 const inlineStyles = {

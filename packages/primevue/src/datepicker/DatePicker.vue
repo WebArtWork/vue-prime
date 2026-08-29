@@ -566,10 +566,10 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { absolutePosition, addStyle, find, findSingle, getAttribute, getFocusableElements, getIndex, getOuterWidth, isTouchDevice, relativePosition, setAttribute } from '@primeuix/utils/dom';
-import { isDate, isEmpty, isNotEmpty, localeComparator } from '@primeuix/utils/object';
-import { ZIndex } from '@primeuix/utils/zindex';
+import { cn } from '@wawjs/css-prime-utils';
+import { absolutePosition, addStyle, find, findSingle, getAttribute, getFocusableElements, getIndex, getOuterWidth, isTouchDevice, relativePosition, setAttribute } from '@wawjs/css-prime-utils/dom';
+import { isDate, isEmpty, isNotEmpty, localeComparator } from '@wawjs/css-prime-utils/object';
+import { ZIndex } from '@wawjs/css-prime-utils/zindex';
 import { ConnectedOverlayScrollHandler } from '@primevue/core/utils';
 import CalendarIcon from '@primevue/icons/calendar';
 import ChevronDownIcon from '@primevue/icons/chevrondown';

@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/inputnumber';
+export * from '@wawjs/css-prime-themes/types/inputnumber';

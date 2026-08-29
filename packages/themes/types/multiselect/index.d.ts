@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/multiselect';
+export * from '@wawjs/css-prime-themes/types/multiselect';

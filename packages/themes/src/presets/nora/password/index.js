@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/nora/password';
+export { default } from '@wawjs/css-prime-themes/nora/password';

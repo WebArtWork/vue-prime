@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/listbox';
+import { style } from '@wawjs/css-prime-styles/listbox';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/treetable';
+export * from '@wawjs/css-prime-themes/types/treetable';

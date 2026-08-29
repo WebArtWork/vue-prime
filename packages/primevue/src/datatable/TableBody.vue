@@ -70,9 +70,9 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { getOuterHeight } from '@primeuix/utils/dom';
-import { resolveFieldData } from '@primeuix/utils/object';
+import { cn } from '@wawjs/css-prime-utils';
+import { getOuterHeight } from '@wawjs/css-prime-utils/dom';
+import { resolveFieldData } from '@wawjs/css-prime-utils/object';
 import BaseComponent from '@primevue/core/basecomponent';
 import BodyRow from './BodyRow.vue';
 

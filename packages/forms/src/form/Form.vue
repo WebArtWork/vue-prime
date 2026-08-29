@@ -5,7 +5,7 @@
 </template>
 
 <script>
-import { omit } from '@primeuix/utils';
+import { omit } from '@wawjs/css-prime-utils';
 import { useForm } from '@primevue/forms/useform';
 import { ref } from 'vue';
 import BaseForm from './BaseForm.vue';

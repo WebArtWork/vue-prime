@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/tag';
+export * from '@wawjs/css-prime-themes/types/tag';

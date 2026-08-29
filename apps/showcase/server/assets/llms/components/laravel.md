@@ -5,7 +5,7 @@
 PrimeVue is available for download on npm registry .
 
 ```vue
-# Using npm npm install primevue @primeuix/themes # Using yarn yarn add primevue @primeuix/themes # Using pnpm pnpm add primevue @primeuix/themes
+# Using npm npm install primevue @wawjs/css-prime-themes # Using yarn yarn add primevue @wawjs/css-prime-themes # Using pnpm pnpm add primevue @wawjs/css-prime-themes
 ```
 
 ## Examples

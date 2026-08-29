@@ -5,7 +5,7 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
+import { cn } from '@wawjs/css-prime-utils';
 import BaseBadge from './BaseBadge.vue';
 
 export default {

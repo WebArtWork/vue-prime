@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/password';
+export * from '@wawjs/css-prime-themes/types/password';

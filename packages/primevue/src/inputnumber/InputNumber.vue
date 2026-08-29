@@ -90,9 +90,9 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { clearSelection, getSelection } from '@primeuix/utils/dom';
-import { isEmpty, isNotEmpty } from '@primeuix/utils/object';
+import { cn } from '@wawjs/css-prime-utils';
+import { clearSelection, getSelection } from '@wawjs/css-prime-utils/dom';
+import { isEmpty, isNotEmpty } from '@wawjs/css-prime-utils/object';
 import AngleDownIcon from '@primevue/icons/angledown';
 import AngleUpIcon from '@primevue/icons/angleup';
 import TimesIcon from '@primevue/icons/times';

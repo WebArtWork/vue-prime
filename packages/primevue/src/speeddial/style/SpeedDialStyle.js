@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/speeddial';
+import { style } from '@wawjs/css-prime-styles/speeddial';
 import BaseStyle from '@primevue/core/base/style';
 
 /* Direction */

@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/confirmdialog';
+import { style } from '@wawjs/css-prime-styles/confirmdialog';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

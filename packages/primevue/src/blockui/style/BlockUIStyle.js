@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/blockui';
+import { style } from '@wawjs/css-prime-styles/blockui';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

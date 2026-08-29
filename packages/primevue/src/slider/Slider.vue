@@ -68,8 +68,8 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { getAttribute, getWindowScrollLeft, getWindowScrollTop, isRTL } from '@primeuix/utils/dom';
+import { cn } from '@wawjs/css-prime-utils';
+import { getAttribute, getWindowScrollLeft, getWindowScrollTop, isRTL } from '@wawjs/css-prime-utils/dom';
 import BaseSlider from './BaseSlider.vue';
 
 export default {

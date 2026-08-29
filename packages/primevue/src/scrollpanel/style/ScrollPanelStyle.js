@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/scrollpanel';
+import { style } from '@wawjs/css-prime-styles/scrollpanel';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

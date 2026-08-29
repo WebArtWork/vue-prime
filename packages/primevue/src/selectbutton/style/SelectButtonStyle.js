@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/selectbutton';
+import { style } from '@wawjs/css-prime-styles/selectbutton';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

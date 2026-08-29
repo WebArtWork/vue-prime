@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/confirmdialog';
+export * from '@wawjs/css-prime-themes/types/confirmdialog';

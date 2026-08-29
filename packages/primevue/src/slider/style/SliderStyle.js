@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/slider';
+import { style } from '@wawjs/css-prime-styles/slider';
 import BaseStyle from '@primevue/core/base/style';
 
 const inlineStyles = {

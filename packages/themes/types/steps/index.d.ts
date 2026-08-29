@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/steps';
+export * from '@wawjs/css-prime-themes/types/steps';

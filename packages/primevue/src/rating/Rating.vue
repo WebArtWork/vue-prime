@@ -29,8 +29,8 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { focus, getFirstFocusableElement } from '@primeuix/utils/dom';
+import { cn } from '@wawjs/css-prime-utils';
+import { focus, getFirstFocusableElement } from '@wawjs/css-prime-utils/dom';
 import BanIcon from '@primevue/icons/ban';
 import StarIcon from '@primevue/icons/star';
 import StarFillIcon from '@primevue/icons/starfill';

@@ -1,4 +1,4 @@
-import { getScrollableParents } from '@primeuix/utils/dom';
+import { getScrollableParents } from '@wawjs/css-prime-utils/dom';
 
 export default class ConnectedOverlayScrollHandler {
     constructor(element, listener = () => {}) {

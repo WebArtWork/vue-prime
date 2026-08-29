@@ -1,4 +1,4 @@
-export * from '@primeuix/utils';
+export * from '@wawjs/css-prime-utils';
 
 export declare class ConnectedOverlayScrollHandler {
     constructor(element: any, listener?: () => void);
@@ -17,7 +17,7 @@ export declare class HelperSet {
 }
 
 /**
- * @deprecated since v4.3.0. Use `uuid` from @primeuix/utils instead.
+ * @deprecated since v4.3.0. Use `uuid` from @wawjs/css-prime-utils instead.
  * @param {string} prefix
  * @return {string}
  */

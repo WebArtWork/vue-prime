@@ -91,7 +91,7 @@
 </template>
 
 <script>
-import { findSingle, focus, getAttribute, getOffset, getWidth } from '@primeuix/utils/dom';
+import { findSingle, focus, getAttribute, getOffset, getWidth } from '@wawjs/css-prime-utils/dom';
 import ChevronLeftIcon from '@primevue/icons/chevronleft';
 import ChevronRightIcon from '@primevue/icons/chevronright';
 import Ripple from 'primevue/ripple';

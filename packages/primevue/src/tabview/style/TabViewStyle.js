@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/tabview';
+import { style } from '@wawjs/css-prime-styles/tabview';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

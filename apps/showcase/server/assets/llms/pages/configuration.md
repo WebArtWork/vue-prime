@@ -47,7 +47,7 @@ import { createApp } from "vue"; import PrimeVue from "primevue/config"; const a
 Style mode offers theming based on a design token based architecture. See the styled mode documentation for details such as building your own theme.
 
 ```vue
-import PrimeVue from 'primevue/config'; import Aura from '@primeuix/themes/aura'; const app = createApp(App); app.use(PrimeVue, { theme: { preset: Aura, options: { prefix: 'p', darkModeSelector: 'system', cssLayer: false } } });
+import PrimeVue from 'primevue/config'; import Aura from '@wawjs/css-prime-themes/aura'; const app = createApp(App); app.use(PrimeVue, { theme: { preset: Aura, options: { prefix: 'p', darkModeSelector: 'system', cssLayer: false } } });
 ```
 
 ## Unstyled

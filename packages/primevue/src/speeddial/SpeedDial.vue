@@ -67,8 +67,8 @@
 </template>
 
 <script>
-import { $dt } from '@primeuix/styled';
-import { find, findSingle, focus } from '@primeuix/utils/dom';
+import { $dt } from '@wawjs/css-prime-styled';
+import { find, findSingle, focus } from '@wawjs/css-prime-utils/dom';
 import PlusIcon from '@primevue/icons/plus';
 import Button from 'primevue/button';
 import Ripple from 'primevue/ripple';

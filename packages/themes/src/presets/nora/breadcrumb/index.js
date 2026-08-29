@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/nora/breadcrumb';
+export { default } from '@wawjs/css-prime-themes/nora/breadcrumb';

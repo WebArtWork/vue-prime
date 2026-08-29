@@ -29,7 +29,7 @@
 </template>
 
 <script>
-import { isTouchDevice } from '@primeuix/utils/dom';
+import { isTouchDevice } from '@wawjs/css-prime-utils/dom';
 import InputText from 'primevue/inputtext';
 import BaseInputOtp from './BaseInputOtp.vue';
 

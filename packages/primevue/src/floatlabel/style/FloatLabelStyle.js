@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/floatlabel';
+import { style } from '@wawjs/css-prime-styles/floatlabel';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

@@ -16,8 +16,8 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { isEmpty } from '@primeuix/utils/object';
+import { cn } from '@wawjs/css-prime-utils';
+import { isEmpty } from '@wawjs/css-prime-utils/object';
 import SpinnerIcon from '@primevue/icons/spinner';
 import Badge from 'primevue/badge';
 import Ripple from 'primevue/ripple';

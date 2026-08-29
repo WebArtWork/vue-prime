@@ -1,1 +1,1 @@
-export * from '@primeuix/forms/resolvers/superstruct';
+export * from '@wawjs/css-prime-forms/resolvers/superstruct';

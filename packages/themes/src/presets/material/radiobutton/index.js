@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/material/radiobutton';
+export { default } from '@wawjs/css-prime-themes/material/radiobutton';

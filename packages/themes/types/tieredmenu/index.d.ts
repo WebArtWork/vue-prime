@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/tieredmenu';
+export * from '@wawjs/css-prime-themes/types/tieredmenu';

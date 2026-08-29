@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/selectbutton';
+export * from '@wawjs/css-prime-themes/types/selectbutton';

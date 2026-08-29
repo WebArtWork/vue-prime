@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/accordion';
+import { style } from '@wawjs/css-prime-styles/accordion';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

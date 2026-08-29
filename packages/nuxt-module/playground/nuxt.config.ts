@@ -1,4 +1,4 @@
-import Aura from '@primeuix/themes/aura';
+import Aura from '@wawjs/css-prime-themes/aura';
 import { defineNuxtConfig } from 'nuxt/config';
 
 export default defineNuxtConfig({

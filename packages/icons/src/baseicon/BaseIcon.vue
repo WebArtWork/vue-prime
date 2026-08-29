@@ -1,5 +1,5 @@
 <script>
-import { isEmpty } from '@primeuix/utils/object';
+import { isEmpty } from '@wawjs/css-prime-utils/object';
 import BaseComponent from '@primevue/core/basecomponent';
 import BaseIconStyle from '@primevue/icons/baseicon/style';
 

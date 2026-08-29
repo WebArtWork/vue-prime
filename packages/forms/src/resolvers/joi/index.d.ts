@@ -1,1 +1,1 @@
-export * from '@primeuix/forms/resolvers/joi';
+export * from '@wawjs/css-prime-forms/resolvers/joi';

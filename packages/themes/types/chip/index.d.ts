@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/chip';
+export * from '@wawjs/css-prime-themes/types/chip';

@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/toolbar';
+import { style } from '@wawjs/css-prime-styles/toolbar';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

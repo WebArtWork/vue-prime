@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/paginator';
+export * from '@wawjs/css-prime-themes/types/paginator';

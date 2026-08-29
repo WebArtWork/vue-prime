@@ -13,7 +13,7 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
+import { cn } from '@wawjs/css-prime-utils';
 import TimesCircleIcon from '@primevue/icons/timescircle';
 import BaseChip from './BaseChip.vue';
 

@@ -27,8 +27,8 @@
 </template>
 
 <script>
-import { cn } from '@primeuix/utils';
-import { isNotEmpty } from '@primeuix/utils/object';
+import { cn } from '@wawjs/css-prime-utils';
+import { isNotEmpty } from '@wawjs/css-prime-utils/object';
 import Ripple from 'primevue/ripple';
 import BaseToggleButton from './BaseToggleButton.vue';
 

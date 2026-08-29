@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/lara/carousel';
+export { default } from '@wawjs/css-prime-themes/lara/carousel';

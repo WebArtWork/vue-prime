@@ -1,1 +1,1 @@
-export { default } from '@primeuix/themes/aura/treetable';
+export { default } from '@wawjs/css-prime-themes/aura/treetable';

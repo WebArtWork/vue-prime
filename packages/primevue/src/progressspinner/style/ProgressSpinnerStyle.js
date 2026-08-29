@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/progressspinner';
+import { style } from '@wawjs/css-prime-styles/progressspinner';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

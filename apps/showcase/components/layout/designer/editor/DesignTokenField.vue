@@ -53,8 +53,8 @@
 </template>
 
 <script>
-import { $dt } from '@primeuix/themes';
-import { uuid } from '@primeuix/utils';
+import { $dt } from '@wawjs/css-prime-themes';
+import { uuid } from '@wawjs/css-prime-utils';
 
 export default {
     emits: ['update:modelValue'],

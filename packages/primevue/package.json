@@ -345,9 +345,9 @@
         "dev:link": "npm link"
     },
     "dependencies": {
-        "@primeuix/styled": "^0.7.4",
-        "@primeuix/utils": "^0.6.2",
-        "@primeuix/styles": "^2.0.3",
+        "@wawjs/css-prime-styled": "^1.1.0",
+        "@wawjs/css-prime-utils": "^1.1.0",
+        "@wawjs/css-prime-styles": "^1.1.0",
         "@primevue/core": "*",
         "@primevue/icons": "*"
     },

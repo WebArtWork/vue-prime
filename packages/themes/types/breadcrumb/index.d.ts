@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/breadcrumb';
+export * from '@wawjs/css-prime-themes/types/breadcrumb';

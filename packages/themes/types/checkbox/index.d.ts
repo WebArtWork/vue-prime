@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/checkbox';
+export * from '@wawjs/css-prime-themes/types/checkbox';

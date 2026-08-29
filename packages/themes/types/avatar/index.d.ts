@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/avatar';
+export * from '@wawjs/css-prime-themes/types/avatar';

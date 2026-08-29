@@ -7,7 +7,7 @@ Setting up PrimeVue in a Vite project.
 PrimeVue is available for download on npm registry .
 
 ```vue
-# Using npm npm install primevue @primeuix/themes # Using yarn yarn add primevue @primeuix/themes # Using pnpm pnpm add primevue @primeuix/themes
+# Using npm npm install primevue @wawjs/css-prime-themes # Using yarn yarn add primevue @wawjs/css-prime-themes # Using pnpm pnpm add primevue @wawjs/css-prime-themes
 ```
 
 ## Examples
@@ -31,7 +31,7 @@ import { createApp } from 'vue'; import PrimeVue from 'primevue/config'; const a
 Configure PrimeVue to use a theme like Aura.
 
 ```vue
-import { createApp } from 'vue'; import PrimeVue from 'primevue/config'; import Aura from '@primeuix/themes/aura'; const app = createApp(App); app.use(PrimeVue, { theme: { preset: Aura } });
+import { createApp } from 'vue'; import PrimeVue from 'primevue/config'; import Aura from '@wawjs/css-prime-themes/aura'; const app = createApp(App); app.use(PrimeVue, { theme: { preset: Aura } });
 ```
 
 ## Verify

@@ -1,4 +1,4 @@
-import { style } from '@primeuix/styles/contextmenu';
+import { style } from '@wawjs/css-prime-styles/contextmenu';
 import BaseStyle from '@primevue/core/base/style';
 
 const classes = {

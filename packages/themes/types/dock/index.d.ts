@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/dock';
+export * from '@wawjs/css-prime-themes/types/dock';

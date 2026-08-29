@@ -11,7 +11,7 @@ export default {
         return {
             code: {
                 basic: `
-import { updatePrimaryPalette } from '@primeuix/themes';
+import { updatePrimaryPalette } from '@wawjs/css-prime-themes';
 
 const changePrimaryColor() {
     updatePrimaryPalette({

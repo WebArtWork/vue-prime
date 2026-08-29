@@ -71,7 +71,7 @@
 </template>
 
 <script>
-import { isNotEmpty, resolve } from '@primeuix/utils/object';
+import { isNotEmpty, resolve } from '@wawjs/css-prime-utils/object';
 import BaseComponent from '@primevue/core/basecomponent';
 import AngleDownIcon from '@primevue/icons/angledown';
 import AngleRightIcon from '@primevue/icons/angleright';

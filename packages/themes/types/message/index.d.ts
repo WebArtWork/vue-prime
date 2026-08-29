@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/message';
+export * from '@wawjs/css-prime-themes/types/message';

@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/fieldset';
+export * from '@wawjs/css-prime-themes/types/fieldset';

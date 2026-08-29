@@ -87,7 +87,7 @@
 </template>
 
 <script>
-import { addClass, removeClass } from '@primeuix/utils/dom';
+import { addClass, removeClass } from '@wawjs/css-prime-utils/dom';
 import PlusIcon from '@primevue/icons/plus';
 import TimesIcon from '@primevue/icons/times';
 import UploadIcon from '@primevue/icons/upload';

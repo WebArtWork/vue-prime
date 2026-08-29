@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/togglebutton';
+export * from '@wawjs/css-prime-themes/types/togglebutton';

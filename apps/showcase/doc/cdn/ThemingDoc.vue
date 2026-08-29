@@ -11,12 +11,12 @@ export default {
         return {
             code: {
                 basic: `
-<!-- <script src="https://unpkg.com/@primeuix/themes/umd/{preset}.js"><\/script> -->
+<!-- <script src="https://unpkg.com/@wawjs/css-prime-themes/umd/{preset}.js"><\/script> -->
 
-<script src="https://unpkg.com/@primeuix/themes/umd/aura.js"><\/script>
-<script src="https://unpkg.com/@primeuix/themes/umd/lara.js"><\/script>
-<script src="https://unpkg.com/@primeuix/themes/umd/nora.js"><\/script>
-<script src="https://unpkg.com/@primeuix/themes/umd/material.js"><\/script>
+<script src="https://unpkg.com/@wawjs/css-prime-themes/umd/aura.js"><\/script>
+<script src="https://unpkg.com/@wawjs/css-prime-themes/umd/lara.js"><\/script>
+<script src="https://unpkg.com/@wawjs/css-prime-themes/umd/nora.js"><\/script>
+<script src="https://unpkg.com/@wawjs/css-prime-themes/umd/material.js"><\/script>
 `
             }
         };

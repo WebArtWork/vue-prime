@@ -83,8 +83,8 @@
 </template>
 
 <script>
-import { usePreset } from '@primeuix/themes';
-import Aura from '@primeuix/themes/aura';
+import { usePreset } from '@wawjs/css-prime-themes';
+import Aura from '@wawjs/css-prime-themes/aura';
 
 export default {
     scrollListener: null,

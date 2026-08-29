@@ -11,7 +11,7 @@ export default {
         return {
             code: {
                 basic: `
-import { usePreset } from '@primeuix/themes';
+import { usePreset } from '@wawjs/css-prime-themes';
 
 const onButtonClick() {
     usePreset(MyPreset);

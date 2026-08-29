@@ -1,1 +1,1 @@
-export * from '@primeuix/themes/types/progressbar';
+export * from '@wawjs/css-prime-themes/types/progressbar';
