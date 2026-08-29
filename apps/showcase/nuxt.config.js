@@ -85,9 +85,6 @@ export default defineNuxtConfig({
     nitro: {
         alias,
         prerender: {
-            // Crawl from the configured base URL so a sub-path deployment (GitHub Pages) is fully
-            // prerendered instead of only emitting the redirect that is served at the server root.
-            routes: [baseUrl],
             crawlLinks: true,
             failOnError: false
         }
