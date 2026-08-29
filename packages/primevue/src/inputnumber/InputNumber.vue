@@ -93,10 +93,10 @@
 import { cn } from '@wawjs/css-prime-utils';
 import { clearSelection, getSelection } from '@wawjs/css-prime-utils/dom';
 import { isEmpty, isNotEmpty } from '@wawjs/css-prime-utils/object';
-import AngleDownIcon from '@primevue/icons/angledown';
-import AngleUpIcon from '@primevue/icons/angleup';
-import TimesIcon from '@primevue/icons/times';
-import InputText from 'primevue/inputtext';
+import AngleDownIcon from '@wawjs/vue-prime-icons/angledown';
+import AngleUpIcon from '@wawjs/vue-prime-icons/angleup';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import InputText from '@wawjs/vue-prime/inputtext';
 import BaseInputNumber from './BaseInputNumber.vue';
 
 export default {

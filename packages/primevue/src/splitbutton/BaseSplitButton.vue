@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import SplitButtonStyle from 'primevue/splitbutton/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import SplitButtonStyle from '@wawjs/vue-prime/splitbutton/style';
 
 export default {
     name: 'BaseSplitButton',

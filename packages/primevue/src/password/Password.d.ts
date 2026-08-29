@@ -7,10 +7,10 @@
  * @module password
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, HintedString, Nullable, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { InputTextPassThroughOptions } from 'primevue/inputtext';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DefineComponent, DesignToken, EmitFn, HintedString, Nullable, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { InputTextPassThroughOptions } from '@wawjs/vue-prime/inputtext';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { HTMLAttributes, InputHTMLAttributes, TransitionProps, VNode } from 'vue';
 
 export declare type PasswordPassThroughOptionType = PasswordPassThroughAttributes | ((options: PasswordPassThroughMethodOptions) => PasswordPassThroughAttributes | string) | string | null | undefined;

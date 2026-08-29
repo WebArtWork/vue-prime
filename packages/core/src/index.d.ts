@@ -45,17 +45,17 @@ export declare type NoInfer<T> = [T][T extends any ? 0 : never];
 /**
  * Modules
  */
-export * from '@primevue/core/api';
-export * from '@primevue/core/base/style';
-export * from '@primevue/core/basecomponent';
-export * from '@primevue/core/basecomponent/style';
-export * from '@primevue/core/basedirective';
-export * from '@primevue/core/baseeditableholder';
-export * from '@primevue/core/baseinput';
-export * from '@primevue/core/config';
-export { default as PrimeVue } from '@primevue/core/config';
-export * from '@primevue/core/service';
-export * from '@primevue/core/useattrselector';
-export * from '@primevue/core/useid';
-export * from '@primevue/core/usestyle';
-export * from '@primevue/core/utils';
+export * from '@wawjs/vue-prime-core/api';
+export * from '@wawjs/vue-prime-core/base/style';
+export * from '@wawjs/vue-prime-core/basecomponent';
+export * from '@wawjs/vue-prime-core/basecomponent/style';
+export * from '@wawjs/vue-prime-core/basedirective';
+export * from '@wawjs/vue-prime-core/baseeditableholder';
+export * from '@wawjs/vue-prime-core/baseinput';
+export * from '@wawjs/vue-prime-core/config';
+export { default as PrimeVue } from '@wawjs/vue-prime-core/config';
+export * from '@wawjs/vue-prime-core/service';
+export * from '@wawjs/vue-prime-core/useattrselector';
+export * from '@wawjs/vue-prime-core/useid';
+export * from '@wawjs/vue-prime-core/usestyle';
+export * from '@wawjs/vue-prime-core/utils';

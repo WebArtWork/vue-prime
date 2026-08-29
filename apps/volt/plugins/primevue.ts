@@ -1,8 +1,8 @@
-import AnimateOnScroll from 'primevue/animateonscroll';
-import PrimeVue from 'primevue/config';
-import ConfirmationService from 'primevue/confirmationservice';
-import StyleClass from 'primevue/styleclass';
-import ToastService from 'primevue/toastservice';
+import AnimateOnScroll from '@wawjs/vue-prime/animateonscroll';
+import PrimeVue from '@wawjs/vue-prime/config';
+import ConfirmationService from '@wawjs/vue-prime/confirmationservice';
+import StyleClass from '@wawjs/vue-prime/styleclass';
+import ToastService from '@wawjs/vue-prime/toastservice';
 
 export default defineNuxtPlugin((nuxtApp) => {
     nuxtApp.vueApp.use(PrimeVue, {

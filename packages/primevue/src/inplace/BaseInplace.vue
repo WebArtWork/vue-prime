@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import InplaceStyle from 'primevue/inplace/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import InplaceStyle from '@wawjs/vue-prime/inplace/style';
 
 export default {
     name: 'BaseInplace',

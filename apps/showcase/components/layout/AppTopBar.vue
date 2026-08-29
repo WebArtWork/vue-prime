@@ -65,7 +65,7 @@
                     <div id="docsearch"></div>
                 </li>
                 <li>
-                    <a href="https://github.com/primefaces/primevue" target="_blank" rel="noopener noreferrer" class="topbar-item">
+                    <a href="https://github.com/WebArtWork/vue-prime" target="_blank" rel="noopener noreferrer" class="topbar-item">
                         <i class="pi pi-github"></i>
                     </a>
                 </li>
@@ -153,7 +153,7 @@ export default {
             versions: [
                 {
                     name: 'v4',
-                    url: 'https://primevue.org'
+                    url: 'https://webartwork.github.io/vue-prime/'
                 },
                 {
                     name: 'v3',
@@ -170,7 +170,7 @@ export default {
         docsearch({
             container: '#docsearch',
             appId: '01CMUF4W4R',
-            indexName: 'primevue',
+            indexName: '@wawjs/vue-prime',
             apiKey: '9bb5939e36897b26ff7de5b7b64d6c43',
             transformItems: (items) => {
                 const isLocalhost = process.env.NODE_ENV !== 'production';

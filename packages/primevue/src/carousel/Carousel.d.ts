@@ -7,10 +7,10 @@
  * @module carousel
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { ButtonPassThroughOptions } from 'primevue/button';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { ButtonPassThroughOptions } from '@wawjs/vue-prime/button';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { VNode } from 'vue';
 
 export declare type CarouselPassThroughOptionType = CarouselPassThroughAttributes | ((options: CarouselPassThroughMethodOptions) => CarouselPassThroughAttributes | string) | string | null | undefined;

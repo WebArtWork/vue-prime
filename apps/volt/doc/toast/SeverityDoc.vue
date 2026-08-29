@@ -15,7 +15,7 @@
 
 <script setup lang="ts">
 import SecondaryButton from '@/volt/SecondaryButton.vue';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 import { ref } from 'vue';
 
 const toast = useToast();
@@ -60,7 +60,7 @@ const code = ref(`
 <script setup lang="ts">
 import Toast from '@/volt/Toast.vue';
 import SecondaryButton from '@/volt/Button.vue';
-import { useToast } from "primevue/usetoast";
+import { useToast } from "@wawjs/vue-prime/usetoast";
 
 const toast = useToast();
 

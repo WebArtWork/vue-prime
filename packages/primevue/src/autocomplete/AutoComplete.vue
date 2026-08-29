@@ -212,16 +212,16 @@ import { cn } from '@wawjs/css-prime-utils';
 import { absolutePosition, addStyle, findSingle, focus, getOuterWidth, isTouchDevice, relativePosition } from '@wawjs/css-prime-utils/dom';
 import { equals, findLastIndex, isEmpty, isNotEmpty, resolveFieldData } from '@wawjs/css-prime-utils/object';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import { ConnectedOverlayScrollHandler } from '@primevue/core/utils';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import SpinnerIcon from '@primevue/icons/spinner';
-import TimesIcon from '@primevue/icons/times';
-import Chip from 'primevue/chip';
-import InputText from 'primevue/inputtext';
-import OverlayEventBus from 'primevue/overlayeventbus';
-import Portal from 'primevue/portal';
-import Ripple from 'primevue/ripple';
-import VirtualScroller from 'primevue/virtualscroller';
+import { ConnectedOverlayScrollHandler } from '@wawjs/vue-prime-core/utils';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import SpinnerIcon from '@wawjs/vue-prime-icons/spinner';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import Chip from '@wawjs/vue-prime/chip';
+import InputText from '@wawjs/vue-prime/inputtext';
+import OverlayEventBus from '@wawjs/vue-prime/overlayeventbus';
+import Portal from '@wawjs/vue-prime/portal';
+import Ripple from '@wawjs/vue-prime/ripple';
+import VirtualScroller from '@wawjs/vue-prime/virtualscroller';
 import BaseAutoComplete from './BaseAutoComplete.vue';
 
 export default {

@@ -19,9 +19,9 @@
 </template>
 
 <script setup lang="ts">
-import StarIcon from '@primevue/icons/star';
-import StarFillIcon from '@primevue/icons/starfill';
-import Rating, { type RatingPassThroughOptions, type RatingProps } from 'primevue/rating';
+import StarIcon from '@wawjs/vue-prime-icons/star';
+import StarFillIcon from '@wawjs/vue-prime-icons/starfill';
+import Rating, { type RatingPassThroughOptions, type RatingProps } from '@wawjs/vue-prime/rating';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

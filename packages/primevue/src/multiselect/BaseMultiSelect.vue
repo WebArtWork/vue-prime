@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import MultiSelectStyle from 'primevue/multiselect/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import MultiSelectStyle from '@wawjs/vue-prime/multiselect/style';
 
 export default {
     name: 'BaseMultiSelect',

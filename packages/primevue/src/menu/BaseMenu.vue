@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import MenuStyle from 'primevue/menu/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import MenuStyle from '@wawjs/vue-prime/menu/style';
 
 export default {
     name: 'BaseMenu',

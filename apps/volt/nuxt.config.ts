@@ -5,9 +5,9 @@ import path from 'path';
 const baseUrl = '/';
 
 const alias = {
-    primevue: path.resolve(__dirname, '../../packages/primevue/src'),
-    '@primevue/core': path.resolve(__dirname, '../../packages/core/src'),
-    '@primevue/icons': path.resolve(__dirname, '../../packages/icons/src')
+    '@wawjs/vue-prime': path.resolve(__dirname, '../../packages/primevue/src'),
+    '@wawjs/vue-prime-core': path.resolve(__dirname, '../../packages/core/src'),
+    '@wawjs/vue-prime-icons': path.resolve(__dirname, '../../packages/icons/src')
 };
 
 // https://nuxt.com/docs/api/configuration/nuxt-config

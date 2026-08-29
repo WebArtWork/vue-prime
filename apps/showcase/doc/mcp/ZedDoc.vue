@@ -15,10 +15,10 @@ export default {
                 basic: `
 {
     "context_servers": {
-        "primevue": {
+        "@wawjs/vue-prime": {
             "command": {
                 "path": "npx",
-                "args": ["-y", "@primevue/mcp"]
+                "args": ["-y", "@wawjs/vue-prime-mcp"]
             }
         }
     }

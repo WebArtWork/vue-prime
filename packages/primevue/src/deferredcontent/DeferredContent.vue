@@ -5,8 +5,8 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import DeferredContentStyle from 'primevue/deferredcontent/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import DeferredContentStyle from '@wawjs/vue-prime/deferredcontent/style';
 
 export default {
     name: 'DeferredContent',

@@ -22,7 +22,7 @@
 import ConfirmDialog from '@/volt/ConfirmDialog.vue';
 import Toast from '@/volt/Toast.vue';
 import { blockBodyScroll, unblockBodyScroll } from '@wawjs/css-prime-utils/dom';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 import { computed, ref, watch } from 'vue';
 
 const { layoutState } = useLayout();

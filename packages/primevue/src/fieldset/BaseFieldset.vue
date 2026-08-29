@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import FieldsetStyle from 'primevue/fieldset/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import FieldsetStyle from '@wawjs/vue-prime/fieldset/style';
 
 export default {
     name: 'BaseFieldset',

@@ -5,8 +5,8 @@
  * @module confirmationoptions
  *
  */
-import type { HintedString } from '@primevue/core';
-import type { ButtonProps } from 'primevue/button';
+import type { HintedString } from '@wawjs/vue-prime-core';
+import type { ButtonProps } from '@wawjs/vue-prime/button';
 
 /**
  * Confirmation Service options.

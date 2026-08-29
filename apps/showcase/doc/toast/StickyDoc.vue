@@ -57,7 +57,7 @@ export default {
 </template>
 
 <script setup>
-import { useToast } from "primevue/usetoast";
+import { useToast } from "@wawjs/vue-prime/usetoast";
 const toast = useToast();
 
 const showSticky = () => {

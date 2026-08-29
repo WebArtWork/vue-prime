@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import BreadcrumbStyle from 'primevue/breadcrumb/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import BreadcrumbStyle from '@wawjs/vue-prime/breadcrumb/style';
 
 export default {
     name: 'BaseBreadcrumb',

@@ -13,7 +13,7 @@
 </template>
 
 <script setup lang="ts">
-import StepPanel, { type StepPanelPassThroughOptions, type StepPanelProps } from 'primevue/steppanel';
+import StepPanel, { type StepPanelPassThroughOptions, type StepPanelProps } from '@wawjs/vue-prime/steppanel';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import InputIconStyle from 'primevue/inputicon/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import InputIconStyle from '@wawjs/vue-prime/inputicon/style';
 
 export default {
     name: 'BaseInputIcon',

@@ -7,13 +7,13 @@
  * @module fileupload
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { BadgePassThroughOptions } from 'primevue/badge';
-import type { ButtonPassThroughOptions } from 'primevue/button';
-import type { MessagePassThroughOptions } from 'primevue/message';
-import type { PassThroughOptions } from 'primevue/passthrough';
-import type { ProgressBarPassThroughOptions } from 'primevue/progressbar';
+import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { BadgePassThroughOptions } from '@wawjs/vue-prime/badge';
+import type { ButtonPassThroughOptions } from '@wawjs/vue-prime/button';
+import type { MessagePassThroughOptions } from '@wawjs/vue-prime/message';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
+import type { ProgressBarPassThroughOptions } from '@wawjs/vue-prime/progressbar';
 import { VNode } from 'vue';
 
 export declare type FileUploadPassThroughOptionType = FileUploadPassThroughAttributes | ((options: FileUploadPassThroughMethodOptions) => FileUploadPassThroughAttributes | string) | string | null | undefined;

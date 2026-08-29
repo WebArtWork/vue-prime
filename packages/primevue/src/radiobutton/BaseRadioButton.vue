@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import RadioButtonStyle from 'primevue/radiobutton/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import RadioButtonStyle from '@wawjs/vue-prime/radiobutton/style';
 
 export default {
     name: 'BaseRadioButton',

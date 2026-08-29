@@ -12,7 +12,7 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
 import { mergeProps } from 'vue';
 
 export default {

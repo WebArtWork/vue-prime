@@ -96,13 +96,13 @@
 import { absolutePosition, addStyle, findSingle, focus, getOuterWidth, isTouchDevice, relativePosition } from '@wawjs/css-prime-utils/dom';
 import { equals, findLastIndex, isEmpty, isNotEmpty, isPrintableCharacter, isString, resolveFieldData } from '@wawjs/css-prime-utils/object';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import { ConnectedOverlayScrollHandler } from '@primevue/core/utils';
-import AngleRightIcon from '@primevue/icons/angleright';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import SpinnerIcon from '@primevue/icons/spinner';
-import TimesIcon from '@primevue/icons/times';
-import OverlayEventBus from 'primevue/overlayeventbus';
-import Portal from 'primevue/portal';
+import { ConnectedOverlayScrollHandler } from '@wawjs/vue-prime-core/utils';
+import AngleRightIcon from '@wawjs/vue-prime-icons/angleright';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import SpinnerIcon from '@wawjs/vue-prime-icons/spinner';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import OverlayEventBus from '@wawjs/vue-prime/overlayeventbus';
+import Portal from '@wawjs/vue-prime/portal';
 import BaseCascadeSelect from './BaseCascadeSelect.vue';
 import CascadeSelectSub from './CascadeSelectSub.vue';
 

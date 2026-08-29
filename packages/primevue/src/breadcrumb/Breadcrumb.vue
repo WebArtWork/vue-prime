@@ -15,7 +15,7 @@
 </template>
 
 <script>
-import ChevronRightIcon from '@primevue/icons/chevronright';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
 import BaseBreadcrumb from './BaseBreadcrumb.vue';
 import BreadcrumbItem from './BreadcrumbItem.vue';
 

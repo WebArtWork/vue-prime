@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import PanelStyle from 'primevue/panel/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import PanelStyle from '@wawjs/vue-prime/panel/style';
 
 export default {
     name: 'BasePanel',

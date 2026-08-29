@@ -72,8 +72,8 @@
 <script>
 import { find, findSingle, focus, getAttribute, isClickable } from '@wawjs/css-prime-utils/dom';
 import { equals, resolveFieldData } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
-import { getVNodeProp } from '@primevue/core/utils';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import { getVNodeProp } from '@wawjs/vue-prime-core/utils';
 import BodyCell from './BodyCell.vue';
 
 export default {

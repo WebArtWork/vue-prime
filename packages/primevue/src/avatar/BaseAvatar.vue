@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import AvatarStyle from 'primevue/avatar/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import AvatarStyle from '@wawjs/vue-prime/avatar/style';
 
 export default {
     name: 'BaseAvatar',

@@ -121,8 +121,8 @@ export default {
 </template>
 
 <script setup>
-import { useConfirm } from "primevue/useconfirm";
-import { useToast } from "primevue/usetoast";
+import { useConfirm } from "@wawjs/vue-prime/useconfirm";
+import { useToast } from "@wawjs/vue-prime/usetoast";
 
 const confirm = useConfirm();
 const toast = useToast();

@@ -57,9 +57,9 @@
 <script>
 import { find, findSingle } from '@wawjs/css-prime-utils/dom';
 import { resolve } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
-import Ripple from 'primevue/ripple';
-import Tooltip from 'primevue/tooltip';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import Ripple from '@wawjs/vue-prime/ripple';
+import Tooltip from '@wawjs/vue-prime/tooltip';
 import { mergeProps } from 'vue';
 
 export default {

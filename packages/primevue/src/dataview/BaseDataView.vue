@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import DataViewStyle from 'primevue/dataview/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import DataViewStyle from '@wawjs/vue-prime/dataview/style';
 
 export default {
     name: 'BaseDataView',

@@ -5,7 +5,7 @@ Dock is a navigation component consisting of menuitems.
 ## Import
 
 ```javascript
-import Dock from 'primevue/dock';
+import Dock from '@wawjs/vue-prime/dock';
 ```
 
 ## Accessibility
@@ -78,8 +78,8 @@ A mock desktop UI implemented with various components in addition to Dock.
 
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from 'vue';
-import { useToast } from 'primevue/usetoast';
-import TerminalService from 'primevue/terminalservice';
+import { useToast } from '@wawjs/vue-prime/usetoast';
+import TerminalService from '@wawjs/vue-prime/terminalservice';
 import { NodeService } from '@/service/NodeService';
 import { PhotoService } from '@/service/PhotoService';
 
@@ -136,7 +136,7 @@ const items = ref([
     {
         label: 'GitHub',
         icon: 'https://primefaces.org/cdn/primevue/images/dock/github.svg',
-        url: 'https://github.com/primefaces/primevue'
+        url: 'https://github.com/WebArtWork/vue-prime'
     },
     {
         label: 'Trash',

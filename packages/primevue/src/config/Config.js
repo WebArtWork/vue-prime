@@ -1,2 +1,2 @@
-export * from '@primevue/core/config';
-export { default } from '@primevue/core/config';
+export * from '@wawjs/vue-prime-core/config';
+export { default } from '@wawjs/vue-prime-core/config';

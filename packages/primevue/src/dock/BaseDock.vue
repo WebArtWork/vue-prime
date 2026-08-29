@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import DockStyle from 'primevue/dock/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import DockStyle from '@wawjs/vue-prime/dock/style';
 
 export default {
     name: 'BaseDock',

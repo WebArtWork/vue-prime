@@ -8,16 +8,16 @@
  * @module column
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { BadgePassThroughOptions } from 'primevue/badge';
-import type { ButtonPassThroughOptions } from 'primevue/button';
-import type { CheckboxPassThroughOptionType } from 'primevue/checkbox';
-import type { DataTablePassThroughOptions } from 'primevue/datatable';
-import type { PassThroughOptions } from 'primevue/passthrough';
-import type { RadioButtonPassThroughOptionType } from 'primevue/radiobutton';
-import type { SelectPassThroughOptionType } from 'primevue/select';
-import type { VirtualScrollerLoaderOptions } from 'primevue/virtualscroller';
+import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { BadgePassThroughOptions } from '@wawjs/vue-prime/badge';
+import type { ButtonPassThroughOptions } from '@wawjs/vue-prime/button';
+import type { CheckboxPassThroughOptionType } from '@wawjs/vue-prime/checkbox';
+import type { DataTablePassThroughOptions } from '@wawjs/vue-prime/datatable';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
+import type { RadioButtonPassThroughOptionType } from '@wawjs/vue-prime/radiobutton';
+import type { SelectPassThroughOptionType } from '@wawjs/vue-prime/select';
+import type { VirtualScrollerLoaderOptions } from '@wawjs/vue-prime/virtualscroller';
 import { VNode } from 'vue';
 
 export declare type ColumnPassThroughOptionType = ColumnPassThroughAttributes | ((options: ColumnPassThroughMethodOptions) => ColumnPassThroughAttributes | string) | string | null | undefined;

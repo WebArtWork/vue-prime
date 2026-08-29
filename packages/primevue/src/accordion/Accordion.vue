@@ -28,11 +28,11 @@
 </template>
 
 <script>
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import ChevronUpIcon from '@primevue/icons/chevronup';
-import AccordionContent from 'primevue/accordioncontent';
-import AccordionHeader from 'primevue/accordionheader';
-import AccordionPanel from 'primevue/accordionpanel';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import ChevronUpIcon from '@wawjs/vue-prime-icons/chevronup';
+import AccordionContent from '@wawjs/vue-prime/accordioncontent';
+import AccordionHeader from '@wawjs/vue-prime/accordionheader';
+import AccordionPanel from '@wawjs/vue-prime/accordionpanel';
 import { mergeProps } from 'vue';
 import BaseAccordion from './BaseAccordion.vue';
 

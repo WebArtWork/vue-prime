@@ -9,7 +9,7 @@ export default {
         return {
             code: {
                 basic: `
-import Drawer from 'primevue/drawer';
+import Drawer from '@wawjs/vue-prime/drawer';
 `
             }
         };

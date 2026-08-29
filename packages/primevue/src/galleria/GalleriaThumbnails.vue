@@ -73,12 +73,12 @@
 <script>
 import { addClass, find, findSingle, getAttribute, removeClass, setAttribute } from '@wawjs/css-prime-utils/dom';
 import { localeComparator, sort } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronLeftIcon from '@primevue/icons/chevronleft';
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import ChevronUpIcon from '@primevue/icons/chevronup';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronLeftIcon from '@wawjs/vue-prime-icons/chevronleft';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import ChevronUpIcon from '@wawjs/vue-prime-icons/chevronup';
+import Ripple from '@wawjs/vue-prime/ripple';
 
 export default {
     name: 'GalleriaThumbnails',

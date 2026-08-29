@@ -18,11 +18,11 @@ let modules = {
         `/***************** PrimeVue (Auto-Generated) *****************/
 
 // API
-export * from '@primevue/core';
+export * from '@wawjs/vue-prime-core';
 
 // BaseIcon
-export { default as BaseIcon } from '@primevue/icons/baseicon';
-export { default as BaseIconStyle } from '@primevue/icons/baseicon/style';
+export { default as BaseIcon } from '@wawjs/vue-prime-icons/baseicon';
+export { default as BaseIconStyle } from '@wawjs/vue-prime-icons/baseicon/style';
 
 // Themes
 export * from '@wawjs/css-prime-styled';
@@ -59,19 +59,19 @@ export { default as ChartStyle } from '../chart/style/ChartStyle.js';
         `/***************** PrimeVue (Auto-Generated) *****************/
 
 // Utils
-export * from 'primevue/utils';
+export * from '@wawjs/vue-prime/utils';
 
 // UseConfirm
-export * from 'primevue/useconfirm';
+export * from '@wawjs/vue-prime/useconfirm';
 
 // UseDialog
-export * from 'primevue/usedialog';
+export * from '@wawjs/vue-prime/usedialog';
 
 // UseToast
-export * from 'primevue/usetoast';
+export * from '@wawjs/vue-prime/usetoast';
 
 // UseStyle
-export * from 'primevue/usestyle';
+export * from '@wawjs/vue-prime/usestyle';
 `
     ]
 };
@@ -101,8 +101,8 @@ export { default as ${fileName} } from '../${folderName}/${file}';
                     modules.esm.push(
                         `
 // ${fileName}
-export * from 'primevue/${folderName}';
-export { default as ${fileName} } from 'primevue/${folderName}';
+export * from '@wawjs/vue-prime/${folderName}';
+export { default as ${fileName} } from '@wawjs/vue-prime/${folderName}';
 `
                     );
                 }
@@ -122,8 +122,8 @@ export { default as ${subFileName} } from '../${folderName}/style/${file}';
 `
                                 );
                                 modules.esm.push(
-                                    `export * from 'primevue/${folderName}/style';
-export { default as ${subFileName} } from 'primevue/${folderName}/style';
+                                    `export * from '@wawjs/vue-prime/${folderName}/style';
+export { default as ${subFileName} } from '@wawjs/vue-prime/${folderName}/style';
 `
                                 );
                             }

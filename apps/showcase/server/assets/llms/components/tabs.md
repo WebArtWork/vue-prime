@@ -5,11 +5,11 @@ Tabs facilitates seamless switching between different views.
 ## Import
 
 ```javascript
-import Tabs from 'primevue/tabs';
-import TabList from 'primevue/tablist';
-import Tab from 'primevue/tab';
-import TabPanels from 'primevue/tabpanels';
-import TabPanel from 'primevue/tabpanel';
+import Tabs from '@wawjs/vue-prime/tabs';
+import TabList from '@wawjs/vue-prime/tablist';
+import Tab from '@wawjs/vue-prime/tab';
+import TabPanels from '@wawjs/vue-prime/tabpanels';
+import TabPanel from '@wawjs/vue-prime/tabpanel';
 ```
 
 ## Accessibility

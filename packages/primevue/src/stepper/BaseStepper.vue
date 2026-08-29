@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import StepperStyle from 'primevue/stepper/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import StepperStyle from '@wawjs/vue-prime/stepper/style';
 
 export default {
     name: 'BaseStepper',

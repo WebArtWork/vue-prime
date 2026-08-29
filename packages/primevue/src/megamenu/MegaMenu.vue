@@ -62,7 +62,7 @@
 import { findSingle, focus, isTouchDevice } from '@wawjs/css-prime-utils/dom';
 import { findLastIndex, isEmpty, isNotEmpty, isPrintableCharacter, resolve } from '@wawjs/css-prime-utils/object';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import BarsIcon from '@primevue/icons/bars';
+import BarsIcon from '@wawjs/vue-prime-icons/bars';
 import BaseMegaMenu from './BaseMegaMenu.vue';
 import MegaMenuSub from './MegaMenuSub.vue';
 

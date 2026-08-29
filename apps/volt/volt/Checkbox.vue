@@ -14,9 +14,9 @@
 </template>
 
 <script setup lang="ts">
-import CheckIcon from '@primevue/icons/check';
-import MinusIcon from '@primevue/icons/minus';
-import Checkbox, { type CheckboxPassThroughOptions, type CheckboxProps } from 'primevue/checkbox';
+import CheckIcon from '@wawjs/vue-prime-icons/check';
+import MinusIcon from '@wawjs/vue-prime-icons/minus';
+import Checkbox, { type CheckboxPassThroughOptions, type CheckboxProps } from '@wawjs/vue-prime/checkbox';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

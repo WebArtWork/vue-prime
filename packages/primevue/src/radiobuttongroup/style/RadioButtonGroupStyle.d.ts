@@ -7,7 +7,7 @@
  * @module radiobuttongroupstyle
  *
  */
-import type { BaseStyle } from '@primevue/core/base/style';
+import type { BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 export enum RadioButtonGroupClasses {
     /**

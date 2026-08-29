@@ -2,16 +2,16 @@
  *
  * Paginator is a generic component to display content in paged format.
  *
- * [Live Demo](https://primevue.org/paginator)
+ * [Live Demo](https://webartwork.github.io/vue-prime/paginator)
  *
  * @module paginator
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { DropdownPassThroughOptions } from 'primevue/dropdown';
-import type { InputNumberPassThroughOptions } from 'primevue/inputnumber';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { DropdownPassThroughOptions } from '@wawjs/vue-prime/dropdown';
+import type { InputNumberPassThroughOptions } from '@wawjs/vue-prime/inputnumber';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { VNode } from 'vue';
 
 export declare type PaginatorPassThroughOptionType<T = any> = PaginatorPassThroughAttributes | ((options: PaginatorPassThroughMethodOptions<T>) => PaginatorPassThroughAttributes | string) | string | null | undefined;

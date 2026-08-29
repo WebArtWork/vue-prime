@@ -1,6 +1,6 @@
 import { style } from '@wawjs/css-prime-styles/autocomplete';
 import { isNotEmpty } from '@wawjs/css-prime-utils/object';
-import BaseStyle from '@primevue/core/base/style';
+import BaseStyle from '@wawjs/vue-prime-core/base/style';
 
 const inlineStyles = {
     root: { position: 'relative' }

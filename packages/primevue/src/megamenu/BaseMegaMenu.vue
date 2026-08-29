@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import MegaMenuStyle from 'primevue/megamenu/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import MegaMenuStyle from '@wawjs/vue-prime/megamenu/style';
 
 export default {
     name: 'BaseMegaMenu',

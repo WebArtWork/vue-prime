@@ -2,12 +2,12 @@
  *
  * Popover is a container component positioned as connected to its target.
  *
- * [Live Demo](https://primevue.org/popover)
+ * [Live Demo](https://webartwork.github.io/vue-prime/popover)
  *
  * @module popoverstyle
  *
  */
-import type { BaseStyle } from '@primevue/core/base/style';
+import type { BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 export enum PopoverClasses {
     /**

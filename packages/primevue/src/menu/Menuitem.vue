@@ -28,8 +28,8 @@
 <script>
 import { cn } from '@wawjs/css-prime-utils';
 import { resolve } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import Ripple from '@wawjs/vue-prime/ripple';
 import { mergeProps } from 'vue';
 
 export default {

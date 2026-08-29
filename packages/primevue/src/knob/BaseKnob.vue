@@ -1,7 +1,7 @@
 <script>
 import { $dt } from '@wawjs/css-prime-styled';
-import BaseEditableHolder from '@primevue/core/baseeditableholder';
-import KnobStyle from 'primevue/knob/style';
+import BaseEditableHolder from '@wawjs/vue-prime-core/baseeditableholder';
+import KnobStyle from '@wawjs/vue-prime/knob/style';
 
 export default {
     name: 'BaseKnob',

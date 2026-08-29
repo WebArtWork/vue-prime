@@ -3,8 +3,8 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import RadioButton from 'primevue/radiobutton';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import RadioButton from '@wawjs/vue-prime/radiobutton';
 import { mergeProps } from 'vue';
 
 export default {

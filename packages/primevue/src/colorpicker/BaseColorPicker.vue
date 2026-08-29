@@ -1,6 +1,6 @@
 <script>
-import BaseEditableHolder from '@primevue/core/baseeditableholder';
-import ColorPickerStyle from 'primevue/colorpicker/style';
+import BaseEditableHolder from '@wawjs/vue-prime-core/baseeditableholder';
+import ColorPickerStyle from '@wawjs/vue-prime/colorpicker/style';
 
 export default {
     name: 'BaseColorPicker',

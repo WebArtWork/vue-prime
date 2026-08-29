@@ -2,15 +2,15 @@
  *
  * Drawer is a panel component displayed as an overlay at the edges of the screen.
  *
- * [Live Demo](https://primevue.org/drawer)
+ * [Live Demo](https://webartwork.github.io/vue-prime/drawer)
  *
  * @module drawer
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { ButtonPassThroughOptions } from 'primevue/button';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { ButtonPassThroughOptions } from '@wawjs/vue-prime/button';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { TransitionProps, VNode } from 'vue';
 
 export declare type DrawerPassThroughOptionType = DrawerPassThroughAttributes | ((options: DrawerPassThroughMethodOptions) => DrawerPassThroughAttributes | string) | string | null | undefined;

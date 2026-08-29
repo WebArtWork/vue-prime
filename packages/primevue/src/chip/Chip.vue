@@ -14,7 +14,7 @@
 
 <script>
 import { cn } from '@wawjs/css-prime-utils';
-import TimesCircleIcon from '@primevue/icons/timescircle';
+import TimesCircleIcon from '@wawjs/vue-prime-icons/timescircle';
 import BaseChip from './BaseChip.vue';
 
 export default {

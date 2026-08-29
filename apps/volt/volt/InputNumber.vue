@@ -19,9 +19,9 @@
 </template>
 
 <script setup lang="ts">
-import AngleDownIcon from '@primevue/icons/angledown';
-import AngleUpIcon from '@primevue/icons/angleup';
-import InputNumber, { type InputNumberPassThroughOptions, type InputNumberProps } from 'primevue/inputnumber';
+import AngleDownIcon from '@wawjs/vue-prime-icons/angledown';
+import AngleUpIcon from '@wawjs/vue-prime-icons/angleup';
+import InputNumber, { type InputNumberPassThroughOptions, type InputNumberProps } from '@wawjs/vue-prime/inputnumber';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

@@ -168,17 +168,17 @@
 <script>
 import { find, scrollInView, setAttribute } from '@wawjs/css-prime-utils/dom';
 import { findIndexInList, isEmpty } from '@wawjs/css-prime-utils/object';
-import AngleDoubleDownIcon from '@primevue/icons/angledoubledown';
-import AngleDoubleLeftIcon from '@primevue/icons/angledoubleleft';
-import AngleDoubleRightIcon from '@primevue/icons/angledoubleright';
-import AngleDoubleUpIcon from '@primevue/icons/angledoubleup';
-import AngleDownIcon from '@primevue/icons/angledown';
-import AngleLeftIcon from '@primevue/icons/angleleft';
-import AngleRightIcon from '@primevue/icons/angleright';
-import AngleUpIcon from '@primevue/icons/angleup';
-import Button from 'primevue/button';
-import Listbox from 'primevue/listbox';
-import Ripple from 'primevue/ripple';
+import AngleDoubleDownIcon from '@wawjs/vue-prime-icons/angledoubledown';
+import AngleDoubleLeftIcon from '@wawjs/vue-prime-icons/angledoubleleft';
+import AngleDoubleRightIcon from '@wawjs/vue-prime-icons/angledoubleright';
+import AngleDoubleUpIcon from '@wawjs/vue-prime-icons/angledoubleup';
+import AngleDownIcon from '@wawjs/vue-prime-icons/angledown';
+import AngleLeftIcon from '@wawjs/vue-prime-icons/angleleft';
+import AngleRightIcon from '@wawjs/vue-prime-icons/angleright';
+import AngleUpIcon from '@wawjs/vue-prime-icons/angleup';
+import Button from '@wawjs/vue-prime/button';
+import Listbox from '@wawjs/vue-prime/listbox';
+import Ripple from '@wawjs/vue-prime/ripple';
 import BasePickList from './BasePickList.vue';
 
 export default {

@@ -7,8 +7,8 @@
  * @module inputswitch
  *
  */
-import type { DefineComponent, EmitFn } from '@primevue/core';
-import * as ToggleSwitch from 'primevue/toggleswitch';
+import type { DefineComponent, EmitFn } from '@wawjs/vue-prime-core';
+import * as ToggleSwitch from '@wawjs/vue-prime/toggleswitch';
 /**
  * Custom passthrough(pt) option method.
  */

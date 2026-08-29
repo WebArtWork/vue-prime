@@ -6,8 +6,8 @@ Badge is a small status indicator for another element.
 
 ```javascript
 // import as component
-import Badge from 'primevue/badge';
-import OverlayBadge from 'primevue/overlaybadge';
+import Badge from '@wawjs/vue-prime/badge';
+import OverlayBadge from '@wawjs/vue-prime/overlaybadge';
 ```
 
 ## Accessibility

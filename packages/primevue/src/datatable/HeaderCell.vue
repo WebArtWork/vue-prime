@@ -85,12 +85,12 @@
 
 <script>
 import { getAttribute, getIndex, getNextElementSibling, getOuterWidth, getPreviousElementSibling } from '@wawjs/css-prime-utils/dom';
-import BaseComponent from '@primevue/core/basecomponent';
-import { getVNodeProp } from '@primevue/core/utils';
-import SortAltIcon from '@primevue/icons/sortalt';
-import SortAmountDownIcon from '@primevue/icons/sortamountdown';
-import SortAmountUpAltIcon from '@primevue/icons/sortamountupalt';
-import Badge from 'primevue/badge';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import { getVNodeProp } from '@wawjs/vue-prime-core/utils';
+import SortAltIcon from '@wawjs/vue-prime-icons/sortalt';
+import SortAmountDownIcon from '@wawjs/vue-prime-icons/sortamountdown';
+import SortAmountUpAltIcon from '@wawjs/vue-prime-icons/sortamountupalt';
+import Badge from '@wawjs/vue-prime/badge';
 import { mergeProps } from 'vue';
 import ColumnFilter from './ColumnFilter.vue';
 import HeaderCheckbox from './HeaderCheckbox.vue';

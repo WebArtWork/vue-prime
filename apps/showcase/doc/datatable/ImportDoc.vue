@@ -9,10 +9,10 @@ export default {
         return {
             code: {
                 basic: `
-import DataTable from 'primevue/datatable';
-import Column from 'primevue/column';
-import ColumnGroup from 'primevue/columngroup';   // optional
-import Row from 'primevue/row';                   // optional
+import DataTable from '@wawjs/vue-prime/datatable';
+import Column from '@wawjs/vue-prime/column';
+import ColumnGroup from '@wawjs/vue-prime/columngroup';   // optional
+import Row from '@wawjs/vue-prime/row';                   // optional
 `
             }
         };

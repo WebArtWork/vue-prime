@@ -1,4 +1,4 @@
-# @primevue/mcp
+# @wawjs/vue-prime-mcp
 
 Model Context Protocol (MCP) server for PrimeVue component library. Provides AI assistants with comprehensive access to PrimeVue component documentation, props, events, slots, theming, and code examples.
 
@@ -14,16 +14,16 @@ Add the PrimeVue MCP server using the CLI:
 
 ```bash
 # Add to your user config (available in all projects)
-claude mcp add primevue -s user -- npx -y @primevue/mcp
+claude mcp add primevue -s user -- npx -y @wawjs/vue-prime-mcp
 
 # Or add to current project only
-claude mcp add primevue -- npx -y @primevue/mcp
+claude mcp add primevue -- npx -y @wawjs/vue-prime-mcp
 ```
 
 Alternatively, use the JSON format for more control:
 
 ```bash
-claude mcp add-json primevue '{"command":"npx","args":["-y","@primevue/mcp"]}' -s user
+claude mcp add-json primevue '{"command":"npx","args":["-y","@wawjs/vue-prime-mcp"]}' -s user
 ```
 
 **Useful commands:**
@@ -49,9 +49,9 @@ Create `.cursor/mcp.json` in your project:
 ```json
 {
     "mcpServers": {
-        "primevue": {
+        "@wawjs/vue-prime": {
             "command": "npx",
-            "args": ["-y", "@primevue/mcp"]
+            "args": ["-y", "@wawjs/vue-prime-mcp"]
         }
     }
 }
@@ -64,9 +64,9 @@ Create or edit `~/.cursor/mcp.json` in your home directory:
 ```json
 {
     "mcpServers": {
-        "primevue": {
+        "@wawjs/vue-prime": {
             "command": "npx",
-            "args": ["-y", "@primevue/mcp"]
+            "args": ["-y", "@wawjs/vue-prime-mcp"]
         }
     }
 }
@@ -93,9 +93,9 @@ Create `.vscode/mcp.json` in your project:
 ```json
 {
     "servers": {
-        "primevue": {
+        "@wawjs/vue-prime": {
             "command": "npx",
-            "args": ["-y", "@primevue/mcp"]
+            "args": ["-y", "@wawjs/vue-prime-mcp"]
         }
     }
 }
@@ -112,9 +112,9 @@ Create or edit the MCP configuration file in your VS Code user data directory:
 ```json
 {
     "servers": {
-        "primevue": {
+        "@wawjs/vue-prime": {
             "command": "npx",
-            "args": ["-y", "@primevue/mcp"]
+            "args": ["-y", "@wawjs/vue-prime-mcp"]
         }
     }
 }
@@ -127,7 +127,7 @@ Create or edit the MCP configuration file in your VS Code user data directory:
 3. Select "Command (stdio)"
 4. Enter `primevue` as the server ID
 5. Enter `npx` as the command
-6. Enter `-y,@primevue/mcp` as the arguments
+6. Enter `-y,@wawjs/vue-prime-mcp` as the arguments
 
 After adding, use Copilot in **Agent mode** to access PrimeVue tools. The MCP server will be available in GitHub Copilot Chat.
 
@@ -140,7 +140,7 @@ After adding, use Copilot in **Agent mode** to access PrimeVue tools. The MCP se
 **Option 1: Using the CLI**
 
 ```bash
-codex mcp add primevue -- npx -y @primevue/mcp
+codex mcp add primevue -- npx -y @wawjs/vue-prime-mcp
 ```
 
 **Option 2: Direct Configuration**
@@ -150,7 +150,7 @@ Edit `~/.codex/config.toml`:
 ```toml
 [mcp_servers.primevue]
 command = "npx"
-args = ["-y", "@primevue/mcp"]
+args = ["-y", "@wawjs/vue-prime-mcp"]
 ```
 
 After adding, the MCP server will be available in both the Codex CLI and VS Code extension.
@@ -175,9 +175,9 @@ Edit `~/.codeium/windsurf/mcp_config.json`:
 ```json
 {
     "mcpServers": {
-        "primevue": {
+        "@wawjs/vue-prime": {
             "command": "npx",
-            "args": ["-y", "@primevue/mcp"]
+            "args": ["-y", "@wawjs/vue-prime-mcp"]
         }
     }
 }
@@ -196,17 +196,17 @@ Add to your Zed settings (`~/.config/zed/settings.json` on Linux, `~/Library/App
 ```json
 {
     "context_servers": {
-        "primevue": {
+        "@wawjs/vue-prime": {
             "command": {
                 "path": "npx",
-                "args": ["-y", "@primevue/mcp"]
+                "args": ["-y", "@wawjs/vue-prime-mcp"]
             }
         }
     }
 }
 ```
 
-After adding, restart Zed. Check the Agent Panel's settings view - a green indicator dot next to "primevue" confirms the server is active.
+After adding, restart Zed. Check the Agent Panel's settings view - a green indicator dot next to "@wawjs/vue-prime" confirms the server is active.
 
 > **Reference:** [Zed MCP Documentation](https://zed.dev/docs/ai/mcp)
 
@@ -312,10 +312,10 @@ Once installed, try asking your AI assistant:
 
 ## Links
 
-- [PrimeVue Documentation](https://primevue.org/)
+- [PrimeVue Documentation](https://webartwork.github.io/vue-prime/)
 - [Model Context Protocol](https://modelcontextprotocol.io/)
-- [GitHub Repository](https://github.com/primefaces/primevue)
-- [Report Issues](https://github.com/primefaces/primevue/issues)
+- [GitHub Repository](https://github.com/WebArtWork/vue-prime)
+- [Report Issues](https://github.com/WebArtWork/vue-prime/issues)
 
 ## License
 

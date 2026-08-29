@@ -102,7 +102,7 @@
 
 <script>
 import { localeComparator, resolveFieldData, sort } from '@wawjs/css-prime-utils/object';
-import Paginator from 'primevue/paginator';
+import Paginator from '@wawjs/vue-prime/paginator';
 import BaseDataView from './BaseDataView.vue';
 
 export default {

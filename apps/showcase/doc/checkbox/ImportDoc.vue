@@ -9,8 +9,8 @@ export default {
         return {
             code: {
                 basic: `
-import Checkbox from 'primevue/checkbox';
-import CheckboxGroup from 'primevue/checkboxgroup';
+import Checkbox from '@wawjs/vue-prime/checkbox';
+import CheckboxGroup from '@wawjs/vue-prime/checkboxgroup';
 `
             }
         };

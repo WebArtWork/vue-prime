@@ -103,12 +103,12 @@
 <script>
 import { addClass, find, findSingle, getAttribute, removeClass, setAttribute } from '@wawjs/css-prime-utils/dom';
 import { localeComparator, sort } from '@wawjs/css-prime-utils/object';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronLeftIcon from '@primevue/icons/chevronleft';
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import ChevronUpIcon from '@primevue/icons/chevronup';
-import Button from 'primevue/button';
-import Ripple from 'primevue/ripple';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronLeftIcon from '@wawjs/vue-prime-icons/chevronleft';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import ChevronUpIcon from '@wawjs/vue-prime-icons/chevronup';
+import Button from '@wawjs/vue-prime/button';
+import Ripple from '@wawjs/vue-prime/ripple';
 import BaseCarousel from './BaseCarousel.vue';
 
 export default {

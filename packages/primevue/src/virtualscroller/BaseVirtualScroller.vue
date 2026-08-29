@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import VirtualScrollerStyle from 'primevue/virtualscroller/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import VirtualScrollerStyle from '@wawjs/vue-prime/virtualscroller/style';
 
 export default {
     name: 'BaseVirtualScroller',

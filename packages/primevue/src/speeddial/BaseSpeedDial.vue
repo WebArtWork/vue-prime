@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import SpeedDialStyle from 'primevue/speeddial/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import SpeedDialStyle from '@wawjs/vue-prime/speeddial/style';
 
 export default {
     name: 'BaseSpeedDial',

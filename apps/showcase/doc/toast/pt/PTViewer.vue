@@ -23,8 +23,8 @@
 
 <script>
 import { getPTOptions } from '@/components/doc/helpers';
-import InfoCircleIcon from '@primevue/icons/infocircle';
-import TimesIcon from '@primevue/icons/times';
+import InfoCircleIcon from '@wawjs/vue-prime-icons/infocircle';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
 import { markRaw } from 'vue';
 
 export default {

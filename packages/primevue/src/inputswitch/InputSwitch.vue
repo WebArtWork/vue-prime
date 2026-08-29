@@ -1,5 +1,5 @@
 <script>
-import ToggleSwitch from 'primevue/toggleswitch';
+import ToggleSwitch from '@wawjs/vue-prime/toggleswitch';
 
 export default {
     name: 'InputSwitch',

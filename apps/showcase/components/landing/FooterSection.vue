@@ -9,7 +9,7 @@
                             <PrimeVueNuxtLink to="/setup" class="text-surface-500 dark:text-surface-400 font-medium hover:text-primary rounded transition-all duration-300">Get Started</PrimeVueNuxtLink>
                         </li>
                         <li class="mb-6">
-                            <a href="https://github.com/primefaces/primevue-examples" class="text-surface-500 dark:text-surface-400 font-medium hover:text-primary rounded transition-all duration-300" target="_blank" rel="noopener noreferrer"
+                            <a href="https://github.com/WebArtWork/vue-prime-examples" class="text-surface-500 dark:text-surface-400 font-medium hover:text-primary rounded transition-all duration-300" target="_blank" rel="noopener noreferrer"
                                 >Examples</a
                             >
                         </li>
@@ -52,7 +52,7 @@
                             <a href="https://primeui.store" class="text-surface-500 dark:text-surface-400 font-medium hover:text-primary rounded transition-all duration-300" target="_blank" rel="noopener noreferrer">Store</a>
                         </li>
                         <li class="mb-6">
-                            <a href="https://github.com/primefaces/primevue" class="text-surface-500 dark:text-surface-400 font-medium hover:text-primary rounded transition-all duration-300" target="_blank" rel="noopener noreferrer">Source Code</a>
+                            <a href="https://github.com/WebArtWork/vue-prime" class="text-surface-500 dark:text-surface-400 font-medium hover:text-primary rounded transition-all duration-300" target="_blank" rel="noopener noreferrer">Source Code</a>
                         </li>
                         <li class="mb-6">
                             <a href="https://twitter.com/primevue" class="text-surface-500 dark:text-surface-400 font-medium hover:text-primary rounded transition-all duration-300" target="_blank" rel="noopener noreferrer">Twitter</a>
@@ -121,7 +121,7 @@
                     <a href="https://twitter.com/primevue" class="linkbox linkbox-icon">
                         <i class="pi pi-twitter"></i>
                     </a>
-                    <a href="https://github.com/primefaces/primevue" class="linkbox linkbox-icon">
+                    <a href="https://github.com/WebArtWork/vue-prime" class="linkbox linkbox-icon">
                         <i class="pi pi-github"></i>
                     </a>
                     <a href="https://discord.gg/gzKFYnpmCY" class="linkbox linkbox-icon">

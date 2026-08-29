@@ -1,5 +1,5 @@
-import ConfirmationEventBus from 'primevue/confirmationeventbus';
-import { PrimeVueConfirmSymbol } from 'primevue/useconfirm';
+import ConfirmationEventBus from '@wawjs/vue-prime/confirmationeventbus';
+import { PrimeVueConfirmSymbol } from '@wawjs/vue-prime/useconfirm';
 
 export default {
     install: (app) => {

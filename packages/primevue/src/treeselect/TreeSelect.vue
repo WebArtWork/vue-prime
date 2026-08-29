@@ -134,14 +134,14 @@
 import { absolutePosition, addStyle, find, findSingle, focus, getFirstFocusableElement, getFocusableElements, getLastFocusableElement, getOuterWidth, isTouchDevice, relativePosition } from '@wawjs/css-prime-utils/dom';
 import { isEmpty, isNotEmpty } from '@wawjs/css-prime-utils/object';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import { ConnectedOverlayScrollHandler } from '@primevue/core/utils';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import TimesIcon from '@primevue/icons/times';
-import Chip from 'primevue/chip';
-import OverlayEventBus from 'primevue/overlayeventbus';
-import Portal from 'primevue/portal';
-import Ripple from 'primevue/ripple';
-import Tree from 'primevue/tree';
+import { ConnectedOverlayScrollHandler } from '@wawjs/vue-prime-core/utils';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import Chip from '@wawjs/vue-prime/chip';
+import OverlayEventBus from '@wawjs/vue-prime/overlayeventbus';
+import Portal from '@wawjs/vue-prime/portal';
+import Ripple from '@wawjs/vue-prime/ripple';
+import Tree from '@wawjs/vue-prime/tree';
 import BaseTreeSelect from './BaseTreeSelect.vue';
 
 export default {

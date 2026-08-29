@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import OrganizationChartStyle from 'primevue/organizationchart/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import OrganizationChartStyle from '@wawjs/vue-prime/organizationchart/style';
 
 export default {
     name: 'BaseOrganizationChart',

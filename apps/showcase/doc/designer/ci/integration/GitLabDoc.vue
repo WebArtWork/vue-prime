@@ -40,7 +40,7 @@ variables:
     # Set these as GitLab CI/CD variables for security
     DESIGNER_SECRET: \${THEME_DESIGNER_SECRET_KEY}
     THEME_NAME: "my-custom-theme"
-    PROJECT: "primevue" # or your target project
+    PROJECT: "@wawjs/vue-prime" # or your target project
     TOKENS_PATH: "./tokens.json"
     OUTPUT_DIR: "./my-custom-theme"
     # Optional configuration

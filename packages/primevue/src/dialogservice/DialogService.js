@@ -1,5 +1,5 @@
-import DynamicDialogEventBus from 'primevue/dynamicdialogeventbus';
-import { PrimeVueDialogSymbol } from 'primevue/usedialog';
+import DynamicDialogEventBus from '@wawjs/vue-prime/dynamicdialogeventbus';
+import { PrimeVueDialogSymbol } from '@wawjs/vue-prime/usedialog';
 import { markRaw } from 'vue';
 
 export default {

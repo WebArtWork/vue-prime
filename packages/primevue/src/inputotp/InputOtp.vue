@@ -30,7 +30,7 @@
 
 <script>
 import { isTouchDevice } from '@wawjs/css-prime-utils/dom';
-import InputText from 'primevue/inputtext';
+import InputText from '@wawjs/vue-prime/inputtext';
 import BaseInputOtp from './BaseInputOtp.vue';
 
 export default {

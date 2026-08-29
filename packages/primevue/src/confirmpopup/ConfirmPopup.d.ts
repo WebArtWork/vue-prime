@@ -7,11 +7,11 @@
  * @module confirmpopup
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import { ButtonPassThroughOptions } from 'primevue/button';
-import { ConfirmationOptions } from 'primevue/confirmationoptions';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import { ButtonPassThroughOptions } from '@wawjs/vue-prime/button';
+import { ConfirmationOptions } from '@wawjs/vue-prime/confirmationoptions';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { TransitionProps, VNode } from 'vue';
 
 export declare type ConfirmPopupPassThroughOptionType = ConfirmPopupPassThroughAttributes | ((options: ConfirmPopupPassThroughMethodOptions) => ConfirmPopupPassThroughAttributes | string) | string | null | undefined;

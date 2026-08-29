@@ -1,6 +1,6 @@
 <script>
-import BaseEditableHolder from '@primevue/core/baseeditableholder';
-import SliderStyle from 'primevue/slider/style';
+import BaseEditableHolder from '@wawjs/vue-prime-core/baseeditableholder';
+import SliderStyle from '@wawjs/vue-prime/slider/style';
 
 export default {
     name: 'BaseSlider',

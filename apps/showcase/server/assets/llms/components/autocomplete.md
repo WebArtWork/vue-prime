@@ -5,7 +5,7 @@ AutoComplete is an input component that provides real-time suggestions when bein
 ## Import
 
 ```javascript
-import AutoComplete from 'primevue/autocomplete';
+import AutoComplete from '@wawjs/vue-prime/autocomplete';
 ```
 
 ## Accessibility
@@ -325,8 +325,8 @@ AutoComplete integrates seamlessly with the PrimeVue Forms library.
 
 <script setup>
 import { ref, onMounted } from "vue";
-import { zodResolver } from '@primevue/forms/resolvers/zod';
-import { useToast } from "primevue/usetoast";
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
+import { useToast } from "@wawjs/vue-prime/usetoast";
 import { z } from 'zod';
 import { CountryService } from "@/service/CountryService";
 
@@ -408,7 +408,7 @@ Option groups are specified with the optionGroupLabel and optionGroupChildren pr
 
 <script setup>
 import { ref } from "vue";
-import { FilterMatchMode, FilterService } from '@primevue/core/api';
+import { FilterMatchMode, FilterService } from '@wawjs/vue-prime-core/api';
 
 const selectedCity = ref();
 const filteredCities = ref();

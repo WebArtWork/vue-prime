@@ -3,7 +3,7 @@
 </template>
 
 <script setup>
-import Button from 'primevue/button';
+import Button from '@wawjs/vue-prime/button';
 
 const props = defineProps({
     severity: {

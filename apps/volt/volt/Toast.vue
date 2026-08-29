@@ -16,8 +16,8 @@
 </template>
 
 <script setup lang="ts">
-import TimesIcon from '@primevue/icons/times';
-import Toast, { type ToastPassThroughOptions, type ToastProps } from 'primevue/toast';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import Toast, { type ToastPassThroughOptions, type ToastProps } from '@wawjs/vue-prime/toast';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

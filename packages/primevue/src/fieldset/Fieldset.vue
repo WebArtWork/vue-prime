@@ -38,9 +38,9 @@
 
 <script>
 import { cn } from '@wawjs/css-prime-utils';
-import MinusIcon from '@primevue/icons/minus';
-import PlusIcon from '@primevue/icons/plus';
-import Ripple from 'primevue/ripple';
+import MinusIcon from '@wawjs/vue-prime-icons/minus';
+import PlusIcon from '@wawjs/vue-prime-icons/plus';
+import Ripple from '@wawjs/vue-prime/ripple';
 import BaseFieldset from './BaseFieldset.vue';
 
 export default {

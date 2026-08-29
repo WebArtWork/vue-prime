@@ -38,11 +38,11 @@
 import { cn } from '@wawjs/css-prime-utils';
 import { addClass, focus } from '@wawjs/css-prime-utils/dom';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import TimesIcon from '@primevue/icons/times';
-import Button from 'primevue/button';
-import FocusTrap from 'primevue/focustrap';
-import Portal from 'primevue/portal';
-import { blockBodyScroll, unblockBodyScroll } from 'primevue/utils';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import Button from '@wawjs/vue-prime/button';
+import FocusTrap from '@wawjs/vue-prime/focustrap';
+import Portal from '@wawjs/vue-prime/portal';
+import { blockBodyScroll, unblockBodyScroll } from '@wawjs/vue-prime/utils';
 import BaseDrawer from './BaseDrawer.vue';
 
 export default {

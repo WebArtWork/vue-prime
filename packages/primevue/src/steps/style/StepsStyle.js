@@ -1,5 +1,5 @@
 import { style } from '@wawjs/css-prime-styles/steps';
-import BaseStyle from '@primevue/core/base/style';
+import BaseStyle from '@wawjs/vue-prime-core/base/style';
 
 const classes = {
     root: ({ props }) => ['p-steps p-component', { 'p-readonly': props.readonly }],

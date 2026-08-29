@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import DividerStyle from 'primevue/divider/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import DividerStyle from '@wawjs/vue-prime/divider/style';
 
 export default {
     name: 'BaseDivider',

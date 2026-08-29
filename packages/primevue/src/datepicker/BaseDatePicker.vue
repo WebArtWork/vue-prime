@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import DatePickerStyle from 'primevue/datepicker/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import DatePickerStyle from '@wawjs/vue-prime/datepicker/style';
 
 export default {
     name: 'BaseDatePicker',

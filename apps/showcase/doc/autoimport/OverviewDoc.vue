@@ -12,9 +12,9 @@ export default {
             code: {
                 basic: `
 import { createApp } from "vue";
-import PrimeVue from "primevue/config";
-import InputText from 'primevue/inputtext';
-import Button from 'primevue/button';
+import PrimeVue from "@wawjs/vue-prime/config";
+import InputText from '@wawjs/vue-prime/inputtext';
+import Button from '@wawjs/vue-prime/button';
 import App from './App.vue'
 const app = createApp(App);
 

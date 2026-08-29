@@ -1,6 +1,6 @@
 <script>
-import BaseEditableHolder from '@primevue/core/baseeditableholder';
-import RadioButtonGroupStyle from 'primevue/radiobuttongroup/style';
+import BaseEditableHolder from '@wawjs/vue-prime-core/baseeditableholder';
+import RadioButtonGroupStyle from '@wawjs/vue-prime/radiobuttongroup/style';
 
 export default {
     name: 'BaseRadioButtonGroup',

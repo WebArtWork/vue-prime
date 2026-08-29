@@ -6,8 +6,8 @@
  *
  * @module formfield
  */
-import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
+import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
 import { Component, VNode } from 'vue';
 import type { PassThroughOptions } from '../types';
 

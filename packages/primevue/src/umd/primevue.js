@@ -1,11 +1,11 @@
 /***************** PrimeVue (Auto-Generated) *****************/
 
 // API
-export * from '@primevue/core';
+export * from '@wawjs/vue-prime-core';
 
 // BaseIcon
-export { default as BaseIcon } from '@primevue/icons/baseicon';
-export { default as BaseIconStyle } from '@primevue/icons/baseicon/style';
+export { default as BaseIcon } from '@wawjs/vue-prime-icons/baseicon';
+export { default as BaseIconStyle } from '@wawjs/vue-prime-icons/baseicon/style';
 
 // Themes
 export * from '@wawjs/css-prime-styled';

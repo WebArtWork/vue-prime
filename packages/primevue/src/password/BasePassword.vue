@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import PasswordStyle from 'primevue/password/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import PasswordStyle from '@wawjs/vue-prime/password/style';
 
 export default {
     name: 'BasePassword',

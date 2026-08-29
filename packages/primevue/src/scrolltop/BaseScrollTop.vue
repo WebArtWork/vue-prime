@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ScrollTopStyle from 'primevue/scrolltop/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ScrollTopStyle from '@wawjs/vue-prime/scrolltop/style';
 
 export default {
     name: 'BaseScrollTop',

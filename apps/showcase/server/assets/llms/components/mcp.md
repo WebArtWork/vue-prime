@@ -9,7 +9,7 @@ Add the PrimeVue MCP server using the CLI. After adding, start a new session and
 Create .cursor/mcp.json in your project or ~/.cursor/mcp.json for global configuration.
 
 ```vue
-{ "mcpServers": { "primevue": { "command": "npx", "args": ["-y", "@primevue/mcp"] } } }
+{ "mcpServers": { "@wawjs/vue-prime": { "command": "npx", "args": ["-y", "@wawjs/vue-prime-mcp"] } } }
 ```
 
 ## ExamplePromptsDoc
@@ -30,7 +30,7 @@ Model Context Protocol (MCP) is an open standard that enables AI models to conne
 Add the PrimeVue MCP server using the CLI or edit ~/.codex/config.toml directly.
 
 ```vue
-# Using the CLI codex mcp add primevue -- npx -y @primevue/mcp # Or edit ~/.codex/config.toml [mcp_servers.primevue] command = "npx" args = ["-y", "@primevue/mcp"]
+# Using the CLI codex mcp add primevue -- npx -y @wawjs/vue-prime-mcp # Or edit ~/.codex/config.toml [mcp_servers.primevue] command = "npx" args = ["-y", "@wawjs/vue-prime-mcp"]
 ```
 
 ## ToolsDoc
@@ -42,7 +42,7 @@ Component Information Tools for exploring and understanding PrimeVue components.
 Create .vscode/mcp.json in your project or ~/Library/Application Support/Code/User/mcp.json for global configuration.
 
 ```vue
-{ "servers": { "primevue": { "command": "npx", "args": ["-y", "@primevue/mcp"] } } }
+{ "servers": { "@wawjs/vue-prime": { "command": "npx", "args": ["-y", "@wawjs/vue-prime-mcp"] } } }
 ```
 
 ## Windsurf
@@ -50,7 +50,7 @@ Create .vscode/mcp.json in your project or ~/Library/Application Support/Code/Us
 Edit ~/.codeium/windsurf/mcp_config.json to add the PrimeVue MCP server.
 
 ```vue
-{ "mcpServers": { "primevue": { "command": "npx", "args": ["-y", "@primevue/mcp"] } } }
+{ "mcpServers": { "@wawjs/vue-prime": { "command": "npx", "args": ["-y", "@wawjs/vue-prime-mcp"] } } }
 ```
 
 ## Zed
@@ -58,5 +58,5 @@ Edit ~/.codeium/windsurf/mcp_config.json to add the PrimeVue MCP server.
 Add to your Zed settings at ~/.config/zed/settings.json (Linux) or ~/Library/Application Support/Zed/settings.json (macOS).
 
 ```vue
-{ "context_servers": { "primevue": { "command": { "path": "npx", "args": ["-y", "@primevue/mcp"] } } } }
+{ "context_servers": { "@wawjs/vue-prime": { "command": { "path": "npx", "args": ["-y", "@wawjs/vue-prime-mcp"] } } } }
 ```

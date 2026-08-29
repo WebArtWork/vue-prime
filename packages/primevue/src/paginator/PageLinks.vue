@@ -18,8 +18,8 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import Ripple from '@wawjs/vue-prime/ripple';
 
 export default {
     name: 'PageLinks',

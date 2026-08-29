@@ -1,5 +1,5 @@
 import { style } from '@wawjs/css-prime-styles/galleria';
-import BaseStyle from '@primevue/core/base/style';
+import BaseStyle from '@wawjs/vue-prime-core/base/style';
 
 const classes = {
     mask: 'p-galleria-mask p-overlay-mask p-overlay-mask-enter-active',

@@ -21,7 +21,7 @@ export default {
         return {
             code1: {
                 basic: `
-git clone https://github.com/primefaces/primevue.git
+git clone https://github.com/WebArtWork/vue-prime.git
 cd primevue
 `
             },

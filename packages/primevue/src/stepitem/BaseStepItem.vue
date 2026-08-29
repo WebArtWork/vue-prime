@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import StepItemStyle from 'primevue/stepitem/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import StepItemStyle from '@wawjs/vue-prime/stepitem/style';
 
 export default {
     name: 'BaseStepItem',

@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ProgressBarStyle from 'primevue/progressbar/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ProgressBarStyle from '@wawjs/vue-prime/progressbar/style';
 
 export default {
     name: 'BaseProgressBar',

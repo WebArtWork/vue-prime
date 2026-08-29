@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ConfirmDialogStyle from 'primevue/confirmdialog/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ConfirmDialogStyle from '@wawjs/vue-prime/confirmdialog/style';
 
 export default {
     name: 'BaseConfirmDialog',

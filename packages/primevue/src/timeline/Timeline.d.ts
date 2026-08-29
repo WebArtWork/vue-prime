@@ -2,14 +2,14 @@
  *
  * Timeline visualizes a series of chained events.
  *
- * [Live Demo](https://primevue.org/timeline)
+ * [Live Demo](https://webartwork.github.io/vue-prime/timeline)
  *
  * @module timeline
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { VNode } from 'vue';
 
 export declare type TimelinePassThroughOptionType = TimelinePassThroughAttributes | ((options: TimelinePassThroughMethodOptions) => TimelinePassThroughAttributes | string) | string | null | undefined;

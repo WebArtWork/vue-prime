@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import TreeSelectStyle from 'primevue/treeselect/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import TreeSelectStyle from '@wawjs/vue-prime/treeselect/style';
 
 export default {
     name: 'BaseTreeSelect',

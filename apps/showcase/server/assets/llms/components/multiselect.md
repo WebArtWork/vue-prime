@@ -5,7 +5,7 @@ MultiSelect is used to select multiple items from a collection.
 ## Import
 
 ```javascript
-import MultiSelect from 'primevue/multiselect';
+import MultiSelect from '@wawjs/vue-prime/multiselect';
 ```
 
 ## Accessibility
@@ -283,8 +283,8 @@ const cities = ref([
 
 <script setup>
 import { ref } from 'vue';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
-import { useToast } from "primevue/usetoast";
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
+import { useToast } from "@wawjs/vue-prime/usetoast";
 import { z } from 'zod';
 
 const toast = useToast();

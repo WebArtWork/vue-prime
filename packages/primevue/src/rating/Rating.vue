@@ -31,9 +31,9 @@
 <script>
 import { cn } from '@wawjs/css-prime-utils';
 import { focus, getFirstFocusableElement } from '@wawjs/css-prime-utils/dom';
-import BanIcon from '@primevue/icons/ban';
-import StarIcon from '@primevue/icons/star';
-import StarFillIcon from '@primevue/icons/starfill';
+import BanIcon from '@wawjs/vue-prime-icons/ban';
+import StarIcon from '@wawjs/vue-prime-icons/star';
+import StarFillIcon from '@wawjs/vue-prime-icons/starfill';
 import BaseRating from './BaseRating.vue';
 
 export default {

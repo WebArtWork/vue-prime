@@ -95,12 +95,12 @@
 </template>
 
 <script setup>
-import CalendarIcon from '@primevue/icons/calendar';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronLeftIcon from '@primevue/icons/chevronleft';
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import ChevronUpIcon from '@primevue/icons/chevronup';
-import DatePicker from 'primevue/datepicker';
+import CalendarIcon from '@wawjs/vue-prime-icons/calendar';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronLeftIcon from '@wawjs/vue-prime-icons/chevronleft';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import ChevronUpIcon from '@wawjs/vue-prime-icons/chevronup';
+import DatePicker from '@wawjs/vue-prime/datepicker';
 import { ref } from 'vue';
 import SecondaryButton from './SecondaryButton.vue';
 import { ptViewMerge } from './utils';

@@ -15,7 +15,7 @@
         <h3>Pass Through</h3>
         <p>
             The pass-through is a PrimeVue API to access the internal DOM elements of components to add arbitrary attributes. The most important attribute for Volt is the <i>class</i> to pass Tailwind utilities to the internals. It is highly
-            recommended to review the <a href="https://primevue.org/passthrough" target="_blank" rel="noopener noreferrer">pass-through documentation</a> to learn more about how Volt works.
+            recommended to review the <a href="https://webartwork.github.io/vue-prime/passthrough" target="_blank" rel="noopener noreferrer">pass-through documentation</a> to learn more about how Volt works.
         </p>
 
         <h3>Tailwind CSS</h3>

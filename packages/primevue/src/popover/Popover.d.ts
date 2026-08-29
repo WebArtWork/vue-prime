@@ -2,14 +2,14 @@
  *
  * Popover is a container component positioned as connected to its target.
  *
- * [Live Demo](https://primevue.org/popover)
+ * [Live Demo](https://webartwork.github.io/vue-prime/popover)
  *
  * @module popover
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { TransitionProps, VNode } from 'vue';
 
 export declare type PopoverPassThroughOptionType = PopoverPassThroughAttributes | ((options: PopoverPassThroughMethodOptions) => PopoverPassThroughAttributes | string) | string | null | undefined;

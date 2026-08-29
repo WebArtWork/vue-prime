@@ -45,7 +45,7 @@
 
 <script>
 import { findSingle, getHeight, getWidth, isVisible } from '@wawjs/css-prime-utils/dom';
-import SpinnerIcon from '@primevue/icons/spinner';
+import SpinnerIcon from '@wawjs/vue-prime-icons/spinner';
 import BaseVirtualScroller from './BaseVirtualScroller.vue';
 
 export default {

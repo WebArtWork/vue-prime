@@ -75,10 +75,10 @@
 
 <script>
 import { isNotEmpty, resolve } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import Ripple from '@wawjs/vue-prime/ripple';
 import { mergeProps } from 'vue';
 
 export default {

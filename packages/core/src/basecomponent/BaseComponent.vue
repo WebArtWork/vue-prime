@@ -2,9 +2,9 @@
 import { Theme, ThemeService } from '@wawjs/css-prime-styled';
 import { findSingle, isElement } from '@wawjs/css-prime-utils/dom';
 import { getKeyValue, isArray, isFunction, isNotEmpty, isString, resolve, toFlatCase } from '@wawjs/css-prime-utils/object';
-import Base from '@primevue/core/base';
-import BaseStyle from '@primevue/core/base/style';
-import { useAttrSelector } from '@primevue/core/useattrselector';
+import Base from '@wawjs/vue-prime-core/base';
+import BaseStyle from '@wawjs/vue-prime-core/base/style';
+import { useAttrSelector } from '@wawjs/vue-prime-core/useattrselector';
 import { mergeProps } from 'vue';
 import BaseComponentStyle from './style/BaseComponentStyle';
 

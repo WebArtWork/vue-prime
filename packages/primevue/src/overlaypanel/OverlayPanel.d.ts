@@ -2,13 +2,13 @@
  *
  * OverlayPanel is a container component positioned as connected to its target.
  *
- * [Live Demo](https://primevue.org/popover)
+ * [Live Demo](https://webartwork.github.io/vue-prime/popover)
  *
  * @module overlaypanel
  *
  */
-import type { DefineComponent, EmitFn } from '@primevue/core';
-import * as Popover from 'primevue/popover';
+import type { DefineComponent, EmitFn } from '@wawjs/vue-prime-core';
+import * as Popover from '@wawjs/vue-prime/popover';
 import 'vue';
 
 /**

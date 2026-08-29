@@ -135,17 +135,17 @@
 <script>
 import { getAttribute, getFirstFocusableElement, getNextElementSibling, getOuterWidth, getPreviousElementSibling, invokeElementMethod } from '@wawjs/css-prime-utils/dom';
 import { resolveFieldData } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
-import { getVNodeProp } from '@primevue/core/utils';
-import BarsIcon from '@primevue/icons/bars';
-import CheckIcon from '@primevue/icons/check';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import PencilIcon from '@primevue/icons/pencil';
-import TimesIcon from '@primevue/icons/times';
-import Button from 'primevue/button';
-import OverlayEventBus from 'primevue/overlayeventbus';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import { getVNodeProp } from '@wawjs/vue-prime-core/utils';
+import BarsIcon from '@wawjs/vue-prime-icons/bars';
+import CheckIcon from '@wawjs/vue-prime-icons/check';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import PencilIcon from '@wawjs/vue-prime-icons/pencil';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import Button from '@wawjs/vue-prime/button';
+import OverlayEventBus from '@wawjs/vue-prime/overlayeventbus';
+import Ripple from '@wawjs/vue-prime/ripple';
 import { mergeProps } from 'vue';
 import RowCheckbox from './RowCheckbox.vue';
 import RowRadioButton from './RowRadioButton.vue';

@@ -1,5 +1,5 @@
-import BaseDirective from '@primevue/core/basedirective';
-import RippleStyle from 'primevue/ripple/style';
+import BaseDirective from '@wawjs/vue-prime-core/basedirective';
+import RippleStyle from '@wawjs/vue-prime/ripple/style';
 
 const BaseRipple = BaseDirective.extend({
     style: RippleStyle

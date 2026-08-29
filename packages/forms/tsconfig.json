@@ -16,8 +16,8 @@
         "incremental": true,
         "baseUrl": ".",
         "paths": {
-            "@primevue/forms/*": ["./src/*"],
-            "@primevue/core/*": ["../../packages/core/src/*"]
+            "@wawjs/vue-prime-forms/*": ["./src/*"],
+            "@wawjs/vue-prime-core/*": ["../../packages/core/src/*"]
         }
     },
     "include": ["**/*.ts", "src/*"],

@@ -1,7 +1,7 @@
 <script>
 import { isEmpty } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
-import BaseIconStyle from '@primevue/icons/baseicon/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import BaseIconStyle from '@wawjs/vue-prime-icons/baseicon/style';
 
 export default {
     name: 'BaseIcon',

@@ -2,12 +2,12 @@
  *
  * Ripple directive adds ripple effect to the host element.
  *
- * [Live Demo](https://primevue.org/ripple)
+ * [Live Demo](https://webartwork.github.io/vue-prime/ripple)
  *
  * @module ripplestyle
  *
  */
-import type { BaseStyle } from '@primevue/core/base/style';
+import type { BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 export enum RippleClasses {
     /**

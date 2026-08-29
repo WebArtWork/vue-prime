@@ -40,7 +40,7 @@ All PrimeVue form components are designed for seamless integration with the form
 
 <script setup>
 import { reactive } from 'vue';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 
 const toast = useToast();
 
@@ -80,7 +80,7 @@ const onFormSubmit = ({ valid }) => {
 Forms add-on is available for download on npm registry.
 
 ```vue
-# Using npm npm install @primevue/forms # Using yarn yarn add @primevue/forms # Using pnpm pnpm add @primevue/forms
+# Using npm npm install @wawjs/vue-prime-forms # Using yarn yarn add @wawjs/vue-prime-forms # Using pnpm pnpm add @wawjs/vue-prime-forms
 ```
 
 ## Dynamic
@@ -150,7 +150,7 @@ This section demonstrates how to create a dynamic form using a custom Form compo
 <script setup>
 import { reactive } from 'vue';
 import { z } from 'zod';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 import DynamicForm from './dynamic/DynamicForm.vue';
 import DynamicFormControl from './dynamic/DynamicFormControl.vue';
 import DynamicFormField from './dynamic/DynamicFormField.vue';
@@ -224,12 +224,12 @@ const onFormSubmit = (text, { valid }) => {
 The form component is responsible for managing the form state and must encapsulate the form fields.
 
 ```vue
-import { Form } from '@primevue/forms';
+import { Form } from '@wawjs/vue-prime-forms';
 ```
 
 ## Resolvers
 
-Validations are implemented with the resolver property. A custom resolver is responsible for handling the validation and returning an errors object with key-value pairs where key is the form field name and value is an array of error object data. For productivity, we recommend using a schema validation library instead of building your own custom validation logic. The forms library provide built-in resolvers for popular options including Zod , Yup , Joi , Valibot , and Superstruct that can be imported from @primevue/forms/resolvers path.
+Validations are implemented with the resolver property. A custom resolver is responsible for handling the validation and returning an errors object with key-value pairs where key is the form field name and value is an array of error object data. For productivity, we recommend using a schema validation library instead of building your own custom validation logic. The forms library provide built-in resolvers for popular options including Zod , Yup , Joi , Valibot , and Superstruct that can be imported from @wawjs/vue-prime-forms/resolvers path.
 
 ```vue
 <Form v-slot="$form" :initialValues :resolver="resolver" @submit="onFormSubmit" class="flex flex-col gap-4 w-full sm:w-56">
@@ -286,15 +286,15 @@ Validations are implemented with the resolver property. A custom resolver is res
 
 <script setup>
 import { ref, watch } from 'vue';
-import { superStructResolver } from '@primevue/forms/resolvers/superstruct';
-import { valibotResolver } from '@primevue/forms/resolvers/valibot';
-import { yupResolver } from '@primevue/forms/resolvers/yup';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
+import { superStructResolver } from '@wawjs/vue-prime-forms/resolvers/superstruct';
+import { valibotResolver } from '@wawjs/vue-prime-forms/resolvers/valibot';
+import { yupResolver } from '@wawjs/vue-prime-forms/resolvers/yup';
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
 import * as s from 'superstruct';
 import * as v from 'valibot';
 import * as yup from 'yup';
 import { z } from 'zod';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 
 const toast = useToast();
 
@@ -402,7 +402,7 @@ The $form object tracks the state management of the fields. Each field is linked
 
 <script setup>
 import { ref } from 'vue';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 
 const toast = useToast();
 
@@ -487,9 +487,9 @@ The submit callback returns an object that encapsulates the form's validity, any
 
 <script setup>
 import { ref } from 'vue';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
 import { z } from 'zod';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 
 const toast = useToast();
 
@@ -584,7 +584,7 @@ Form component supports flexible validation triggers, allowing validation on val
 
 <script setup>
 import { ref } from 'vue';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 
 const toast = useToast();
 
@@ -656,9 +656,9 @@ Although PrimeVue components have built-in support for the Form API, you may sti
 
 <script setup>
 import { reactive } from 'vue';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
 import { z } from 'zod';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 
 const toast = useToast();
 
@@ -683,7 +683,7 @@ const onFormSubmit = ({ valid }) => {
 The FormField is a helper component that provides validation and tracking for input elements, offering a more flexible structure to bind PrimeVue, non-PrimeVue components or native HTML elements to Form API. Additionally, with props like validateOn\* , initialValue , resolver , and name , behaviors can be controlled directly from this component.
 
 ```vue
-import { FormField } from '@primevue/forms';
+import { FormField } from '@wawjs/vue-prime-forms';
 ```
 
 ## Non Prime Vue
@@ -726,9 +726,9 @@ Form API is not strictly tied to PrimeVue components, providing a flexible way t
 
 <script setup>
 import { reactive } from 'vue';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
 import { z } from 'zod';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 
 const toast = useToast();
 
@@ -825,13 +825,13 @@ Each FormField can have its own dedicated resolver, allowing you to define custo
 
 <script setup>
 import { reactive } from 'vue';
-import { valibotResolver } from '@primevue/forms/resolvers/valibot';
-import { yupResolver } from '@primevue/forms/resolvers/yup';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
+import { valibotResolver } from '@wawjs/vue-prime-forms/resolvers/valibot';
+import { yupResolver } from '@wawjs/vue-prime-forms/resolvers/yup';
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
 import * as v from 'valibot';
 import * as yup from 'yup';
 import { z } from 'zod';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 
 const toast = useToast();
 
@@ -915,9 +915,9 @@ It renders as a HTML div element, but this behavior can be modified using the as
 
 <script setup>
 import { reactive } from 'vue';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
 import { z } from 'zod';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 
 const toast = useToast();
 

@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import InputMaskStyle from 'primevue/inputmask/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import InputMaskStyle from '@wawjs/vue-prime/inputmask/style';
 
 export default {
     name: 'BaseInputMask',

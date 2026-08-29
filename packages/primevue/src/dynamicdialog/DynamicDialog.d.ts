@@ -2,12 +2,12 @@
  *
  * DynamicDialogs can be created dynamically with any component as the content using a DialogService.
  *
- * [Live Demo](https://primevue.org/dynamicdialog)
+ * [Live Demo](https://webartwork.github.io/vue-prime/dynamicdialog)
  *
  * @module dynamicdialog
  *
  */
-import type { DefineComponent, EmitFn } from '@primevue/core';
+import type { DefineComponent, EmitFn } from '@wawjs/vue-prime-core';
 
 /**
  * Defines valid properties in DynamicDialog component.

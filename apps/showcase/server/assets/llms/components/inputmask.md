@@ -5,7 +5,7 @@ InputMask component is used to enter input in a certain format such as numeric, 
 ## Import
 
 ```javascript
-import InputMask from 'primevue/inputmask';
+import InputMask from '@wawjs/vue-prime/inputmask';
 ```
 
 ## Accessibility
@@ -198,8 +198,8 @@ InputMask integrates seamlessly with the PrimeVue Forms library.
 
 <script setup>
 import { ref } from 'vue';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
-import { useToast } from "primevue/usetoast";
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
+import { useToast } from "@wawjs/vue-prime/usetoast";
 import { z } from 'zod';
 
 const toast = useToast();

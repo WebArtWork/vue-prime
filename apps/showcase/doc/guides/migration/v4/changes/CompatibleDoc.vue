@@ -25,8 +25,8 @@
         <h4>Important Tickets</h4>
         <p>Issue tickets with detailed information about component internal changes.</p>
         <ul class="flex flex-col gap-2 leading-normal">
-            <li><a href="https://github.com/primefaces/primevue/issues/5426" target="_blank" rel="noopener noreferrer" class="doc-link">#5426</a></li>
-            <li><a href="https://github.com/primefaces/primevue/issues/5437" target="_blank" rel="noopener noreferrer" class="doc-link">#5437</a></li>
+            <li><a href="https://github.com/WebArtWork/vue-prime/issues/5426" target="_blank" rel="noopener noreferrer" class="doc-link">#5426</a></li>
+            <li><a href="https://github.com/WebArtWork/vue-prime/issues/5437" target="_blank" rel="noopener noreferrer" class="doc-link">#5437</a></li>
         </ul>
     </DocSectionText>
 </template>

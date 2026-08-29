@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ImageCompareStyle from 'primevue/imagecompare/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ImageCompareStyle from '@wawjs/vue-prime/imagecompare/style';
 
 export default {
     name: 'BaseImageCompare',

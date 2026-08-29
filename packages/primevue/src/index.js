@@ -1,814 +1,814 @@
 /***************** PrimeVue (Auto-Generated) *****************/
 
 // Utils
-export * from 'primevue/utils';
+export * from '@wawjs/vue-prime/utils';
 
 // UseConfirm
-export * from 'primevue/useconfirm';
+export * from '@wawjs/vue-prime/useconfirm';
 
 // UseDialog
-export * from 'primevue/usedialog';
+export * from '@wawjs/vue-prime/usedialog';
 
 // UseToast
-export * from 'primevue/usetoast';
+export * from '@wawjs/vue-prime/usetoast';
 
 // UseStyle
-export * from 'primevue/usestyle';
+export * from '@wawjs/vue-prime/usestyle';
 
 // Accordion
-export * from 'primevue/accordion';
-export { default as Accordion } from 'primevue/accordion';
-export * from 'primevue/accordion/style';
-export { default as AccordionStyle } from 'primevue/accordion/style';
+export * from '@wawjs/vue-prime/accordion';
+export { default as Accordion } from '@wawjs/vue-prime/accordion';
+export * from '@wawjs/vue-prime/accordion/style';
+export { default as AccordionStyle } from '@wawjs/vue-prime/accordion/style';
 
 // AccordionContent
-export * from 'primevue/accordioncontent';
-export { default as AccordionContent } from 'primevue/accordioncontent';
-export * from 'primevue/accordioncontent/style';
-export { default as AccordionContentStyle } from 'primevue/accordioncontent/style';
+export * from '@wawjs/vue-prime/accordioncontent';
+export { default as AccordionContent } from '@wawjs/vue-prime/accordioncontent';
+export * from '@wawjs/vue-prime/accordioncontent/style';
+export { default as AccordionContentStyle } from '@wawjs/vue-prime/accordioncontent/style';
 
 // AccordionHeader
-export * from 'primevue/accordionheader';
-export { default as AccordionHeader } from 'primevue/accordionheader';
-export * from 'primevue/accordionheader/style';
-export { default as AccordionHeaderStyle } from 'primevue/accordionheader/style';
+export * from '@wawjs/vue-prime/accordionheader';
+export { default as AccordionHeader } from '@wawjs/vue-prime/accordionheader';
+export * from '@wawjs/vue-prime/accordionheader/style';
+export { default as AccordionHeaderStyle } from '@wawjs/vue-prime/accordionheader/style';
 
 // AccordionPanel
-export * from 'primevue/accordionpanel';
-export { default as AccordionPanel } from 'primevue/accordionpanel';
-export * from 'primevue/accordionpanel/style';
-export { default as AccordionPanelStyle } from 'primevue/accordionpanel/style';
+export * from '@wawjs/vue-prime/accordionpanel';
+export { default as AccordionPanel } from '@wawjs/vue-prime/accordionpanel';
+export * from '@wawjs/vue-prime/accordionpanel/style';
+export { default as AccordionPanelStyle } from '@wawjs/vue-prime/accordionpanel/style';
 
 // AccordionTab
-export * from 'primevue/accordiontab';
-export { default as AccordionTab } from 'primevue/accordiontab';
-export * from 'primevue/accordiontab/style';
-export { default as AccordionTabStyle } from 'primevue/accordiontab/style';
+export * from '@wawjs/vue-prime/accordiontab';
+export { default as AccordionTab } from '@wawjs/vue-prime/accordiontab';
+export * from '@wawjs/vue-prime/accordiontab/style';
+export { default as AccordionTabStyle } from '@wawjs/vue-prime/accordiontab/style';
 
 // AnimateOnScroll
-export * from 'primevue/animateonscroll';
-export { default as AnimateOnScroll } from 'primevue/animateonscroll';
-export * from 'primevue/animateonscroll/style';
-export { default as AnimateOnScrollStyle } from 'primevue/animateonscroll/style';
+export * from '@wawjs/vue-prime/animateonscroll';
+export { default as AnimateOnScroll } from '@wawjs/vue-prime/animateonscroll';
+export * from '@wawjs/vue-prime/animateonscroll/style';
+export { default as AnimateOnScrollStyle } from '@wawjs/vue-prime/animateonscroll/style';
 
 // AutoComplete
-export * from 'primevue/autocomplete';
-export { default as AutoComplete } from 'primevue/autocomplete';
-export * from 'primevue/autocomplete/style';
-export { default as AutoCompleteStyle } from 'primevue/autocomplete/style';
+export * from '@wawjs/vue-prime/autocomplete';
+export { default as AutoComplete } from '@wawjs/vue-prime/autocomplete';
+export * from '@wawjs/vue-prime/autocomplete/style';
+export { default as AutoCompleteStyle } from '@wawjs/vue-prime/autocomplete/style';
 
 // Avatar
-export * from 'primevue/avatar';
-export { default as Avatar } from 'primevue/avatar';
-export * from 'primevue/avatar/style';
-export { default as AvatarStyle } from 'primevue/avatar/style';
+export * from '@wawjs/vue-prime/avatar';
+export { default as Avatar } from '@wawjs/vue-prime/avatar';
+export * from '@wawjs/vue-prime/avatar/style';
+export { default as AvatarStyle } from '@wawjs/vue-prime/avatar/style';
 
 // AvatarGroup
-export * from 'primevue/avatargroup';
-export { default as AvatarGroup } from 'primevue/avatargroup';
-export * from 'primevue/avatargroup/style';
-export { default as AvatarGroupStyle } from 'primevue/avatargroup/style';
+export * from '@wawjs/vue-prime/avatargroup';
+export { default as AvatarGroup } from '@wawjs/vue-prime/avatargroup';
+export * from '@wawjs/vue-prime/avatargroup/style';
+export { default as AvatarGroupStyle } from '@wawjs/vue-prime/avatargroup/style';
 
 // Badge
-export * from 'primevue/badge';
-export { default as Badge } from 'primevue/badge';
-export * from 'primevue/badge/style';
-export { default as BadgeStyle } from 'primevue/badge/style';
+export * from '@wawjs/vue-prime/badge';
+export { default as Badge } from '@wawjs/vue-prime/badge';
+export * from '@wawjs/vue-prime/badge/style';
+export { default as BadgeStyle } from '@wawjs/vue-prime/badge/style';
 
 // BadgeDirective
-export * from 'primevue/badgedirective';
-export { default as BadgeDirective } from 'primevue/badgedirective';
-export * from 'primevue/badgedirective/style';
-export { default as BadgeDirectiveStyle } from 'primevue/badgedirective/style';
+export * from '@wawjs/vue-prime/badgedirective';
+export { default as BadgeDirective } from '@wawjs/vue-prime/badgedirective';
+export * from '@wawjs/vue-prime/badgedirective/style';
+export { default as BadgeDirectiveStyle } from '@wawjs/vue-prime/badgedirective/style';
 
 // BlockUI
-export * from 'primevue/blockui';
-export { default as BlockUI } from 'primevue/blockui';
-export * from 'primevue/blockui/style';
-export { default as BlockUIStyle } from 'primevue/blockui/style';
+export * from '@wawjs/vue-prime/blockui';
+export { default as BlockUI } from '@wawjs/vue-prime/blockui';
+export * from '@wawjs/vue-prime/blockui/style';
+export { default as BlockUIStyle } from '@wawjs/vue-prime/blockui/style';
 
 // Breadcrumb
-export * from 'primevue/breadcrumb';
-export { default as Breadcrumb } from 'primevue/breadcrumb';
-export * from 'primevue/breadcrumb/style';
-export { default as BreadcrumbStyle } from 'primevue/breadcrumb/style';
+export * from '@wawjs/vue-prime/breadcrumb';
+export { default as Breadcrumb } from '@wawjs/vue-prime/breadcrumb';
+export * from '@wawjs/vue-prime/breadcrumb/style';
+export { default as BreadcrumbStyle } from '@wawjs/vue-prime/breadcrumb/style';
 
 // Button
-export * from 'primevue/button';
-export { default as Button } from 'primevue/button';
-export * from 'primevue/button/style';
-export { default as ButtonStyle } from 'primevue/button/style';
+export * from '@wawjs/vue-prime/button';
+export { default as Button } from '@wawjs/vue-prime/button';
+export * from '@wawjs/vue-prime/button/style';
+export { default as ButtonStyle } from '@wawjs/vue-prime/button/style';
 
 // ButtonGroup
-export * from 'primevue/buttongroup';
-export { default as ButtonGroup } from 'primevue/buttongroup';
-export * from 'primevue/buttongroup/style';
-export { default as ButtonGroupStyle } from 'primevue/buttongroup/style';
+export * from '@wawjs/vue-prime/buttongroup';
+export { default as ButtonGroup } from '@wawjs/vue-prime/buttongroup';
+export * from '@wawjs/vue-prime/buttongroup/style';
+export { default as ButtonGroupStyle } from '@wawjs/vue-prime/buttongroup/style';
 
 // Calendar
-export * from 'primevue/calendar';
-export { default as Calendar } from 'primevue/calendar';
-export * from 'primevue/calendar/style';
-export { default as CalendarStyle } from 'primevue/calendar/style';
+export * from '@wawjs/vue-prime/calendar';
+export { default as Calendar } from '@wawjs/vue-prime/calendar';
+export * from '@wawjs/vue-prime/calendar/style';
+export { default as CalendarStyle } from '@wawjs/vue-prime/calendar/style';
 
 // Card
-export * from 'primevue/card';
-export { default as Card } from 'primevue/card';
-export * from 'primevue/card/style';
-export { default as CardStyle } from 'primevue/card/style';
+export * from '@wawjs/vue-prime/card';
+export { default as Card } from '@wawjs/vue-prime/card';
+export * from '@wawjs/vue-prime/card/style';
+export { default as CardStyle } from '@wawjs/vue-prime/card/style';
 
 // Carousel
-export * from 'primevue/carousel';
-export { default as Carousel } from 'primevue/carousel';
-export * from 'primevue/carousel/style';
-export { default as CarouselStyle } from 'primevue/carousel/style';
+export * from '@wawjs/vue-prime/carousel';
+export { default as Carousel } from '@wawjs/vue-prime/carousel';
+export * from '@wawjs/vue-prime/carousel/style';
+export { default as CarouselStyle } from '@wawjs/vue-prime/carousel/style';
 
 // CascadeSelect
-export * from 'primevue/cascadeselect';
-export { default as CascadeSelect } from 'primevue/cascadeselect';
-export * from 'primevue/cascadeselect/style';
-export { default as CascadeSelectStyle } from 'primevue/cascadeselect/style';
+export * from '@wawjs/vue-prime/cascadeselect';
+export { default as CascadeSelect } from '@wawjs/vue-prime/cascadeselect';
+export * from '@wawjs/vue-prime/cascadeselect/style';
+export { default as CascadeSelectStyle } from '@wawjs/vue-prime/cascadeselect/style';
 
 // Checkbox
-export * from 'primevue/checkbox';
-export { default as Checkbox } from 'primevue/checkbox';
-export * from 'primevue/checkbox/style';
-export { default as CheckboxStyle } from 'primevue/checkbox/style';
+export * from '@wawjs/vue-prime/checkbox';
+export { default as Checkbox } from '@wawjs/vue-prime/checkbox';
+export * from '@wawjs/vue-prime/checkbox/style';
+export { default as CheckboxStyle } from '@wawjs/vue-prime/checkbox/style';
 
 // CheckboxGroup
-export * from 'primevue/checkboxgroup';
-export { default as CheckboxGroup } from 'primevue/checkboxgroup';
-export * from 'primevue/checkboxgroup/style';
-export { default as CheckboxGroupStyle } from 'primevue/checkboxgroup/style';
+export * from '@wawjs/vue-prime/checkboxgroup';
+export { default as CheckboxGroup } from '@wawjs/vue-prime/checkboxgroup';
+export * from '@wawjs/vue-prime/checkboxgroup/style';
+export { default as CheckboxGroupStyle } from '@wawjs/vue-prime/checkboxgroup/style';
 
 // Chip
-export * from 'primevue/chip';
-export { default as Chip } from 'primevue/chip';
-export * from 'primevue/chip/style';
-export { default as ChipStyle } from 'primevue/chip/style';
+export * from '@wawjs/vue-prime/chip';
+export { default as Chip } from '@wawjs/vue-prime/chip';
+export * from '@wawjs/vue-prime/chip/style';
+export { default as ChipStyle } from '@wawjs/vue-prime/chip/style';
 
 // Chips
-export * from 'primevue/chips';
-export { default as Chips } from 'primevue/chips';
-export * from 'primevue/chips/style';
-export { default as ChipsStyle } from 'primevue/chips/style';
+export * from '@wawjs/vue-prime/chips';
+export { default as Chips } from '@wawjs/vue-prime/chips';
+export * from '@wawjs/vue-prime/chips/style';
+export { default as ChipsStyle } from '@wawjs/vue-prime/chips/style';
 
 // ColorPicker
-export * from 'primevue/colorpicker';
-export { default as ColorPicker } from 'primevue/colorpicker';
-export * from 'primevue/colorpicker/style';
-export { default as ColorPickerStyle } from 'primevue/colorpicker/style';
+export * from '@wawjs/vue-prime/colorpicker';
+export { default as ColorPicker } from '@wawjs/vue-prime/colorpicker';
+export * from '@wawjs/vue-prime/colorpicker/style';
+export { default as ColorPickerStyle } from '@wawjs/vue-prime/colorpicker/style';
 
 // Column
-export * from 'primevue/column';
-export { default as Column } from 'primevue/column';
-export * from 'primevue/column/style';
-export { default as ColumnStyle } from 'primevue/column/style';
+export * from '@wawjs/vue-prime/column';
+export { default as Column } from '@wawjs/vue-prime/column';
+export * from '@wawjs/vue-prime/column/style';
+export { default as ColumnStyle } from '@wawjs/vue-prime/column/style';
 
 // ColumnGroup
-export * from 'primevue/columngroup';
-export { default as ColumnGroup } from 'primevue/columngroup';
-export * from 'primevue/columngroup/style';
-export { default as ColumnGroupStyle } from 'primevue/columngroup/style';
+export * from '@wawjs/vue-prime/columngroup';
+export { default as ColumnGroup } from '@wawjs/vue-prime/columngroup';
+export * from '@wawjs/vue-prime/columngroup/style';
+export { default as ColumnGroupStyle } from '@wawjs/vue-prime/columngroup/style';
 
 // Config
-export * from 'primevue/config';
-export { default as Config } from 'primevue/config';
+export * from '@wawjs/vue-prime/config';
+export { default as Config } from '@wawjs/vue-prime/config';
 
 // ConfirmationEventBus
-export * from 'primevue/confirmationeventbus';
-export { default as ConfirmationEventBus } from 'primevue/confirmationeventbus';
+export * from '@wawjs/vue-prime/confirmationeventbus';
+export { default as ConfirmationEventBus } from '@wawjs/vue-prime/confirmationeventbus';
 
 // ConfirmationService
-export * from 'primevue/confirmationservice';
-export { default as ConfirmationService } from 'primevue/confirmationservice';
+export * from '@wawjs/vue-prime/confirmationservice';
+export { default as ConfirmationService } from '@wawjs/vue-prime/confirmationservice';
 
 // ConfirmDialog
-export * from 'primevue/confirmdialog';
-export { default as ConfirmDialog } from 'primevue/confirmdialog';
-export * from 'primevue/confirmdialog/style';
-export { default as ConfirmDialogStyle } from 'primevue/confirmdialog/style';
+export * from '@wawjs/vue-prime/confirmdialog';
+export { default as ConfirmDialog } from '@wawjs/vue-prime/confirmdialog';
+export * from '@wawjs/vue-prime/confirmdialog/style';
+export { default as ConfirmDialogStyle } from '@wawjs/vue-prime/confirmdialog/style';
 
 // ConfirmPopup
-export * from 'primevue/confirmpopup';
-export { default as ConfirmPopup } from 'primevue/confirmpopup';
-export * from 'primevue/confirmpopup/style';
-export { default as ConfirmPopupStyle } from 'primevue/confirmpopup/style';
+export * from '@wawjs/vue-prime/confirmpopup';
+export { default as ConfirmPopup } from '@wawjs/vue-prime/confirmpopup';
+export * from '@wawjs/vue-prime/confirmpopup/style';
+export { default as ConfirmPopupStyle } from '@wawjs/vue-prime/confirmpopup/style';
 
 // ContextMenu
-export * from 'primevue/contextmenu';
-export { default as ContextMenu } from 'primevue/contextmenu';
-export * from 'primevue/contextmenu/style';
-export { default as ContextMenuStyle } from 'primevue/contextmenu/style';
+export * from '@wawjs/vue-prime/contextmenu';
+export { default as ContextMenu } from '@wawjs/vue-prime/contextmenu';
+export * from '@wawjs/vue-prime/contextmenu/style';
+export { default as ContextMenuStyle } from '@wawjs/vue-prime/contextmenu/style';
 
 // DataTable
-export * from 'primevue/datatable';
-export { default as DataTable } from 'primevue/datatable';
-export * from 'primevue/datatable/style';
-export { default as DataTableStyle } from 'primevue/datatable/style';
+export * from '@wawjs/vue-prime/datatable';
+export { default as DataTable } from '@wawjs/vue-prime/datatable';
+export * from '@wawjs/vue-prime/datatable/style';
+export { default as DataTableStyle } from '@wawjs/vue-prime/datatable/style';
 
 // DataView
-export * from 'primevue/dataview';
-export { default as DataView } from 'primevue/dataview';
-export * from 'primevue/dataview/style';
-export { default as DataViewStyle } from 'primevue/dataview/style';
+export * from '@wawjs/vue-prime/dataview';
+export { default as DataView } from '@wawjs/vue-prime/dataview';
+export * from '@wawjs/vue-prime/dataview/style';
+export { default as DataViewStyle } from '@wawjs/vue-prime/dataview/style';
 
 // DatePicker
-export * from 'primevue/datepicker';
-export { default as DatePicker } from 'primevue/datepicker';
-export * from 'primevue/datepicker/style';
-export { default as DatePickerStyle } from 'primevue/datepicker/style';
+export * from '@wawjs/vue-prime/datepicker';
+export { default as DatePicker } from '@wawjs/vue-prime/datepicker';
+export * from '@wawjs/vue-prime/datepicker/style';
+export { default as DatePickerStyle } from '@wawjs/vue-prime/datepicker/style';
 
 // DeferredContent
-export * from 'primevue/deferredcontent';
-export { default as DeferredContent } from 'primevue/deferredcontent';
-export * from 'primevue/deferredcontent/style';
-export { default as DeferredContentStyle } from 'primevue/deferredcontent/style';
+export * from '@wawjs/vue-prime/deferredcontent';
+export { default as DeferredContent } from '@wawjs/vue-prime/deferredcontent';
+export * from '@wawjs/vue-prime/deferredcontent/style';
+export { default as DeferredContentStyle } from '@wawjs/vue-prime/deferredcontent/style';
 
 // Dialog
-export * from 'primevue/dialog';
-export { default as Dialog } from 'primevue/dialog';
-export * from 'primevue/dialog/style';
-export { default as DialogStyle } from 'primevue/dialog/style';
+export * from '@wawjs/vue-prime/dialog';
+export { default as Dialog } from '@wawjs/vue-prime/dialog';
+export * from '@wawjs/vue-prime/dialog/style';
+export { default as DialogStyle } from '@wawjs/vue-prime/dialog/style';
 
 // DialogService
-export * from 'primevue/dialogservice';
-export { default as DialogService } from 'primevue/dialogservice';
+export * from '@wawjs/vue-prime/dialogservice';
+export { default as DialogService } from '@wawjs/vue-prime/dialogservice';
 
 // Divider
-export * from 'primevue/divider';
-export { default as Divider } from 'primevue/divider';
-export * from 'primevue/divider/style';
-export { default as DividerStyle } from 'primevue/divider/style';
+export * from '@wawjs/vue-prime/divider';
+export { default as Divider } from '@wawjs/vue-prime/divider';
+export * from '@wawjs/vue-prime/divider/style';
+export { default as DividerStyle } from '@wawjs/vue-prime/divider/style';
 
 // Dock
-export * from 'primevue/dock';
-export { default as Dock } from 'primevue/dock';
-export * from 'primevue/dock/style';
-export { default as DockStyle } from 'primevue/dock/style';
+export * from '@wawjs/vue-prime/dock';
+export { default as Dock } from '@wawjs/vue-prime/dock';
+export * from '@wawjs/vue-prime/dock/style';
+export { default as DockStyle } from '@wawjs/vue-prime/dock/style';
 
 // Drawer
-export * from 'primevue/drawer';
-export { default as Drawer } from 'primevue/drawer';
-export * from 'primevue/drawer/style';
-export { default as DrawerStyle } from 'primevue/drawer/style';
+export * from '@wawjs/vue-prime/drawer';
+export { default as Drawer } from '@wawjs/vue-prime/drawer';
+export * from '@wawjs/vue-prime/drawer/style';
+export { default as DrawerStyle } from '@wawjs/vue-prime/drawer/style';
 
 // Dropdown
-export * from 'primevue/dropdown';
-export { default as Dropdown } from 'primevue/dropdown';
-export * from 'primevue/dropdown/style';
-export { default as DropdownStyle } from 'primevue/dropdown/style';
+export * from '@wawjs/vue-prime/dropdown';
+export { default as Dropdown } from '@wawjs/vue-prime/dropdown';
+export * from '@wawjs/vue-prime/dropdown/style';
+export { default as DropdownStyle } from '@wawjs/vue-prime/dropdown/style';
 
 // DynamicDialog
-export * from 'primevue/dynamicdialog';
-export { default as DynamicDialog } from 'primevue/dynamicdialog';
-export * from 'primevue/dynamicdialog/style';
-export { default as DynamicDialogStyle } from 'primevue/dynamicdialog/style';
+export * from '@wawjs/vue-prime/dynamicdialog';
+export { default as DynamicDialog } from '@wawjs/vue-prime/dynamicdialog';
+export * from '@wawjs/vue-prime/dynamicdialog/style';
+export { default as DynamicDialogStyle } from '@wawjs/vue-prime/dynamicdialog/style';
 
 // DynamicDialogEventBus
-export * from 'primevue/dynamicdialogeventbus';
-export { default as DynamicDialogEventBus } from 'primevue/dynamicdialogeventbus';
+export * from '@wawjs/vue-prime/dynamicdialogeventbus';
+export { default as DynamicDialogEventBus } from '@wawjs/vue-prime/dynamicdialogeventbus';
 
 // Fieldset
-export * from 'primevue/fieldset';
-export { default as Fieldset } from 'primevue/fieldset';
-export * from 'primevue/fieldset/style';
-export { default as FieldsetStyle } from 'primevue/fieldset/style';
+export * from '@wawjs/vue-prime/fieldset';
+export { default as Fieldset } from '@wawjs/vue-prime/fieldset';
+export * from '@wawjs/vue-prime/fieldset/style';
+export { default as FieldsetStyle } from '@wawjs/vue-prime/fieldset/style';
 
 // FileUpload
-export * from 'primevue/fileupload';
-export { default as FileUpload } from 'primevue/fileupload';
-export * from 'primevue/fileupload/style';
-export { default as FileUploadStyle } from 'primevue/fileupload/style';
+export * from '@wawjs/vue-prime/fileupload';
+export { default as FileUpload } from '@wawjs/vue-prime/fileupload';
+export * from '@wawjs/vue-prime/fileupload/style';
+export { default as FileUploadStyle } from '@wawjs/vue-prime/fileupload/style';
 
 // FloatLabel
-export * from 'primevue/floatlabel';
-export { default as FloatLabel } from 'primevue/floatlabel';
-export * from 'primevue/floatlabel/style';
-export { default as FloatLabelStyle } from 'primevue/floatlabel/style';
+export * from '@wawjs/vue-prime/floatlabel';
+export { default as FloatLabel } from '@wawjs/vue-prime/floatlabel';
+export * from '@wawjs/vue-prime/floatlabel/style';
+export { default as FloatLabelStyle } from '@wawjs/vue-prime/floatlabel/style';
 
 // Fluid
-export * from 'primevue/fluid';
-export { default as Fluid } from 'primevue/fluid';
-export * from 'primevue/fluid/style';
-export { default as FluidStyle } from 'primevue/fluid/style';
+export * from '@wawjs/vue-prime/fluid';
+export { default as Fluid } from '@wawjs/vue-prime/fluid';
+export * from '@wawjs/vue-prime/fluid/style';
+export { default as FluidStyle } from '@wawjs/vue-prime/fluid/style';
 
 // FocusTrap
-export * from 'primevue/focustrap';
-export { default as FocusTrap } from 'primevue/focustrap';
-export * from 'primevue/focustrap/style';
-export { default as FocusTrapStyle } from 'primevue/focustrap/style';
+export * from '@wawjs/vue-prime/focustrap';
+export { default as FocusTrap } from '@wawjs/vue-prime/focustrap';
+export * from '@wawjs/vue-prime/focustrap/style';
+export { default as FocusTrapStyle } from '@wawjs/vue-prime/focustrap/style';
 
 // Galleria
-export * from 'primevue/galleria';
-export { default as Galleria } from 'primevue/galleria';
-export * from 'primevue/galleria/style';
-export { default as GalleriaStyle } from 'primevue/galleria/style';
+export * from '@wawjs/vue-prime/galleria';
+export { default as Galleria } from '@wawjs/vue-prime/galleria';
+export * from '@wawjs/vue-prime/galleria/style';
+export { default as GalleriaStyle } from '@wawjs/vue-prime/galleria/style';
 
 // IconField
-export * from 'primevue/iconfield';
-export { default as IconField } from 'primevue/iconfield';
-export * from 'primevue/iconfield/style';
-export { default as IconFieldStyle } from 'primevue/iconfield/style';
+export * from '@wawjs/vue-prime/iconfield';
+export { default as IconField } from '@wawjs/vue-prime/iconfield';
+export * from '@wawjs/vue-prime/iconfield/style';
+export { default as IconFieldStyle } from '@wawjs/vue-prime/iconfield/style';
 
 // IftaLabel
-export * from 'primevue/iftalabel';
-export { default as IftaLabel } from 'primevue/iftalabel';
-export * from 'primevue/iftalabel/style';
-export { default as IftaLabelStyle } from 'primevue/iftalabel/style';
+export * from '@wawjs/vue-prime/iftalabel';
+export { default as IftaLabel } from '@wawjs/vue-prime/iftalabel';
+export * from '@wawjs/vue-prime/iftalabel/style';
+export { default as IftaLabelStyle } from '@wawjs/vue-prime/iftalabel/style';
 
 // Image
-export * from 'primevue/image';
-export { default as Image } from 'primevue/image';
-export * from 'primevue/image/style';
-export { default as ImageStyle } from 'primevue/image/style';
+export * from '@wawjs/vue-prime/image';
+export { default as Image } from '@wawjs/vue-prime/image';
+export * from '@wawjs/vue-prime/image/style';
+export { default as ImageStyle } from '@wawjs/vue-prime/image/style';
 
 // ImageCompare
-export * from 'primevue/imagecompare';
-export { default as ImageCompare } from 'primevue/imagecompare';
-export * from 'primevue/imagecompare/style';
-export { default as ImageCompareStyle } from 'primevue/imagecompare/style';
+export * from '@wawjs/vue-prime/imagecompare';
+export { default as ImageCompare } from '@wawjs/vue-prime/imagecompare';
+export * from '@wawjs/vue-prime/imagecompare/style';
+export { default as ImageCompareStyle } from '@wawjs/vue-prime/imagecompare/style';
 
 // InlineMessage
-export * from 'primevue/inlinemessage';
-export { default as InlineMessage } from 'primevue/inlinemessage';
-export * from 'primevue/inlinemessage/style';
-export { default as InlineMessageStyle } from 'primevue/inlinemessage/style';
+export * from '@wawjs/vue-prime/inlinemessage';
+export { default as InlineMessage } from '@wawjs/vue-prime/inlinemessage';
+export * from '@wawjs/vue-prime/inlinemessage/style';
+export { default as InlineMessageStyle } from '@wawjs/vue-prime/inlinemessage/style';
 
 // Inplace
-export * from 'primevue/inplace';
-export { default as Inplace } from 'primevue/inplace';
-export * from 'primevue/inplace/style';
-export { default as InplaceStyle } from 'primevue/inplace/style';
+export * from '@wawjs/vue-prime/inplace';
+export { default as Inplace } from '@wawjs/vue-prime/inplace';
+export * from '@wawjs/vue-prime/inplace/style';
+export { default as InplaceStyle } from '@wawjs/vue-prime/inplace/style';
 
 // InputChips
-export * from 'primevue/inputchips';
-export { default as InputChips } from 'primevue/inputchips';
-export * from 'primevue/inputchips/style';
-export { default as InputChipsStyle } from 'primevue/inputchips/style';
+export * from '@wawjs/vue-prime/inputchips';
+export { default as InputChips } from '@wawjs/vue-prime/inputchips';
+export * from '@wawjs/vue-prime/inputchips/style';
+export { default as InputChipsStyle } from '@wawjs/vue-prime/inputchips/style';
 
 // InputGroup
-export * from 'primevue/inputgroup';
-export { default as InputGroup } from 'primevue/inputgroup';
-export * from 'primevue/inputgroup/style';
-export { default as InputGroupStyle } from 'primevue/inputgroup/style';
+export * from '@wawjs/vue-prime/inputgroup';
+export { default as InputGroup } from '@wawjs/vue-prime/inputgroup';
+export * from '@wawjs/vue-prime/inputgroup/style';
+export { default as InputGroupStyle } from '@wawjs/vue-prime/inputgroup/style';
 
 // InputGroupAddon
-export * from 'primevue/inputgroupaddon';
-export { default as InputGroupAddon } from 'primevue/inputgroupaddon';
-export * from 'primevue/inputgroupaddon/style';
-export { default as InputGroupAddonStyle } from 'primevue/inputgroupaddon/style';
+export * from '@wawjs/vue-prime/inputgroupaddon';
+export { default as InputGroupAddon } from '@wawjs/vue-prime/inputgroupaddon';
+export * from '@wawjs/vue-prime/inputgroupaddon/style';
+export { default as InputGroupAddonStyle } from '@wawjs/vue-prime/inputgroupaddon/style';
 
 // InputIcon
-export * from 'primevue/inputicon';
-export { default as InputIcon } from 'primevue/inputicon';
-export * from 'primevue/inputicon/style';
-export { default as InputIconStyle } from 'primevue/inputicon/style';
+export * from '@wawjs/vue-prime/inputicon';
+export { default as InputIcon } from '@wawjs/vue-prime/inputicon';
+export * from '@wawjs/vue-prime/inputicon/style';
+export { default as InputIconStyle } from '@wawjs/vue-prime/inputicon/style';
 
 // InputMask
-export * from 'primevue/inputmask';
-export { default as InputMask } from 'primevue/inputmask';
-export * from 'primevue/inputmask/style';
-export { default as InputMaskStyle } from 'primevue/inputmask/style';
+export * from '@wawjs/vue-prime/inputmask';
+export { default as InputMask } from '@wawjs/vue-prime/inputmask';
+export * from '@wawjs/vue-prime/inputmask/style';
+export { default as InputMaskStyle } from '@wawjs/vue-prime/inputmask/style';
 
 // InputNumber
-export * from 'primevue/inputnumber';
-export { default as InputNumber } from 'primevue/inputnumber';
-export * from 'primevue/inputnumber/style';
-export { default as InputNumberStyle } from 'primevue/inputnumber/style';
+export * from '@wawjs/vue-prime/inputnumber';
+export { default as InputNumber } from '@wawjs/vue-prime/inputnumber';
+export * from '@wawjs/vue-prime/inputnumber/style';
+export { default as InputNumberStyle } from '@wawjs/vue-prime/inputnumber/style';
 
 // InputOtp
-export * from 'primevue/inputotp';
-export { default as InputOtp } from 'primevue/inputotp';
-export * from 'primevue/inputotp/style';
-export { default as InputOtpStyle } from 'primevue/inputotp/style';
+export * from '@wawjs/vue-prime/inputotp';
+export { default as InputOtp } from '@wawjs/vue-prime/inputotp';
+export * from '@wawjs/vue-prime/inputotp/style';
+export { default as InputOtpStyle } from '@wawjs/vue-prime/inputotp/style';
 
 // InputSwitch
-export * from 'primevue/inputswitch';
-export { default as InputSwitch } from 'primevue/inputswitch';
-export * from 'primevue/inputswitch/style';
-export { default as InputSwitchStyle } from 'primevue/inputswitch/style';
+export * from '@wawjs/vue-prime/inputswitch';
+export { default as InputSwitch } from '@wawjs/vue-prime/inputswitch';
+export * from '@wawjs/vue-prime/inputswitch/style';
+export { default as InputSwitchStyle } from '@wawjs/vue-prime/inputswitch/style';
 
 // InputText
-export * from 'primevue/inputtext';
-export { default as InputText } from 'primevue/inputtext';
-export * from 'primevue/inputtext/style';
-export { default as InputTextStyle } from 'primevue/inputtext/style';
+export * from '@wawjs/vue-prime/inputtext';
+export { default as InputText } from '@wawjs/vue-prime/inputtext';
+export * from '@wawjs/vue-prime/inputtext/style';
+export { default as InputTextStyle } from '@wawjs/vue-prime/inputtext/style';
 
 // KeyFilter
-export * from 'primevue/keyfilter';
-export { default as KeyFilter } from 'primevue/keyfilter';
-export * from 'primevue/keyfilter/style';
-export { default as KeyFilterStyle } from 'primevue/keyfilter/style';
+export * from '@wawjs/vue-prime/keyfilter';
+export { default as KeyFilter } from '@wawjs/vue-prime/keyfilter';
+export * from '@wawjs/vue-prime/keyfilter/style';
+export { default as KeyFilterStyle } from '@wawjs/vue-prime/keyfilter/style';
 
 // Knob
-export * from 'primevue/knob';
-export { default as Knob } from 'primevue/knob';
-export * from 'primevue/knob/style';
-export { default as KnobStyle } from 'primevue/knob/style';
+export * from '@wawjs/vue-prime/knob';
+export { default as Knob } from '@wawjs/vue-prime/knob';
+export * from '@wawjs/vue-prime/knob/style';
+export { default as KnobStyle } from '@wawjs/vue-prime/knob/style';
 
 // Listbox
-export * from 'primevue/listbox';
-export { default as Listbox } from 'primevue/listbox';
-export * from 'primevue/listbox/style';
-export { default as ListboxStyle } from 'primevue/listbox/style';
+export * from '@wawjs/vue-prime/listbox';
+export { default as Listbox } from '@wawjs/vue-prime/listbox';
+export * from '@wawjs/vue-prime/listbox/style';
+export { default as ListboxStyle } from '@wawjs/vue-prime/listbox/style';
 
 // MegaMenu
-export * from 'primevue/megamenu';
-export { default as MegaMenu } from 'primevue/megamenu';
-export * from 'primevue/megamenu/style';
-export { default as MegaMenuStyle } from 'primevue/megamenu/style';
+export * from '@wawjs/vue-prime/megamenu';
+export { default as MegaMenu } from '@wawjs/vue-prime/megamenu';
+export * from '@wawjs/vue-prime/megamenu/style';
+export { default as MegaMenuStyle } from '@wawjs/vue-prime/megamenu/style';
 
 // Menu
-export * from 'primevue/menu';
-export { default as Menu } from 'primevue/menu';
-export * from 'primevue/menu/style';
-export { default as MenuStyle } from 'primevue/menu/style';
+export * from '@wawjs/vue-prime/menu';
+export { default as Menu } from '@wawjs/vue-prime/menu';
+export * from '@wawjs/vue-prime/menu/style';
+export { default as MenuStyle } from '@wawjs/vue-prime/menu/style';
 
 // Menubar
-export * from 'primevue/menubar';
-export { default as Menubar } from 'primevue/menubar';
-export * from 'primevue/menubar/style';
-export { default as MenubarStyle } from 'primevue/menubar/style';
+export * from '@wawjs/vue-prime/menubar';
+export { default as Menubar } from '@wawjs/vue-prime/menubar';
+export * from '@wawjs/vue-prime/menubar/style';
+export { default as MenubarStyle } from '@wawjs/vue-prime/menubar/style';
 
 // Message
-export * from 'primevue/message';
-export { default as Message } from 'primevue/message';
-export * from 'primevue/message/style';
-export { default as MessageStyle } from 'primevue/message/style';
+export * from '@wawjs/vue-prime/message';
+export { default as Message } from '@wawjs/vue-prime/message';
+export * from '@wawjs/vue-prime/message/style';
+export { default as MessageStyle } from '@wawjs/vue-prime/message/style';
 
 // MeterGroup
-export * from 'primevue/metergroup';
-export { default as MeterGroup } from 'primevue/metergroup';
-export * from 'primevue/metergroup/style';
-export { default as MeterGroupStyle } from 'primevue/metergroup/style';
+export * from '@wawjs/vue-prime/metergroup';
+export { default as MeterGroup } from '@wawjs/vue-prime/metergroup';
+export * from '@wawjs/vue-prime/metergroup/style';
+export { default as MeterGroupStyle } from '@wawjs/vue-prime/metergroup/style';
 
 // MultiSelect
-export * from 'primevue/multiselect';
-export { default as MultiSelect } from 'primevue/multiselect';
-export * from 'primevue/multiselect/style';
-export { default as MultiSelectStyle } from 'primevue/multiselect/style';
+export * from '@wawjs/vue-prime/multiselect';
+export { default as MultiSelect } from '@wawjs/vue-prime/multiselect';
+export * from '@wawjs/vue-prime/multiselect/style';
+export { default as MultiSelectStyle } from '@wawjs/vue-prime/multiselect/style';
 
 // OrderList
-export * from 'primevue/orderlist';
-export { default as OrderList } from 'primevue/orderlist';
-export * from 'primevue/orderlist/style';
-export { default as OrderListStyle } from 'primevue/orderlist/style';
+export * from '@wawjs/vue-prime/orderlist';
+export { default as OrderList } from '@wawjs/vue-prime/orderlist';
+export * from '@wawjs/vue-prime/orderlist/style';
+export { default as OrderListStyle } from '@wawjs/vue-prime/orderlist/style';
 
 // OrganizationChart
-export * from 'primevue/organizationchart';
-export { default as OrganizationChart } from 'primevue/organizationchart';
-export * from 'primevue/organizationchart/style';
-export { default as OrganizationChartStyle } from 'primevue/organizationchart/style';
+export * from '@wawjs/vue-prime/organizationchart';
+export { default as OrganizationChart } from '@wawjs/vue-prime/organizationchart';
+export * from '@wawjs/vue-prime/organizationchart/style';
+export { default as OrganizationChartStyle } from '@wawjs/vue-prime/organizationchart/style';
 
 // OverlayBadge
-export * from 'primevue/overlaybadge';
-export { default as OverlayBadge } from 'primevue/overlaybadge';
-export * from 'primevue/overlaybadge/style';
-export { default as OverlayBadgeStyle } from 'primevue/overlaybadge/style';
+export * from '@wawjs/vue-prime/overlaybadge';
+export { default as OverlayBadge } from '@wawjs/vue-prime/overlaybadge';
+export * from '@wawjs/vue-prime/overlaybadge/style';
+export { default as OverlayBadgeStyle } from '@wawjs/vue-prime/overlaybadge/style';
 
 // OverlayEventBus
-export * from 'primevue/overlayeventbus';
-export { default as OverlayEventBus } from 'primevue/overlayeventbus';
+export * from '@wawjs/vue-prime/overlayeventbus';
+export { default as OverlayEventBus } from '@wawjs/vue-prime/overlayeventbus';
 
 // OverlayPanel
-export * from 'primevue/overlaypanel';
-export { default as OverlayPanel } from 'primevue/overlaypanel';
-export * from 'primevue/overlaypanel/style';
-export { default as OverlayPanelStyle } from 'primevue/overlaypanel/style';
+export * from '@wawjs/vue-prime/overlaypanel';
+export { default as OverlayPanel } from '@wawjs/vue-prime/overlaypanel';
+export * from '@wawjs/vue-prime/overlaypanel/style';
+export { default as OverlayPanelStyle } from '@wawjs/vue-prime/overlaypanel/style';
 
 // Paginator
-export * from 'primevue/paginator';
-export { default as Paginator } from 'primevue/paginator';
-export * from 'primevue/paginator/style';
-export { default as PaginatorStyle } from 'primevue/paginator/style';
+export * from '@wawjs/vue-prime/paginator';
+export { default as Paginator } from '@wawjs/vue-prime/paginator';
+export * from '@wawjs/vue-prime/paginator/style';
+export { default as PaginatorStyle } from '@wawjs/vue-prime/paginator/style';
 
 // Panel
-export * from 'primevue/panel';
-export { default as Panel } from 'primevue/panel';
-export * from 'primevue/panel/style';
-export { default as PanelStyle } from 'primevue/panel/style';
+export * from '@wawjs/vue-prime/panel';
+export { default as Panel } from '@wawjs/vue-prime/panel';
+export * from '@wawjs/vue-prime/panel/style';
+export { default as PanelStyle } from '@wawjs/vue-prime/panel/style';
 
 // PanelMenu
-export * from 'primevue/panelmenu';
-export { default as PanelMenu } from 'primevue/panelmenu';
-export * from 'primevue/panelmenu/style';
-export { default as PanelMenuStyle } from 'primevue/panelmenu/style';
+export * from '@wawjs/vue-prime/panelmenu';
+export { default as PanelMenu } from '@wawjs/vue-prime/panelmenu';
+export * from '@wawjs/vue-prime/panelmenu/style';
+export { default as PanelMenuStyle } from '@wawjs/vue-prime/panelmenu/style';
 
 // Password
-export * from 'primevue/password';
-export { default as Password } from 'primevue/password';
-export * from 'primevue/password/style';
-export { default as PasswordStyle } from 'primevue/password/style';
+export * from '@wawjs/vue-prime/password';
+export { default as Password } from '@wawjs/vue-prime/password';
+export * from '@wawjs/vue-prime/password/style';
+export { default as PasswordStyle } from '@wawjs/vue-prime/password/style';
 
 // PickList
-export * from 'primevue/picklist';
-export { default as PickList } from 'primevue/picklist';
-export * from 'primevue/picklist/style';
-export { default as PickListStyle } from 'primevue/picklist/style';
+export * from '@wawjs/vue-prime/picklist';
+export { default as PickList } from '@wawjs/vue-prime/picklist';
+export * from '@wawjs/vue-prime/picklist/style';
+export { default as PickListStyle } from '@wawjs/vue-prime/picklist/style';
 
 // Popover
-export * from 'primevue/popover';
-export { default as Popover } from 'primevue/popover';
-export * from 'primevue/popover/style';
-export { default as PopoverStyle } from 'primevue/popover/style';
+export * from '@wawjs/vue-prime/popover';
+export { default as Popover } from '@wawjs/vue-prime/popover';
+export * from '@wawjs/vue-prime/popover/style';
+export { default as PopoverStyle } from '@wawjs/vue-prime/popover/style';
 
 // Portal
-export * from 'primevue/portal';
-export { default as Portal } from 'primevue/portal';
-export * from 'primevue/portal/style';
-export { default as PortalStyle } from 'primevue/portal/style';
+export * from '@wawjs/vue-prime/portal';
+export { default as Portal } from '@wawjs/vue-prime/portal';
+export * from '@wawjs/vue-prime/portal/style';
+export { default as PortalStyle } from '@wawjs/vue-prime/portal/style';
 
 // ProgressBar
-export * from 'primevue/progressbar';
-export { default as ProgressBar } from 'primevue/progressbar';
-export * from 'primevue/progressbar/style';
-export { default as ProgressBarStyle } from 'primevue/progressbar/style';
+export * from '@wawjs/vue-prime/progressbar';
+export { default as ProgressBar } from '@wawjs/vue-prime/progressbar';
+export * from '@wawjs/vue-prime/progressbar/style';
+export { default as ProgressBarStyle } from '@wawjs/vue-prime/progressbar/style';
 
 // ProgressSpinner
-export * from 'primevue/progressspinner';
-export { default as ProgressSpinner } from 'primevue/progressspinner';
-export * from 'primevue/progressspinner/style';
-export { default as ProgressSpinnerStyle } from 'primevue/progressspinner/style';
+export * from '@wawjs/vue-prime/progressspinner';
+export { default as ProgressSpinner } from '@wawjs/vue-prime/progressspinner';
+export * from '@wawjs/vue-prime/progressspinner/style';
+export { default as ProgressSpinnerStyle } from '@wawjs/vue-prime/progressspinner/style';
 
 // RadioButton
-export * from 'primevue/radiobutton';
-export { default as RadioButton } from 'primevue/radiobutton';
-export * from 'primevue/radiobutton/style';
-export { default as RadioButtonStyle } from 'primevue/radiobutton/style';
+export * from '@wawjs/vue-prime/radiobutton';
+export { default as RadioButton } from '@wawjs/vue-prime/radiobutton';
+export * from '@wawjs/vue-prime/radiobutton/style';
+export { default as RadioButtonStyle } from '@wawjs/vue-prime/radiobutton/style';
 
 // RadioButtonGroup
-export * from 'primevue/radiobuttongroup';
-export { default as RadioButtonGroup } from 'primevue/radiobuttongroup';
-export * from 'primevue/radiobuttongroup/style';
-export { default as RadioButtonGroupStyle } from 'primevue/radiobuttongroup/style';
+export * from '@wawjs/vue-prime/radiobuttongroup';
+export { default as RadioButtonGroup } from '@wawjs/vue-prime/radiobuttongroup';
+export * from '@wawjs/vue-prime/radiobuttongroup/style';
+export { default as RadioButtonGroupStyle } from '@wawjs/vue-prime/radiobuttongroup/style';
 
 // Rating
-export * from 'primevue/rating';
-export { default as Rating } from 'primevue/rating';
-export * from 'primevue/rating/style';
-export { default as RatingStyle } from 'primevue/rating/style';
+export * from '@wawjs/vue-prime/rating';
+export { default as Rating } from '@wawjs/vue-prime/rating';
+export * from '@wawjs/vue-prime/rating/style';
+export { default as RatingStyle } from '@wawjs/vue-prime/rating/style';
 
 // Ripple
-export * from 'primevue/ripple';
-export { default as Ripple } from 'primevue/ripple';
-export * from 'primevue/ripple/style';
-export { default as RippleStyle } from 'primevue/ripple/style';
+export * from '@wawjs/vue-prime/ripple';
+export { default as Ripple } from '@wawjs/vue-prime/ripple';
+export * from '@wawjs/vue-prime/ripple/style';
+export { default as RippleStyle } from '@wawjs/vue-prime/ripple/style';
 
 // Row
-export * from 'primevue/row';
-export { default as Row } from 'primevue/row';
-export * from 'primevue/row/style';
-export { default as RowStyle } from 'primevue/row/style';
+export * from '@wawjs/vue-prime/row';
+export { default as Row } from '@wawjs/vue-prime/row';
+export * from '@wawjs/vue-prime/row/style';
+export { default as RowStyle } from '@wawjs/vue-prime/row/style';
 
 // ScrollPanel
-export * from 'primevue/scrollpanel';
-export { default as ScrollPanel } from 'primevue/scrollpanel';
-export * from 'primevue/scrollpanel/style';
-export { default as ScrollPanelStyle } from 'primevue/scrollpanel/style';
+export * from '@wawjs/vue-prime/scrollpanel';
+export { default as ScrollPanel } from '@wawjs/vue-prime/scrollpanel';
+export * from '@wawjs/vue-prime/scrollpanel/style';
+export { default as ScrollPanelStyle } from '@wawjs/vue-prime/scrollpanel/style';
 
 // ScrollTop
-export * from 'primevue/scrolltop';
-export { default as ScrollTop } from 'primevue/scrolltop';
-export * from 'primevue/scrolltop/style';
-export { default as ScrollTopStyle } from 'primevue/scrolltop/style';
+export * from '@wawjs/vue-prime/scrolltop';
+export { default as ScrollTop } from '@wawjs/vue-prime/scrolltop';
+export * from '@wawjs/vue-prime/scrolltop/style';
+export { default as ScrollTopStyle } from '@wawjs/vue-prime/scrolltop/style';
 
 // Select
-export * from 'primevue/select';
-export { default as Select } from 'primevue/select';
-export * from 'primevue/select/style';
-export { default as SelectStyle } from 'primevue/select/style';
+export * from '@wawjs/vue-prime/select';
+export { default as Select } from '@wawjs/vue-prime/select';
+export * from '@wawjs/vue-prime/select/style';
+export { default as SelectStyle } from '@wawjs/vue-prime/select/style';
 
 // SelectButton
-export * from 'primevue/selectbutton';
-export { default as SelectButton } from 'primevue/selectbutton';
-export * from 'primevue/selectbutton/style';
-export { default as SelectButtonStyle } from 'primevue/selectbutton/style';
+export * from '@wawjs/vue-prime/selectbutton';
+export { default as SelectButton } from '@wawjs/vue-prime/selectbutton';
+export * from '@wawjs/vue-prime/selectbutton/style';
+export { default as SelectButtonStyle } from '@wawjs/vue-prime/selectbutton/style';
 
 // Sidebar
-export * from 'primevue/sidebar';
-export { default as Sidebar } from 'primevue/sidebar';
-export * from 'primevue/sidebar/style';
-export { default as SidebarStyle } from 'primevue/sidebar/style';
+export * from '@wawjs/vue-prime/sidebar';
+export { default as Sidebar } from '@wawjs/vue-prime/sidebar';
+export * from '@wawjs/vue-prime/sidebar/style';
+export { default as SidebarStyle } from '@wawjs/vue-prime/sidebar/style';
 
 // Skeleton
-export * from 'primevue/skeleton';
-export { default as Skeleton } from 'primevue/skeleton';
-export * from 'primevue/skeleton/style';
-export { default as SkeletonStyle } from 'primevue/skeleton/style';
+export * from '@wawjs/vue-prime/skeleton';
+export { default as Skeleton } from '@wawjs/vue-prime/skeleton';
+export * from '@wawjs/vue-prime/skeleton/style';
+export { default as SkeletonStyle } from '@wawjs/vue-prime/skeleton/style';
 
 // Slider
-export * from 'primevue/slider';
-export { default as Slider } from 'primevue/slider';
-export * from 'primevue/slider/style';
-export { default as SliderStyle } from 'primevue/slider/style';
+export * from '@wawjs/vue-prime/slider';
+export { default as Slider } from '@wawjs/vue-prime/slider';
+export * from '@wawjs/vue-prime/slider/style';
+export { default as SliderStyle } from '@wawjs/vue-prime/slider/style';
 
 // SpeedDial
-export * from 'primevue/speeddial';
-export { default as SpeedDial } from 'primevue/speeddial';
-export * from 'primevue/speeddial/style';
-export { default as SpeedDialStyle } from 'primevue/speeddial/style';
+export * from '@wawjs/vue-prime/speeddial';
+export { default as SpeedDial } from '@wawjs/vue-prime/speeddial';
+export * from '@wawjs/vue-prime/speeddial/style';
+export { default as SpeedDialStyle } from '@wawjs/vue-prime/speeddial/style';
 
 // SplitButton
-export * from 'primevue/splitbutton';
-export { default as SplitButton } from 'primevue/splitbutton';
-export * from 'primevue/splitbutton/style';
-export { default as SplitButtonStyle } from 'primevue/splitbutton/style';
+export * from '@wawjs/vue-prime/splitbutton';
+export { default as SplitButton } from '@wawjs/vue-prime/splitbutton';
+export * from '@wawjs/vue-prime/splitbutton/style';
+export { default as SplitButtonStyle } from '@wawjs/vue-prime/splitbutton/style';
 
 // Splitter
-export * from 'primevue/splitter';
-export { default as Splitter } from 'primevue/splitter';
-export * from 'primevue/splitter/style';
-export { default as SplitterStyle } from 'primevue/splitter/style';
+export * from '@wawjs/vue-prime/splitter';
+export { default as Splitter } from '@wawjs/vue-prime/splitter';
+export * from '@wawjs/vue-prime/splitter/style';
+export { default as SplitterStyle } from '@wawjs/vue-prime/splitter/style';
 
 // SplitterPanel
-export * from 'primevue/splitterpanel';
-export { default as SplitterPanel } from 'primevue/splitterpanel';
-export * from 'primevue/splitterpanel/style';
-export { default as SplitterPanelStyle } from 'primevue/splitterpanel/style';
+export * from '@wawjs/vue-prime/splitterpanel';
+export { default as SplitterPanel } from '@wawjs/vue-prime/splitterpanel';
+export * from '@wawjs/vue-prime/splitterpanel/style';
+export { default as SplitterPanelStyle } from '@wawjs/vue-prime/splitterpanel/style';
 
 // Step
-export * from 'primevue/step';
-export { default as Step } from 'primevue/step';
-export * from 'primevue/step/style';
-export { default as StepStyle } from 'primevue/step/style';
+export * from '@wawjs/vue-prime/step';
+export { default as Step } from '@wawjs/vue-prime/step';
+export * from '@wawjs/vue-prime/step/style';
+export { default as StepStyle } from '@wawjs/vue-prime/step/style';
 
 // StepItem
-export * from 'primevue/stepitem';
-export { default as StepItem } from 'primevue/stepitem';
-export * from 'primevue/stepitem/style';
-export { default as StepItemStyle } from 'primevue/stepitem/style';
+export * from '@wawjs/vue-prime/stepitem';
+export { default as StepItem } from '@wawjs/vue-prime/stepitem';
+export * from '@wawjs/vue-prime/stepitem/style';
+export { default as StepItemStyle } from '@wawjs/vue-prime/stepitem/style';
 
 // StepList
-export * from 'primevue/steplist';
-export { default as StepList } from 'primevue/steplist';
-export * from 'primevue/steplist/style';
-export { default as StepListStyle } from 'primevue/steplist/style';
+export * from '@wawjs/vue-prime/steplist';
+export { default as StepList } from '@wawjs/vue-prime/steplist';
+export * from '@wawjs/vue-prime/steplist/style';
+export { default as StepListStyle } from '@wawjs/vue-prime/steplist/style';
 
 // StepPanel
-export * from 'primevue/steppanel';
-export { default as StepPanel } from 'primevue/steppanel';
-export * from 'primevue/steppanel/style';
-export { default as StepPanelStyle } from 'primevue/steppanel/style';
+export * from '@wawjs/vue-prime/steppanel';
+export { default as StepPanel } from '@wawjs/vue-prime/steppanel';
+export * from '@wawjs/vue-prime/steppanel/style';
+export { default as StepPanelStyle } from '@wawjs/vue-prime/steppanel/style';
 
 // StepPanels
-export * from 'primevue/steppanels';
-export { default as StepPanels } from 'primevue/steppanels';
-export * from 'primevue/steppanels/style';
-export { default as StepPanelsStyle } from 'primevue/steppanels/style';
+export * from '@wawjs/vue-prime/steppanels';
+export { default as StepPanels } from '@wawjs/vue-prime/steppanels';
+export * from '@wawjs/vue-prime/steppanels/style';
+export { default as StepPanelsStyle } from '@wawjs/vue-prime/steppanels/style';
 
 // Stepper
-export * from 'primevue/stepper';
-export { default as Stepper } from 'primevue/stepper';
-export * from 'primevue/stepper/style';
-export { default as StepperStyle } from 'primevue/stepper/style';
+export * from '@wawjs/vue-prime/stepper';
+export { default as Stepper } from '@wawjs/vue-prime/stepper';
+export * from '@wawjs/vue-prime/stepper/style';
+export { default as StepperStyle } from '@wawjs/vue-prime/stepper/style';
 
 // Steps
-export * from 'primevue/steps';
-export { default as Steps } from 'primevue/steps';
-export * from 'primevue/steps/style';
-export { default as StepsStyle } from 'primevue/steps/style';
+export * from '@wawjs/vue-prime/steps';
+export { default as Steps } from '@wawjs/vue-prime/steps';
+export * from '@wawjs/vue-prime/steps/style';
+export { default as StepsStyle } from '@wawjs/vue-prime/steps/style';
 
 // StyleClass
-export * from 'primevue/styleclass';
-export { default as StyleClass } from 'primevue/styleclass';
-export * from 'primevue/styleclass/style';
-export { default as StyleClassStyle } from 'primevue/styleclass/style';
+export * from '@wawjs/vue-prime/styleclass';
+export { default as StyleClass } from '@wawjs/vue-prime/styleclass';
+export * from '@wawjs/vue-prime/styleclass/style';
+export { default as StyleClassStyle } from '@wawjs/vue-prime/styleclass/style';
 
 // Tab
-export * from 'primevue/tab';
-export { default as Tab } from 'primevue/tab';
-export * from 'primevue/tab/style';
-export { default as TabStyle } from 'primevue/tab/style';
+export * from '@wawjs/vue-prime/tab';
+export { default as Tab } from '@wawjs/vue-prime/tab';
+export * from '@wawjs/vue-prime/tab/style';
+export { default as TabStyle } from '@wawjs/vue-prime/tab/style';
 
 // TabList
-export * from 'primevue/tablist';
-export { default as TabList } from 'primevue/tablist';
-export * from 'primevue/tablist/style';
-export { default as TabListStyle } from 'primevue/tablist/style';
+export * from '@wawjs/vue-prime/tablist';
+export { default as TabList } from '@wawjs/vue-prime/tablist';
+export * from '@wawjs/vue-prime/tablist/style';
+export { default as TabListStyle } from '@wawjs/vue-prime/tablist/style';
 
 // TabMenu
-export * from 'primevue/tabmenu';
-export { default as TabMenu } from 'primevue/tabmenu';
-export * from 'primevue/tabmenu/style';
-export { default as TabMenuStyle } from 'primevue/tabmenu/style';
+export * from '@wawjs/vue-prime/tabmenu';
+export { default as TabMenu } from '@wawjs/vue-prime/tabmenu';
+export * from '@wawjs/vue-prime/tabmenu/style';
+export { default as TabMenuStyle } from '@wawjs/vue-prime/tabmenu/style';
 
 // TabPanel
-export * from 'primevue/tabpanel';
-export { default as TabPanel } from 'primevue/tabpanel';
-export * from 'primevue/tabpanel/style';
-export { default as TabPanelStyle } from 'primevue/tabpanel/style';
+export * from '@wawjs/vue-prime/tabpanel';
+export { default as TabPanel } from '@wawjs/vue-prime/tabpanel';
+export * from '@wawjs/vue-prime/tabpanel/style';
+export { default as TabPanelStyle } from '@wawjs/vue-prime/tabpanel/style';
 
 // TabPanels
-export * from 'primevue/tabpanels';
-export { default as TabPanels } from 'primevue/tabpanels';
-export * from 'primevue/tabpanels/style';
-export { default as TabPanelsStyle } from 'primevue/tabpanels/style';
+export * from '@wawjs/vue-prime/tabpanels';
+export { default as TabPanels } from '@wawjs/vue-prime/tabpanels';
+export * from '@wawjs/vue-prime/tabpanels/style';
+export { default as TabPanelsStyle } from '@wawjs/vue-prime/tabpanels/style';
 
 // Tabs
-export * from 'primevue/tabs';
-export { default as Tabs } from 'primevue/tabs';
-export * from 'primevue/tabs/style';
-export { default as TabsStyle } from 'primevue/tabs/style';
+export * from '@wawjs/vue-prime/tabs';
+export { default as Tabs } from '@wawjs/vue-prime/tabs';
+export * from '@wawjs/vue-prime/tabs/style';
+export { default as TabsStyle } from '@wawjs/vue-prime/tabs/style';
 
 // TabView
-export * from 'primevue/tabview';
-export { default as TabView } from 'primevue/tabview';
-export * from 'primevue/tabview/style';
-export { default as TabViewStyle } from 'primevue/tabview/style';
+export * from '@wawjs/vue-prime/tabview';
+export { default as TabView } from '@wawjs/vue-prime/tabview';
+export * from '@wawjs/vue-prime/tabview/style';
+export { default as TabViewStyle } from '@wawjs/vue-prime/tabview/style';
 
 // Tag
-export * from 'primevue/tag';
-export { default as Tag } from 'primevue/tag';
-export * from 'primevue/tag/style';
-export { default as TagStyle } from 'primevue/tag/style';
+export * from '@wawjs/vue-prime/tag';
+export { default as Tag } from '@wawjs/vue-prime/tag';
+export * from '@wawjs/vue-prime/tag/style';
+export { default as TagStyle } from '@wawjs/vue-prime/tag/style';
 
 // Terminal
-export * from 'primevue/terminal';
-export { default as Terminal } from 'primevue/terminal';
-export * from 'primevue/terminal/style';
-export { default as TerminalStyle } from 'primevue/terminal/style';
+export * from '@wawjs/vue-prime/terminal';
+export { default as Terminal } from '@wawjs/vue-prime/terminal';
+export * from '@wawjs/vue-prime/terminal/style';
+export { default as TerminalStyle } from '@wawjs/vue-prime/terminal/style';
 
 // TerminalService
-export * from 'primevue/terminalservice';
-export { default as TerminalService } from 'primevue/terminalservice';
+export * from '@wawjs/vue-prime/terminalservice';
+export { default as TerminalService } from '@wawjs/vue-prime/terminalservice';
 
 // Textarea
-export * from 'primevue/textarea';
-export { default as Textarea } from 'primevue/textarea';
-export * from 'primevue/textarea/style';
-export { default as TextareaStyle } from 'primevue/textarea/style';
+export * from '@wawjs/vue-prime/textarea';
+export { default as Textarea } from '@wawjs/vue-prime/textarea';
+export * from '@wawjs/vue-prime/textarea/style';
+export { default as TextareaStyle } from '@wawjs/vue-prime/textarea/style';
 
 // TieredMenu
-export * from 'primevue/tieredmenu';
-export { default as TieredMenu } from 'primevue/tieredmenu';
-export * from 'primevue/tieredmenu/style';
-export { default as TieredMenuStyle } from 'primevue/tieredmenu/style';
+export * from '@wawjs/vue-prime/tieredmenu';
+export { default as TieredMenu } from '@wawjs/vue-prime/tieredmenu';
+export * from '@wawjs/vue-prime/tieredmenu/style';
+export { default as TieredMenuStyle } from '@wawjs/vue-prime/tieredmenu/style';
 
 // Timeline
-export * from 'primevue/timeline';
-export { default as Timeline } from 'primevue/timeline';
-export * from 'primevue/timeline/style';
-export { default as TimelineStyle } from 'primevue/timeline/style';
+export * from '@wawjs/vue-prime/timeline';
+export { default as Timeline } from '@wawjs/vue-prime/timeline';
+export * from '@wawjs/vue-prime/timeline/style';
+export { default as TimelineStyle } from '@wawjs/vue-prime/timeline/style';
 
 // Toast
-export * from 'primevue/toast';
-export { default as Toast } from 'primevue/toast';
-export * from 'primevue/toast/style';
-export { default as ToastStyle } from 'primevue/toast/style';
+export * from '@wawjs/vue-prime/toast';
+export { default as Toast } from '@wawjs/vue-prime/toast';
+export * from '@wawjs/vue-prime/toast/style';
+export { default as ToastStyle } from '@wawjs/vue-prime/toast/style';
 
 // ToastEventBus
-export * from 'primevue/toasteventbus';
-export { default as ToastEventBus } from 'primevue/toasteventbus';
+export * from '@wawjs/vue-prime/toasteventbus';
+export { default as ToastEventBus } from '@wawjs/vue-prime/toasteventbus';
 
 // ToastService
-export * from 'primevue/toastservice';
-export { default as ToastService } from 'primevue/toastservice';
+export * from '@wawjs/vue-prime/toastservice';
+export { default as ToastService } from '@wawjs/vue-prime/toastservice';
 
 // ToggleButton
-export * from 'primevue/togglebutton';
-export { default as ToggleButton } from 'primevue/togglebutton';
-export * from 'primevue/togglebutton/style';
-export { default as ToggleButtonStyle } from 'primevue/togglebutton/style';
+export * from '@wawjs/vue-prime/togglebutton';
+export { default as ToggleButton } from '@wawjs/vue-prime/togglebutton';
+export * from '@wawjs/vue-prime/togglebutton/style';
+export { default as ToggleButtonStyle } from '@wawjs/vue-prime/togglebutton/style';
 
 // ToggleSwitch
-export * from 'primevue/toggleswitch';
-export { default as ToggleSwitch } from 'primevue/toggleswitch';
-export * from 'primevue/toggleswitch/style';
-export { default as ToggleSwitchStyle } from 'primevue/toggleswitch/style';
+export * from '@wawjs/vue-prime/toggleswitch';
+export { default as ToggleSwitch } from '@wawjs/vue-prime/toggleswitch';
+export * from '@wawjs/vue-prime/toggleswitch/style';
+export { default as ToggleSwitchStyle } from '@wawjs/vue-prime/toggleswitch/style';
 
 // Toolbar
-export * from 'primevue/toolbar';
-export { default as Toolbar } from 'primevue/toolbar';
-export * from 'primevue/toolbar/style';
-export { default as ToolbarStyle } from 'primevue/toolbar/style';
+export * from '@wawjs/vue-prime/toolbar';
+export { default as Toolbar } from '@wawjs/vue-prime/toolbar';
+export * from '@wawjs/vue-prime/toolbar/style';
+export { default as ToolbarStyle } from '@wawjs/vue-prime/toolbar/style';
 
 // Tooltip
-export * from 'primevue/tooltip';
-export { default as Tooltip } from 'primevue/tooltip';
-export * from 'primevue/tooltip/style';
-export { default as TooltipStyle } from 'primevue/tooltip/style';
+export * from '@wawjs/vue-prime/tooltip';
+export { default as Tooltip } from '@wawjs/vue-prime/tooltip';
+export * from '@wawjs/vue-prime/tooltip/style';
+export { default as TooltipStyle } from '@wawjs/vue-prime/tooltip/style';
 
 // Tree
-export * from 'primevue/tree';
-export { default as Tree } from 'primevue/tree';
-export * from 'primevue/tree/style';
-export { default as TreeStyle } from 'primevue/tree/style';
+export * from '@wawjs/vue-prime/tree';
+export { default as Tree } from '@wawjs/vue-prime/tree';
+export * from '@wawjs/vue-prime/tree/style';
+export { default as TreeStyle } from '@wawjs/vue-prime/tree/style';
 
 // TreeSelect
-export * from 'primevue/treeselect';
-export { default as TreeSelect } from 'primevue/treeselect';
-export * from 'primevue/treeselect/style';
-export { default as TreeSelectStyle } from 'primevue/treeselect/style';
+export * from '@wawjs/vue-prime/treeselect';
+export { default as TreeSelect } from '@wawjs/vue-prime/treeselect';
+export * from '@wawjs/vue-prime/treeselect/style';
+export { default as TreeSelectStyle } from '@wawjs/vue-prime/treeselect/style';
 
 // TreeTable
-export * from 'primevue/treetable';
-export { default as TreeTable } from 'primevue/treetable';
-export * from 'primevue/treetable/style';
-export { default as TreeTableStyle } from 'primevue/treetable/style';
+export * from '@wawjs/vue-prime/treetable';
+export { default as TreeTable } from '@wawjs/vue-prime/treetable';
+export * from '@wawjs/vue-prime/treetable/style';
+export { default as TreeTableStyle } from '@wawjs/vue-prime/treetable/style';
 
 // VirtualScroller
-export * from 'primevue/virtualscroller';
-export { default as VirtualScroller } from 'primevue/virtualscroller';
-export * from 'primevue/virtualscroller/style';
-export { default as VirtualScrollerStyle } from 'primevue/virtualscroller/style';
+export * from '@wawjs/vue-prime/virtualscroller';
+export { default as VirtualScroller } from '@wawjs/vue-prime/virtualscroller';
+export * from '@wawjs/vue-prime/virtualscroller/style';
+export { default as VirtualScrollerStyle } from '@wawjs/vue-prime/virtualscroller/style';

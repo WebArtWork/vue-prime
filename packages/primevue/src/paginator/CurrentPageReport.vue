@@ -3,7 +3,7 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
 
 export default {
     name: 'CurrentPageReport',

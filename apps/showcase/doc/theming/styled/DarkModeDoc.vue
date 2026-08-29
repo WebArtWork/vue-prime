@@ -24,7 +24,7 @@ export default {
         return {
             code1: {
                 basic: `
-import PrimeVue from 'primevue/config';
+import PrimeVue from '@wawjs/vue-prime/config';
 import Aura from '@wawjs/css-prime-themes/aura';
 
 const app = createApp(App);

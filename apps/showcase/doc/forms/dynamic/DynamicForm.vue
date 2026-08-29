@@ -15,7 +15,7 @@
 
 <script setup>
 import { isNotEmpty } from '@wawjs/css-prime-utils';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
 import { z } from 'zod';
 import DynamicFormControl from './DynamicFormControl.vue';
 import DynamicFormField from './DynamicFormField.vue';

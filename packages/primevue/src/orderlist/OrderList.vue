@@ -69,13 +69,13 @@
 <script>
 import { find, findSingle, scrollInView, setAttribute } from '@wawjs/css-prime-utils/dom';
 import { findIndexInList, isNotEmpty } from '@wawjs/css-prime-utils/object';
-import AngleDoubleDownIcon from '@primevue/icons/angledoubledown';
-import AngleDoubleUpIcon from '@primevue/icons/angledoubleup';
-import AngleDownIcon from '@primevue/icons/angledown';
-import AngleUpIcon from '@primevue/icons/angleup';
-import Button from 'primevue/button';
-import Listbox from 'primevue/listbox';
-import Ripple from 'primevue/ripple';
+import AngleDoubleDownIcon from '@wawjs/vue-prime-icons/angledoubledown';
+import AngleDoubleUpIcon from '@wawjs/vue-prime-icons/angledoubleup';
+import AngleDownIcon from '@wawjs/vue-prime-icons/angledown';
+import AngleUpIcon from '@wawjs/vue-prime-icons/angleup';
+import Button from '@wawjs/vue-prime/button';
+import Listbox from '@wawjs/vue-prime/listbox';
+import Ripple from '@wawjs/vue-prime/ripple';
 import BaseOrderList from './BaseOrderList.vue';
 
 export default {

@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import SplitterPanelStyle from 'primevue/splitterpanel/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import SplitterPanelStyle from '@wawjs/vue-prime/splitterpanel/style';
 
 export default {
     name: 'BaseSplitterPanel',

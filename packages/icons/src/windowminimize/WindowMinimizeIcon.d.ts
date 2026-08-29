@@ -1,5 +1,5 @@
-import type { DefineComponent } from '@primevue/core';
-import type { Icon } from '@primevue/icons/baseicon';
+import type { DefineComponent } from '@wawjs/vue-prime-core';
+import type { Icon } from '@wawjs/vue-prime-icons/baseicon';
 
 declare class WindowMinimizeIcon extends Icon {}
 

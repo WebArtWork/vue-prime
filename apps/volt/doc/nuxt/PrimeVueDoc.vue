@@ -23,7 +23,7 @@ yarn add primevue
 pnpm add primevue
 `);
 
-const code2 = ref(`import PrimeVue from 'primevue/config';
+const code2 = ref(`import PrimeVue from '@wawjs/vue-prime/config';
 
 export default defineNuxtPlugin((nuxtApp) => {
     nuxtApp.vueApp.use(PrimeVue, {
@@ -32,11 +32,11 @@ export default defineNuxtPlugin((nuxtApp) => {
 });
 `);
 
-const code3 = ref(`import PrimeVue from 'primevue/config';
-import AnimateOnScroll from 'primevue/animateonscroll';
-import ConfirmationService from 'primevue/confirmationservice';
-import StyleClass from 'primevue/styleclass';
-import ToastService from 'primevue/toastservice';
+const code3 = ref(`import PrimeVue from '@wawjs/vue-prime/config';
+import AnimateOnScroll from '@wawjs/vue-prime/animateonscroll';
+import ConfirmationService from '@wawjs/vue-prime/confirmationservice';
+import StyleClass from '@wawjs/vue-prime/styleclass';
+import ToastService from '@wawjs/vue-prime/toastservice';
 
 export default defineNuxtPlugin((nuxtApp) => {
     nuxtApp.vueApp.use(PrimeVue, {

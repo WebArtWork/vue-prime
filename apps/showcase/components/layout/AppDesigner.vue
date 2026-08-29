@@ -98,7 +98,7 @@ export default {
                             'X-CSRF-Token': this.$appState.designer.csrfToken
                         },
                         query: {
-                            library: 'primevue'
+                            library: '@wawjs/vue-prime'
                         }
                     });
 

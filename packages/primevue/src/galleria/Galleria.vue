@@ -13,9 +13,9 @@
 <script>
 import { addClass, focus } from '@wawjs/css-prime-utils/dom';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import FocusTrap from 'primevue/focustrap';
-import Portal from 'primevue/portal';
-import { blockBodyScroll, unblockBodyScroll } from 'primevue/utils';
+import FocusTrap from '@wawjs/vue-prime/focustrap';
+import Portal from '@wawjs/vue-prime/portal';
+import { blockBodyScroll, unblockBodyScroll } from '@wawjs/vue-prime/utils';
 import BaseGalleria from './BaseGalleria.vue';
 import GalleriaContent from './GalleriaContent.vue';
 

@@ -24,7 +24,7 @@ The theming api is open and source freely available with an extensive documentat
 
 ## Designer Api
 
-Theme Designer public endpoint is hosted at PrimeUI Store. Get a Secret Key Visit the PrimeUI Store . Purchase an Extended License of Theme Designer. Navigate to your account settings . Generate a secret key for CI/CD integration. Authentication Define a Authentication: Bearer request header to configure your secret key. Parameters The request type must be POST . Name Type Required Description name string yes Name of the theme to be generated. tokens json yes Content of the json file exported from Figma. project string yes Name of the project, possible values are "primeng" or "primevue". config.font_size string no Font size for theme preview in visual editor at website, defaults to "14px". config.font_family string no Font family for theme preview in visual editor at website, defaults to "Inter Var" Example Response A successful response returns a zip file containing the source code of the generated theme preset. The content-type header of this type of response is application/zip . Error Handling When theme generation fails, a json response is returned with application/json content-type header. The response contains an error object with code and message .
+Theme Designer public endpoint is hosted at PrimeUI Store. Get a Secret Key Visit the PrimeUI Store . Purchase an Extended License of Theme Designer. Navigate to your account settings . Generate a secret key for CI/CD integration. Authentication Define a Authentication: Bearer request header to configure your secret key. Parameters The request type must be POST . Name Type Required Description name string yes Name of the theme to be generated. tokens json yes Content of the json file exported from Figma. project string yes Name of the project, possible values are "primeng" or "@wawjs/vue-prime". config.font_size string no Font size for theme preview in visual editor at website, defaults to "14px". config.font_family string no Font family for theme preview in visual editor at website, defaults to "Inter Var" Example Response A successful response returns a zip file containing the source code of the generated theme preset. The content-type header of this type of response is application/zip . Error Handling When theme generation fails, a json response is returned with application/json content-type header. The response contains an error object with code and message .
 
 ## Figma
 
@@ -48,7 +48,7 @@ The BitBucket integration is implemented by executing a custom pipe whenever the
 
 ```vue
 image: atlassian/default-image:4 pipelines: default: - step: name: Generate Theme with Theme Designer condition: changesets: includePaths: - "tokens.json" script: - apt-get update && apt-get install -y jq curl unzip - git clone
-https://bitbucket.org/cagataycivici/figma-to-theme-code-generator.git temp-pipe - cp temp-pipe/pipe.sh ./ - chmod +x pipe.sh - export DESIGNER_SECRET="\${THEME_DESIGNER_SECRET_KEY}" - export THEME_NAME="acme-theme" - export PROJECT="primevue" -
+https://bitbucket.org/cagataycivici/figma-to-theme-code-generator.git temp-pipe - cp temp-pipe/pipe.sh ./ - chmod +x pipe.sh - export DESIGNER_SECRET="\${THEME_DESIGNER_SECRET_KEY}" - export THEME_NAME="acme-theme" - export PROJECT="@wawjs/vue-prime" -
 export FONT_SIZE="14px" - export FONT_FAMILY="Inter Var" - export TOKENS_PATH="./tokens.json" - export OUTPUT_DIR="./acme-theme" - ./pipe.sh
 ```
 
@@ -58,7 +58,7 @@ The prime-figma-to-theme-code-generator is a GitHub Action that is available on 
 
 ```vue
 name: Automated Figma To Theme Code on: push: paths: - "tokens.json" permissions: contents: write jobs: generate-tokens: name: Generate Theme Code runs-on: ubuntu-latest steps: - name: Checkout repository uses: actions/checkout@v3 - name: Generate
-Prime Theme uses: primefaces/theme-designer-ci@1.0.0-beta.4 with: designer-secret: \${{ secrets.THEME_DESIGNER_SECRET_KEY }} theme-name: "acme" project: "primevue" font-size: "14px" font-family: "Inter Var" tokens-path: "tokens.json" output-dir:
+Prime Theme uses: primefaces/theme-designer-ci@1.0.0-beta.4 with: designer-secret: \${{ secrets.THEME_DESIGNER_SECRET_KEY }} theme-name: "acme" project: "@wawjs/vue-prime" font-size: "14px" font-family: "Inter Var" tokens-path: "tokens.json" output-dir:
 "./acme-theme"
 ```
 
@@ -67,7 +67,7 @@ Prime Theme uses: primefaces/theme-designer-ci@1.0.0-beta.4 with: designer-secre
 The GitLab integration is implemented by executing a script whenever the tokens file changes. 1. Add Secret Key to Repository Secrets Go to your GitLab repository. Navigate to Settings > CI/CD > Variables . Click Add variable . Give a name such as: THEME_DESIGNER_SECRET_KEY . Value: Your API key from Prime Theme Designer. Click Add variable . 2. Add the script to your project A sample script named figma-to-theme-converter.sh is available as a starter, copy and paste this script to your project. You may alter the script further per your requirements. 3. Add the script to your .gitlab-ci.yml Define the configuration parameters for the Designer API and add the script to the action. 4. Test Integration Edit a token in Tokens Studio in Figma and click Push to GitLab button to update the tokens file in your Git repository, triggering the configured GitLab Action. The GitLab Action then sends the updated file content to the Theme Designer API, receives the generated theme code, and commits the resulting changes back to your repository. An example repository is available at GitLab that you may use as a starter.
 
 ```vue
-variables: # Set these as GitLab CI/CD variables for security DESIGNER_SECRET: \${THEME_DESIGNER_SECRET_KEY} THEME_NAME: "my-custom-theme" PROJECT: "primevue" # or your target project TOKENS_PATH: "./tokens.json" OUTPUT_DIR: "./my-custom-theme" #
+variables: # Set these as GitLab CI/CD variables for security DESIGNER_SECRET: \${THEME_DESIGNER_SECRET_KEY} THEME_NAME: "my-custom-theme" PROJECT: "@wawjs/vue-prime" # or your target project TOKENS_PATH: "./tokens.json" OUTPUT_DIR: "./my-custom-theme" #
 Optional configuration FONT_SIZE: "14px" FONT_FAMILY: "Inter" stages: - generate-theme generate_theme_tokens: stage: generate-theme image: ubuntu:22.04 before_script: # Install required dependencies - apt-get update -qq - apt-get install -y -qq git
 curl python3 unzip - git config --global --add safe.directory $CI_PROJECT_DIR # Ensure we're on the correct branch and have latest changes - git fetch origin - git checkout $CI_COMMIT_REF_NAME - git pull origin $CI_COMMIT_REF_NAME || true script: #
 Run the theme generator script - ./figma-to-theme-converter.sh artifacts: paths: - $OUTPUT_DIR/ expire_in: 1 week rules: # Run on main branch when tokens.json is modified - if: $CI_COMMIT_BRANCH == "main" changes: - tokens.json # Or run manually -

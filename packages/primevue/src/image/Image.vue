@@ -62,15 +62,15 @@
 <script>
 import { addClass, focus, isAttributeEquals } from '@wawjs/css-prime-utils/dom';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import EyeIcon from '@primevue/icons/eye';
-import RefreshIcon from '@primevue/icons/refresh';
-import SearchMinusIcon from '@primevue/icons/searchminus';
-import SearchPlusIcon from '@primevue/icons/searchplus';
-import TimesIcon from '@primevue/icons/times';
-import UndoIcon from '@primevue/icons/undo';
-import FocusTrap from 'primevue/focustrap';
-import Portal from 'primevue/portal';
-import { blockBodyScroll, unblockBodyScroll } from 'primevue/utils';
+import EyeIcon from '@wawjs/vue-prime-icons/eye';
+import RefreshIcon from '@wawjs/vue-prime-icons/refresh';
+import SearchMinusIcon from '@wawjs/vue-prime-icons/searchminus';
+import SearchPlusIcon from '@wawjs/vue-prime-icons/searchplus';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import UndoIcon from '@wawjs/vue-prime-icons/undo';
+import FocusTrap from '@wawjs/vue-prime/focustrap';
+import Portal from '@wawjs/vue-prime/portal';
+import { blockBodyScroll, unblockBodyScroll } from '@wawjs/vue-prime/utils';
 import BaseImage from './BaseImage.vue';
 
 export default {

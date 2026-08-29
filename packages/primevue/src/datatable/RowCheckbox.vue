@@ -8,9 +8,9 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import CheckIcon from '@primevue/icons/check';
-import Checkbox from 'primevue/checkbox';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import CheckIcon from '@wawjs/vue-prime-icons/check';
+import Checkbox from '@wawjs/vue-prime/checkbox';
 import { mergeProps } from 'vue';
 
 export default {

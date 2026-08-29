@@ -345,13 +345,13 @@ import {
     setAttribute
 } from '@wawjs/css-prime-utils/dom';
 import { equals, findIndexInList, isEmpty, isNotEmpty, localeComparator, reorderArray, resolveFieldData, sort } from '@wawjs/css-prime-utils/object';
-import { FilterMatchMode, FilterOperator, FilterService } from '@primevue/core/api';
-import { HelperSet, getVNodeProp } from '@primevue/core/utils';
-import ArrowDownIcon from '@primevue/icons/arrowdown';
-import ArrowUpIcon from '@primevue/icons/arrowup';
-import SpinnerIcon from '@primevue/icons/spinner';
-import Paginator from 'primevue/paginator';
-import VirtualScroller from 'primevue/virtualscroller';
+import { FilterMatchMode, FilterOperator, FilterService } from '@wawjs/vue-prime-core/api';
+import { HelperSet, getVNodeProp } from '@wawjs/vue-prime-core/utils';
+import ArrowDownIcon from '@wawjs/vue-prime-icons/arrowdown';
+import ArrowUpIcon from '@wawjs/vue-prime-icons/arrowup';
+import SpinnerIcon from '@wawjs/vue-prime-icons/spinner';
+import Paginator from '@wawjs/vue-prime/paginator';
+import VirtualScroller from '@wawjs/vue-prime/virtualscroller';
 import BaseDataTable from './BaseDataTable.vue';
 import TableBody from './TableBody.vue';
 import TableFooter from './TableFooter.vue';

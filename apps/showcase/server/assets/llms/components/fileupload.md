@@ -5,7 +5,7 @@ FileUpload is an advanced uploader with dragdrop support, multi file uploads, au
 ## Import
 
 ```javascript
-import FileUpload from 'primevue/fileupload';
+import FileUpload from '@wawjs/vue-prime/fileupload';
 ```
 
 ## Accessibility
@@ -40,7 +40,7 @@ Advanced uploader provides dragdrop support, multi file uploads, auto uploading,
 </template>
 
 <script setup>
-import { useToast } from "primevue/usetoast";
+import { useToast } from "@wawjs/vue-prime/usetoast";
 const toast = useToast();
 
 const onAdvancedUpload = () => {
@@ -71,7 +71,7 @@ When auto property is enabled, a file gets uploaded instantly after selection.
 </template>
 
 <script setup>
-import { useToast } from "primevue/usetoast";
+import { useToast } from "@wawjs/vue-prime/usetoast";
 const toast = useToast();
 
 const onUpload = () => {
@@ -260,8 +260,8 @@ Uploader UI can be customized with templating.
 
 <script setup>
 import { ref } from 'vue';
-import { usePrimeVue } from 'primevue/config';
-import { useToast } from "primevue/usetoast";
+import { usePrimeVue } from '@wawjs/vue-prime/config';
+import { useToast } from "@wawjs/vue-prime/usetoast";
 
 const $primevue = usePrimeVue();
 const toast = useToast();

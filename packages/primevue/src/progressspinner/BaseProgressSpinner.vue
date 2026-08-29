@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ProgressSpinnerStyle from 'primevue/progressspinner/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ProgressSpinnerStyle from '@wawjs/vue-prime/progressspinner/style';
 
 export default {
     name: 'BaseProgressSpinner',

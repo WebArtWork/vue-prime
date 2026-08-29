@@ -1,6 +1,6 @@
 <script>
-import Badge from 'primevue/badge';
-import OverlayBadgeStyle from 'primevue/overlaybadge/style';
+import Badge from '@wawjs/vue-prime/badge';
+import OverlayBadgeStyle from '@wawjs/vue-prime/overlaybadge/style';
 
 export default {
     name: 'OverlayBadge',

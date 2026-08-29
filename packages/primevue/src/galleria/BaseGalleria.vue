@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import GalleriaStyle from 'primevue/galleria/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import GalleriaStyle from '@wawjs/vue-prime/galleria/style';
 
 export default {
     name: 'BaseGalleria',

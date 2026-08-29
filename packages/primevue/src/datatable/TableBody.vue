@@ -73,7 +73,7 @@
 import { cn } from '@wawjs/css-prime-utils';
 import { getOuterHeight } from '@wawjs/css-prime-utils/dom';
 import { resolveFieldData } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
 import BodyRow from './BodyRow.vue';
 
 export default {

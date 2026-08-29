@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import AccordionContentStyle from 'primevue/accordioncontent/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import AccordionContentStyle from '@wawjs/vue-prime/accordioncontent/style';
 
 export default {
     name: 'BaseAccordionContent',

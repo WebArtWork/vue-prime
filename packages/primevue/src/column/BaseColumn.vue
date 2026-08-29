@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ColumnStyle from 'primevue/column/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ColumnStyle from '@wawjs/vue-prime/column/style';
 
 export default {
     name: 'BaseColumn',

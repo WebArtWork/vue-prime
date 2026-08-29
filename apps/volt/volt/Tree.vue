@@ -20,10 +20,10 @@
 </template>
 
 <script setup lang="ts">
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import SearchIcon from '@primevue/icons/search';
-import Tree, { type TreePassThroughOptions, type TreeProps } from 'primevue/tree';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import SearchIcon from '@wawjs/vue-prime-icons/search';
+import Tree, { type TreePassThroughOptions, type TreeProps } from '@wawjs/vue-prime/tree';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

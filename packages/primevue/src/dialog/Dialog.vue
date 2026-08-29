@@ -67,14 +67,14 @@
 import { cn } from '@wawjs/css-prime-utils';
 import { addClass, addStyle, focus, getOuterHeight, getOuterWidth, getViewport, setAttribute } from '@wawjs/css-prime-utils/dom';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import TimesIcon from '@primevue/icons/times';
-import WindowMaximizeIcon from '@primevue/icons/windowmaximize';
-import WindowMinimizeIcon from '@primevue/icons/windowminimize';
-import Button from 'primevue/button';
-import FocusTrap from 'primevue/focustrap';
-import Portal from 'primevue/portal';
-import Ripple from 'primevue/ripple';
-import { blockBodyScroll, unblockBodyScroll } from 'primevue/utils';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import WindowMaximizeIcon from '@wawjs/vue-prime-icons/windowmaximize';
+import WindowMinimizeIcon from '@wawjs/vue-prime-icons/windowminimize';
+import Button from '@wawjs/vue-prime/button';
+import FocusTrap from '@wawjs/vue-prime/focustrap';
+import Portal from '@wawjs/vue-prime/portal';
+import Ripple from '@wawjs/vue-prime/ripple';
+import { blockBodyScroll, unblockBodyScroll } from '@wawjs/vue-prime/utils';
 import { computed } from 'vue';
 import BaseDialog from './BaseDialog.vue';
 

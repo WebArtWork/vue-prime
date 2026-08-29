@@ -2,13 +2,13 @@
  *
  * Badge directive is a small status indicator for another element.
  *
- * [Live Demo](https://primevue.org/badge)
+ * [Live Demo](https://webartwork.github.io/vue-prime/badge)
  *
  * @module badgedirective
  */
-import type { DesignToken, PassThrough } from '@primevue/core';
-import type { DirectiveHooks } from '@primevue/core/basedirective';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DesignToken, PassThrough } from '@wawjs/vue-prime-core';
+import type { DirectiveHooks } from '@wawjs/vue-prime-core/basedirective';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { DirectiveBinding, ObjectDirective } from 'vue';
 
 export declare type BadgeDirectivePassThroughOptionType = BadgeDirectivePassThroughAttributes | ((options: BadgeDirectivePassThroughMethodOptions) => BadgeDirectivePassThroughAttributes) | null | undefined;

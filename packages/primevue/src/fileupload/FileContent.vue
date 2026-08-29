@@ -18,10 +18,10 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import TimesIcon from '@primevue/icons/times';
-import Badge from 'primevue/badge';
-import Button from 'primevue/button';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import Badge from '@wawjs/vue-prime/badge';
+import Button from '@wawjs/vue-prime/button';
 
 export default {
     name: 'FileContent',

@@ -47,7 +47,7 @@ The options property defines the how the CSS would be generated from the design 
 The theme property is used to customize the initial theme.
 
 ```vue
-import PrimeVue from 'primevue/config'; import Aura from '@wawjs/css-prime-themes/aura'; const app = createApp(App); app.use(PrimeVue, { // Default theme configuration theme: { preset: Aura, options: { prefix: 'p', darkModeSelector: 'system', cssLayer:
+import PrimeVue from '@wawjs/vue-prime/config'; import Aura from '@wawjs/css-prime-themes/aura'; const app = createApp(App); app.use(PrimeVue, { // Default theme configuration theme: { preset: Aura, options: { prefix: 'p', darkModeSelector: 'system', cssLayer:
 false } } });
 ```
 
@@ -85,7 +85,7 @@ const MyPreset = definePreset(Aura, { components: { card: { colorScheme: { light
 The definePreset utility is used to customize an existing preset during the PrimeVue setup. The first parameter is the preset to customize and the second is the design tokens to override.
 
 ```vue
-import PrimeVue from 'primevue/config'; import { definePreset } from '@wawjs/css-prime-themes'; import Aura from '@wawjs/css-prime-themes/aura'; const MyPreset = definePreset(Aura, { //Your customizations, see the following sections for examples });
+import PrimeVue from '@wawjs/vue-prime/config'; import { definePreset } from '@wawjs/css-prime-themes'; import Aura from '@wawjs/css-prime-themes/aura'; const MyPreset = definePreset(Aura, { //Your customizations, see the following sections for examples });
 app.use(PrimeVue, { theme: { preset: MyPreset } });
 ```
 

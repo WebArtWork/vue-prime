@@ -18,8 +18,8 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import Select from 'primevue/select';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import Select from '@wawjs/vue-prime/select';
 
 export default {
     name: 'RowsPerPageDropdown',

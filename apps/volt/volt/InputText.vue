@@ -9,7 +9,7 @@
 </template>
 
 <script setup lang="ts">
-import InputText, { type InputTextPassThroughOptions, type InputTextProps } from 'primevue/inputtext';
+import InputText, { type InputTextPassThroughOptions, type InputTextProps } from '@wawjs/vue-prime/inputtext';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

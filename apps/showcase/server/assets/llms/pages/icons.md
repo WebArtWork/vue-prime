@@ -36,7 +36,7 @@ Constants API is available to reference icons easily when used programmatically.
 </template>
 
 <script>
-import { PrimeIcons } from '@primevue/core/api';
+import { PrimeIcons } from '@wawjs/vue-prime-core/api';
 
 export default {
     data() {

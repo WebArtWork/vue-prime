@@ -60,11 +60,11 @@
 <script>
 import { cn } from '@wawjs/css-prime-utils';
 import { isFunction, resolveFieldData } from '@wawjs/css-prime-utils/object';
-import SearchIcon from '@primevue/icons/search';
-import SpinnerIcon from '@primevue/icons/spinner';
-import IconField from 'primevue/iconfield';
-import InputIcon from 'primevue/inputicon';
-import InputText from 'primevue/inputtext';
+import SearchIcon from '@wawjs/vue-prime-icons/search';
+import SpinnerIcon from '@wawjs/vue-prime-icons/spinner';
+import IconField from '@wawjs/vue-prime/iconfield';
+import InputIcon from '@wawjs/vue-prime/inputicon';
+import InputText from '@wawjs/vue-prime/inputtext';
 import BaseTree from './BaseTree.vue';
 import { useTreeDragDropService } from './TreeDragDropService';
 import TreeNode from './TreeNode.vue';

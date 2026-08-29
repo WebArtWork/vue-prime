@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import InputChipsStyle from 'primevue/inputchips/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import InputChipsStyle from '@wawjs/vue-prime/inputchips/style';
 
 export default {
     name: 'BaseInputChips',

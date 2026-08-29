@@ -5,7 +5,7 @@
  * @module dynamicdialogoptions
  *
  */
-import type { DialogProps } from 'primevue/dialog';
+import type { DialogProps } from '@wawjs/vue-prime/dialog';
 
 /**
  * Custom dialog templates.

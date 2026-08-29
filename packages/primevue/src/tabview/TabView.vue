@@ -92,9 +92,9 @@
 
 <script>
 import { findSingle, focus, getAttribute, getOffset, getWidth } from '@wawjs/css-prime-utils/dom';
-import ChevronLeftIcon from '@primevue/icons/chevronleft';
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import Ripple from 'primevue/ripple';
+import ChevronLeftIcon from '@wawjs/vue-prime-icons/chevronleft';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import Ripple from '@wawjs/vue-prime/ripple';
 import { mergeProps } from 'vue';
 import BaseTabView from './BaseTabView.vue';
 

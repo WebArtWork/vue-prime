@@ -132,7 +132,7 @@ export default {
                         body: {
                             name: this.themeName,
                             preset: newPreset,
-                            project: 'primevue',
+                            project: '@wawjs/vue-prime',
                             base: this.basePreset,
                             config: {
                                 font_size: '14px',
@@ -166,7 +166,7 @@ export default {
                             body: {
                                 name: this.themeName,
                                 figma_tokens: this.figmaData,
-                                project: 'primevue',
+                                project: '@wawjs/vue-prime',
                                 base: 'Figma',
                                 config: {
                                     font_size: '14px',

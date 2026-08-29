@@ -41,7 +41,7 @@ options: {
                 basic: `
 options: {
     cssLayer: {
-        name: 'primevue',
+        name: '@wawjs/vue-prime',
         order: 'app-styles, primevue, another-css-library'
     }
 }

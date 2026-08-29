@@ -77,9 +77,9 @@
 <script>
 import { nestedPosition } from '@wawjs/css-prime-utils/dom';
 import { isNotEmpty, resolve } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
-import AngleRightIcon from '@primevue/icons/angleright';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import AngleRightIcon from '@wawjs/vue-prime-icons/angleright';
+import Ripple from '@wawjs/vue-prime/ripple';
 import { mergeProps } from 'vue';
 
 export default {

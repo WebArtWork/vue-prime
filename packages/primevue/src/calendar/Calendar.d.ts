@@ -7,8 +7,8 @@
  * @module calendar
  *
  */
-import type { DefineComponent, EmitFn } from '@primevue/core';
-import * as DatePicker from 'primevue/datepicker';
+import type { DefineComponent, EmitFn } from '@wawjs/vue-prime-core';
+import * as DatePicker from '@wawjs/vue-prime/datepicker';
 import 'vue';
 
 /**

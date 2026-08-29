@@ -2,16 +2,16 @@
  *
  * OrderList is used to managed the order of a collection.
  *
- * [Live Demo](https://primevue.org/orderlist)
+ * [Live Demo](https://webartwork.github.io/vue-prime/orderlist)
  *
  * @module orderlist
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { ButtonPassThroughOptions, ButtonProps } from 'primevue/button';
-import type { ListboxPassThroughOptions } from 'primevue/listbox';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { ButtonPassThroughOptions, ButtonProps } from '@wawjs/vue-prime/button';
+import type { ListboxPassThroughOptions } from '@wawjs/vue-prime/listbox';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { TransitionProps, VNode } from 'vue';
 
 export declare type OrderListPassThroughOptionType = OrderListPassThroughAttributes | ((options: OrderListPassThroughMethodOptions) => OrderListPassThroughAttributes | string) | string | null | undefined;

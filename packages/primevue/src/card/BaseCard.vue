@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import CardStyle from 'primevue/card/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import CardStyle from '@wawjs/vue-prime/card/style';
 
 export default {
     name: 'BaseCard',

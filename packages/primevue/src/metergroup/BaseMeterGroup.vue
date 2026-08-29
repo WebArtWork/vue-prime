@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import MeterGroupStyle from 'primevue/metergroup/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import MeterGroupStyle from '@wawjs/vue-prime/metergroup/style';
 
 export default {
     name: 'MeterGroup',

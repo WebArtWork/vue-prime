@@ -25,11 +25,11 @@
 </template>
 
 <script setup lang="ts">
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import SearchIcon from '@primevue/icons/search';
-import SpinnerIcon from '@primevue/icons/spinner';
-import TimesIcon from '@primevue/icons/times';
-import MultiSelect, { type MultiSelectPassThroughOptions, type MultiSelectProps } from 'primevue/multiselect';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import SearchIcon from '@wawjs/vue-prime-icons/search';
+import SpinnerIcon from '@wawjs/vue-prime-icons/spinner';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import MultiSelect, { type MultiSelectPassThroughOptions, type MultiSelectProps } from '@wawjs/vue-prime/multiselect';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

@@ -5,9 +5,9 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import AngleDoubleRightIcon from '@primevue/icons/angledoubleright';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import AngleDoubleRightIcon from '@wawjs/vue-prime-icons/angledoubleright';
+import Ripple from '@wawjs/vue-prime/ripple';
 
 export default {
     name: 'LastPageLink',

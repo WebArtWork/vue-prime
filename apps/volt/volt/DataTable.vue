@@ -46,12 +46,12 @@
 </template>
 
 <script setup lang="ts">
-import AngleDoubleLeftIcon from '@primevue/icons/angledoubleleft';
-import AngleDoubleRightIcon from '@primevue/icons/angledoubleright';
-import AngleLeftIcon from '@primevue/icons/angleleft';
-import AngleRightIcon from '@primevue/icons/angleright';
-import SpinnerIcon from '@primevue/icons/spinner';
-import DataTable, { type DataTablePassThroughOptions, type DataTableProps } from 'primevue/datatable';
+import AngleDoubleLeftIcon from '@wawjs/vue-prime-icons/angledoubleleft';
+import AngleDoubleRightIcon from '@wawjs/vue-prime-icons/angledoubleright';
+import AngleLeftIcon from '@wawjs/vue-prime-icons/angleleft';
+import AngleRightIcon from '@wawjs/vue-prime-icons/angleright';
+import SpinnerIcon from '@wawjs/vue-prime-icons/spinner';
+import DataTable, { type DataTablePassThroughOptions, type DataTableProps } from '@wawjs/vue-prime/datatable';
 import { ref } from 'vue';
 import SecondaryButton from './SecondaryButton.vue';
 import { ptViewMerge } from './utils';

@@ -60,9 +60,9 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import TimesIcon from '@primevue/icons/times';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import Ripple from '@wawjs/vue-prime/ripple';
 import GalleriaItem from './GalleriaItem.vue';
 import GalleriaThumbnails from './GalleriaThumbnails.vue';
 

@@ -7,12 +7,12 @@
  * @module treetable
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { ColumnPassThroughOptionType } from 'primevue/column';
-import type { PaginatorPassThroughOptionType } from 'primevue/paginator';
-import type { PassThroughOptions } from 'primevue/passthrough';
-import type { TreeNode } from 'primevue/treenode';
+import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { ColumnPassThroughOptionType } from '@wawjs/vue-prime/column';
+import type { PaginatorPassThroughOptionType } from '@wawjs/vue-prime/paginator';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
+import type { TreeNode } from '@wawjs/vue-prime/treenode';
 import { VNode } from 'vue';
 
 export declare type TreeTablePassThroughOptionType = TreeTablePassThroughAttributes | ((options: TreeTablePassThroughMethodOptions) => TreeTablePassThroughAttributes | string) | string | null | undefined;

@@ -2,14 +2,14 @@
  *
  * Divider is used to separate contents.
  *
- * [Live Demo](https://primevue.org/divider)
+ * [Live Demo](https://webartwork.github.io/vue-prime/divider)
  *
  * @module divider
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { VNode } from 'vue';
 
 export declare type DividerPassThroughOptionType = DividerPassThroughAttributes | ((options: DividerPassThroughMethodOptions) => DividerPassThroughAttributes | string) | string | null | undefined;
@@ -125,7 +125,7 @@ export declare type DividerEmits = EmitFn<DividerEmitsOptions>;
  *
  * _Divider is used to separate contents._
  *
- * [Live Demo](https://primevue.org/divider)
+ * [Live Demo](https://webartwork.github.io/vue-prime/divider)
  * --- ---
  * ![PrimeVue](https://primefaces.org/cdn/primevue/images/logo-100.png)
  *

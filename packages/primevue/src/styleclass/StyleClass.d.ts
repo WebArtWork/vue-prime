@@ -2,14 +2,14 @@
  *
  * StyleClass manages CSS classes declaratively to during enter/leave animations or just to toggle classes on an element.
  *
- * [Live Demo](https://primevue.org/styleclass)
+ * [Live Demo](https://webartwork.github.io/vue-prime/styleclass)
  *
  * @module styleclass
  *
  */
-import type { DesignToken, HintedString, PassThrough } from '@primevue/core';
-import type { DirectiveHooks } from '@primevue/core/basedirective';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DesignToken, HintedString, PassThrough } from '@wawjs/vue-prime-core';
+import type { DirectiveHooks } from '@wawjs/vue-prime-core/basedirective';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { DirectiveBinding, ObjectDirective } from 'vue';
 
 /**

@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import SkeletonStyle from 'primevue/skeleton/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import SkeletonStyle from '@wawjs/vue-prime/skeleton/style';
 
 export default {
     name: 'BaseSkeleton',

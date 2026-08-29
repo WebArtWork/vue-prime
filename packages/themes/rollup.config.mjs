@@ -22,7 +22,7 @@ const EXTERNALS = [];
 // alias
 const ALIAS_ENTRIES = [
     {
-        find: /^@primevue\/themes\/(.*)$/,
+        find: /^@wawjs\/vue-prime-themes\/(.*)$/,
         replacement: path.resolve(__dirname, './src/presets/$1/index.js')
     }
 ];

@@ -212,10 +212,10 @@
 import { cn } from '@wawjs/css-prime-utils';
 import { addStyle, clearSelection, find, getAttribute, getIndex, getOffset, getOuterWidth, isRTL, setAttribute } from '@wawjs/css-prime-utils/dom';
 import { localeComparator, resolveFieldData, sort } from '@wawjs/css-prime-utils/object';
-import { FilterService } from '@primevue/core/api';
-import { getVNodeProp, HelperSet } from '@primevue/core/utils';
-import SpinnerIcon from '@primevue/icons/spinner';
-import Paginator from 'primevue/paginator';
+import { FilterService } from '@wawjs/vue-prime-core/api';
+import { getVNodeProp, HelperSet } from '@wawjs/vue-prime-core/utils';
+import SpinnerIcon from '@wawjs/vue-prime-icons/spinner';
+import Paginator from '@wawjs/vue-prime/paginator';
 import BaseTreeTable from './BaseTreeTable.vue';
 import FooterCell from './FooterCell.vue';
 import HeaderCell from './HeaderCell.vue';

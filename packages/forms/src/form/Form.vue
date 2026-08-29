@@ -6,7 +6,7 @@
 
 <script>
 import { omit } from '@wawjs/css-prime-utils';
-import { useForm } from '@primevue/forms/useform';
+import { useForm } from '@wawjs/vue-prime-forms/useform';
 import { ref } from 'vue';
 import BaseForm from './BaseForm.vue';
 

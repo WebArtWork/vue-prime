@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ButtonGroupStyle from 'primevue/buttongroup/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ButtonGroupStyle from '@wawjs/vue-prime/buttongroup/style';
 
 export default {
     name: 'BaseButtonGroup',

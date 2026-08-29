@@ -21,9 +21,9 @@
 </template>
 
 <script setup lang="ts">
-import MinusIcon from '@primevue/icons/minus';
-import PlusIcon from '@primevue/icons/plus';
-import Panel, { type PanelPassThroughOptions, type PanelProps } from 'primevue/panel';
+import MinusIcon from '@wawjs/vue-prime-icons/minus';
+import PlusIcon from '@wawjs/vue-prime-icons/plus';
+import Panel, { type PanelPassThroughOptions, type PanelProps } from '@wawjs/vue-prime/panel';
 import { ref } from 'vue';
 import SecondaryButton from './SecondaryButton.vue';
 import { ptViewMerge } from './utils';

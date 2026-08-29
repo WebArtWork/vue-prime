@@ -1,17 +1,17 @@
 {
-    "name": "@primevue/forms",
+    "name": "@wawjs/vue-prime-forms",
     "version": "4.5.5",
-    "author": "PrimeTek Informatics",
+    "author": "Web Art Work",
     "description": "",
-    "homepage": "https://primevue.org/",
+    "homepage": "https://github.com/WebArtWork/vue-prime",
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/primefaces/primevue.git",
+        "url": "https://github.com/WebArtWork/vue-prime.git",
         "directory": "packages/forms"
     },
     "bugs": {
-        "url": "https://github.com/primefaces/primevue/issues"
+        "url": "https://github.com/WebArtWork/vue-prime/issues"
     },
     "main": "./src/index.js",
     "module": "./src/index.js",
@@ -54,7 +54,7 @@
     "dependencies": {
         "@wawjs/css-prime-utils": "^1.1.0",
         "@wawjs/css-prime-forms": "^1.1.0",
-        "@primevue/core": "*"
+        "@wawjs/vue-prime-core": "*"
     },
     "engines": {
         "node": ">=12.11.0"

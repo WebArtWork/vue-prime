@@ -1,11 +1,11 @@
 /**
  *
- * [Live Demo](https://primevue.org/)
+ * [Live Demo](https://webartwork.github.io/vue-prime/)
  *
  * @module portalstyle
  *
  */
-import type { BaseStyle } from '@primevue/core/base/style';
+import type { BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 export enum PortalClasses {}
 

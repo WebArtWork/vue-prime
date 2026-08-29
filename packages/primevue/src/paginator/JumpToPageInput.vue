@@ -3,8 +3,8 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import InputNumber from 'primevue/inputnumber';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import InputNumber from '@wawjs/vue-prime/inputnumber';
 
 export default {
     name: 'JumpToPageInput',

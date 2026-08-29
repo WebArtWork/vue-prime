@@ -1,5 +1,5 @@
 <script>
-import Select from 'primevue/select';
+import Select from '@wawjs/vue-prime/select';
 
 export default {
     name: 'Dropdown',

@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import FormStyle from '@primevue/forms/form/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import FormStyle from '@wawjs/vue-prime-forms/form/style';
 
 export default {
     name: 'BaseForm',

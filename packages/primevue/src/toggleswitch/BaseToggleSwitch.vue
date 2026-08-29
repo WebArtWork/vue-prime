@@ -1,6 +1,6 @@
 <script>
-import BaseEditableHolder from '@primevue/core/baseeditableholder';
-import ToggleSwitchStyle from 'primevue/toggleswitch/style';
+import BaseEditableHolder from '@wawjs/vue-prime-core/baseeditableholder';
+import ToggleSwitchStyle from '@wawjs/vue-prime/toggleswitch/style';
 
 export default {
     name: 'BaseToggleSwitch',

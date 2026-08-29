@@ -24,7 +24,7 @@
 
 <script>
 import { addClass, find, removeClass } from '@wawjs/css-prime-utils/dom';
-import { defaultOptions } from '@primevue/core/config';
+import { defaultOptions } from '@wawjs/vue-prime-core/config';
 
 export default {
     props: ['docs'],

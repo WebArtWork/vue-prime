@@ -2,12 +2,12 @@
  *
  * Drawer is a panel component displayed as an overlay at the edges of the screen.
  *
- * [Live Demo](https://primevue.org/drawer)
+ * [Live Demo](https://webartwork.github.io/vue-prime/drawer)
  *
  * @module drawerstyle
  *
  */
-import type { BaseStyle } from '@primevue/core/base/style';
+import type { BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 export enum DrawerClasses {
     /**

@@ -1,20 +1,20 @@
 {
     "name": "volt",
     "version": "4.5.5",
-    "author": "PrimeTek Informatics",
+    "author": "Web Art Work",
     "description": "",
-    "homepage": "https://primevue.org/",
+    "homepage": "https://github.com/WebArtWork/vue-prime",
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/primefaces/primevue.git",
-        "directory": "packages/volt"
+        "url": "https://github.com/WebArtWork/vue-prime.git",
+        "directory": "apps/volt"
     },
     "bugs": {
-        "url": "https://github.com/primefaces/primevue/issues"
+        "url": "https://github.com/WebArtWork/vue-prime/issues"
     },
     "keywords": [
-        "primevue",
+        "@wawjs/vue-prime",
         "vue",
         "vue.js",
         "vue3",
@@ -37,7 +37,7 @@
     "dependencies": {
         "@docsearch/js": "^3",
         "primeicons": "^7.0.0",
-        "primevue": "*",
+        "@wawjs/vue-prime": "*",
         "chart.js": "3.3.2",
         "quill": "2.0.0"
     },

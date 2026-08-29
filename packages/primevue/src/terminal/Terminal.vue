@@ -16,7 +16,7 @@
 </template>
 
 <script>
-import TerminalService from 'primevue/terminalservice';
+import TerminalService from '@wawjs/vue-prime/terminalservice';
 import BaseTerminal from './BaseTerminal.vue';
 
 export default {

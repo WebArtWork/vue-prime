@@ -1,9 +1,9 @@
 import { Theme, ThemeService } from '@wawjs/css-prime-styled';
 import { getKeyValue, isArray, isEmpty, isFunction, isObject, isString, resolve, toCapitalCase, toFlatCase } from '@wawjs/css-prime-utils/object';
 import { uuid } from '@wawjs/css-prime-utils/uuid';
-import Base from '@primevue/core/base';
-import BaseStyle from '@primevue/core/base/style';
-import PrimeVueService from '@primevue/core/service';
+import Base from '@wawjs/vue-prime-core/base';
+import BaseStyle from '@wawjs/vue-prime-core/base/style';
+import PrimeVueService from '@wawjs/vue-prime-core/service';
 import { mergeProps } from 'vue';
 
 const BaseDirective = {

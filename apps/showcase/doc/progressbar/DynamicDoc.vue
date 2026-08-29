@@ -71,7 +71,7 @@ export default {
 
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from "vue";
-import { useToast } from "primevue/usetoast";
+import { useToast } from "@wawjs/vue-prime/usetoast";
 
 onMounted(() => {
     startProgress();

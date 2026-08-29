@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ConfirmPopupStyle from 'primevue/confirmpopup/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ConfirmPopupStyle from '@wawjs/vue-prime/confirmpopup/style';
 
 export default {
     name: 'BaseConfirmPopup',

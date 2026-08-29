@@ -1,11 +1,11 @@
 // Form
-export * from '@primevue/forms/form';
-export { default as Form } from '@primevue/forms/form';
-export * from '@primevue/forms/form/style';
-export { default as FormStyle } from '@primevue/forms/form/style';
+export * from '@wawjs/vue-prime-forms/form';
+export { default as Form } from '@wawjs/vue-prime-forms/form';
+export * from '@wawjs/vue-prime-forms/form/style';
+export { default as FormStyle } from '@wawjs/vue-prime-forms/form/style';
 
 // FormField
-export * from '@primevue/forms/formfield';
-export { default as FormField } from '@primevue/forms/formfield';
-export * from '@primevue/forms/formfield/style';
-export { default as FormFieldStyle } from '@primevue/forms/formfield/style';
+export * from '@wawjs/vue-prime-forms/formfield';
+export { default as FormField } from '@wawjs/vue-prime-forms/formfield';
+export * from '@wawjs/vue-prime-forms/formfield/style';
+export { default as FormFieldStyle } from '@wawjs/vue-prime-forms/formfield/style';

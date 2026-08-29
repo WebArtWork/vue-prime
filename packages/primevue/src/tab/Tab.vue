@@ -9,7 +9,7 @@
 import { cn } from '@wawjs/css-prime-utils';
 import { findSingle, focus, getAttribute } from '@wawjs/css-prime-utils/dom';
 import { equals } from '@wawjs/css-prime-utils/object';
-import Ripple from 'primevue/ripple';
+import Ripple from '@wawjs/vue-prime/ripple';
 import { mergeProps } from 'vue';
 import BaseTab from './BaseTab.vue';
 

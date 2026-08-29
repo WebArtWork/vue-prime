@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import InlineMessageStyle from 'primevue/inlinemessage/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import InlineMessageStyle from '@wawjs/vue-prime/inlinemessage/style';
 
 export default {
     name: 'BaseInlineMessage',

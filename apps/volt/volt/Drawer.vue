@@ -20,8 +20,8 @@
 </template>
 
 <script setup lang="ts">
-import TimesIcon from '@primevue/icons/times';
-import Drawer, { type DrawerPassThroughOptions, type DrawerProps } from 'primevue/drawer';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import Drawer, { type DrawerPassThroughOptions, type DrawerProps } from '@wawjs/vue-prime/drawer';
 import { ref } from 'vue';
 import SecondaryButton from './SecondaryButton.vue';
 import { ptViewMerge } from './utils';

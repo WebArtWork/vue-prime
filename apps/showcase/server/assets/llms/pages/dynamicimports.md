@@ -4,13 +4,13 @@ Dynamic imports enable the loading of multiple items as needed, streamlining the
 
 ## Overview
 
-With @primevue/icons for icons and primevue for components (except Editor and Chart), multiple items can be imported together.
+With @wawjs/vue-prime-icons for icons and primevue for components (except Editor and Chart), multiple items can be imported together.
 
 ```vue
-import { Button, InputText } from 'primevue'; import { SearchIcon, BellIcon } from '@primevue/icons';
+import { Button, InputText } from '@wawjs/vue-prime'; import { SearchIcon, BellIcon } from '@wawjs/vue-prime-icons';
 
 <script setup>
-import * as PrimeVue from 'primevue';
+import * as PrimeVue from '@wawjs/vue-prime';
 
 const items = [
     { as: 'Button', class: 'my-button-class' },

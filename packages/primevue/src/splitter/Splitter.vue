@@ -36,7 +36,7 @@
 import { cn } from '@wawjs/css-prime-utils';
 import { getHeight, getOuterHeight, getOuterWidth, getWidth, isRTL } from '@wawjs/css-prime-utils/dom';
 import { isArray, isNotEmpty } from '@wawjs/css-prime-utils/object';
-import { getVNodeProp } from '@primevue/core/utils';
+import { getVNodeProp } from '@wawjs/vue-prime-core/utils';
 import BaseSplitter from './BaseSplitter.vue';
 
 export default {

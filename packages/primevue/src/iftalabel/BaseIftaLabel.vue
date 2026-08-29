@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import IftaLabelStyle from 'primevue/iftalabel/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import IftaLabelStyle from '@wawjs/vue-prime/iftalabel/style';
 
 export default {
     name: 'BaseIftaLabel',

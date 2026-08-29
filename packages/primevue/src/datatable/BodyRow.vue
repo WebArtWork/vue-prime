@@ -94,10 +94,10 @@
 
 <script>
 import { equals, isNotEmpty, resolveFieldData } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
-import { getVNodeProp } from '@primevue/core/utils';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronRightIcon from '@primevue/icons/chevronright';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import { getVNodeProp } from '@wawjs/vue-prime-core/utils';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
 import { mergeProps } from 'vue';
 import BodyCell from './BodyCell.vue';
 

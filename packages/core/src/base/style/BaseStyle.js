@@ -1,7 +1,7 @@
 import { css as Css, Theme, dt } from '@wawjs/css-prime-styled';
 import { style } from '@wawjs/css-prime-styles/base';
 import { isNotEmpty, minifyCSS, resolve } from '@wawjs/css-prime-utils/object';
-import { useStyle } from '@primevue/core/usestyle';
+import { useStyle } from '@wawjs/vue-prime-core/usestyle';
 
 const css = ({ dt }) => `
 .p-hidden-accessible {

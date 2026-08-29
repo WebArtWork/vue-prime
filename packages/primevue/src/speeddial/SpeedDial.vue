@@ -69,10 +69,10 @@
 <script>
 import { $dt } from '@wawjs/css-prime-styled';
 import { find, findSingle, focus } from '@wawjs/css-prime-utils/dom';
-import PlusIcon from '@primevue/icons/plus';
-import Button from 'primevue/button';
-import Ripple from 'primevue/ripple';
-import Tooltip from 'primevue/tooltip';
+import PlusIcon from '@wawjs/vue-prime-icons/plus';
+import Button from '@wawjs/vue-prime/button';
+import Ripple from '@wawjs/vue-prime/ripple';
+import Tooltip from '@wawjs/vue-prime/tooltip';
 import BaseSpeedDial from './BaseSpeedDial.vue';
 
 // Set fix value for SSR.

@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import OrderListStyle from 'primevue/orderlist/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import OrderListStyle from '@wawjs/vue-prime/orderlist/style';
 
 export default {
     name: 'BaseOrderList',

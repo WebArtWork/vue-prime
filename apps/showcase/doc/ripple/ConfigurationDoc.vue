@@ -21,7 +21,7 @@ mounted() {
 }
 `,
                 composition: `
-import { usePrimeVue } from 'primevue/config';
+import { usePrimeVue } from '@wawjs/vue-prime/config';
 
 const PrimeVue = usePrimeVue();
 

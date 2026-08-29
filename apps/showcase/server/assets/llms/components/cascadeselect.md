@@ -5,7 +5,7 @@ CascadeSelect is a form component to select a value from a nested structure of o
 ## Import
 
 ```javascript
-import CascadeSelect from 'primevue/cascadeselect';
+import CascadeSelect from '@wawjs/vue-prime/cascadeselect';
 ```
 
 ## Accessibility
@@ -520,8 +520,8 @@ CascadeSelect integrates seamlessly with the PrimeVue Forms library.
 
 <script setup>
 import { ref } from "vue";
-import { zodResolver } from '@primevue/forms/resolvers/zod';
-import { useToast } from "primevue/usetoast";
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
+import { useToast } from "@wawjs/vue-prime/usetoast";
 import { z } from 'zod';
 
 const toast = useToast();

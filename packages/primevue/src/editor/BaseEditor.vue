@@ -1,6 +1,6 @@
 <script>
-import BaseEditableHolder from '@primevue/core/baseeditableholder';
-import EditorStyle from 'primevue/editor/style';
+import BaseEditableHolder from '@wawjs/vue-prime-core/baseeditableholder';
+import EditorStyle from '@wawjs/vue-prime/editor/style';
 
 export default {
     name: 'BaseEditor',

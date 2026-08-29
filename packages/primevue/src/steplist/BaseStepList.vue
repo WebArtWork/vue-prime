@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import StepListStyle from 'primevue/steplist/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import StepListStyle from '@wawjs/vue-prime/steplist/style';
 
 export default {
     name: 'BaseStepList',

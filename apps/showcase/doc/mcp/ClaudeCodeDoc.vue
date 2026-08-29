@@ -14,10 +14,10 @@ export default {
             cliCode: {
                 basic: `
 # Add to user config (available in all projects)
-claude mcp add primevue -s user -- npx -y @primevue/mcp
+claude mcp add primevue -s user -- npx -y @wawjs/vue-prime-mcp
 
 # Or add to current project only
-claude mcp add primevue -- npx -y @primevue/mcp
+claude mcp add primevue -- npx -y @wawjs/vue-prime-mcp
 `
             }
         };

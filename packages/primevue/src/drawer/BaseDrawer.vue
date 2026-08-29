@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import DrawerStyle from 'primevue/drawer/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import DrawerStyle from '@wawjs/vue-prime/drawer/style';
 
 export default {
     name: 'BaseDrawer',

@@ -4,9 +4,9 @@ import path from 'path';
 const baseUrl = '/';
 
 const alias = {
-    primevue: path.resolve(__dirname, '../../packages/primevue/src'),
-    '@primevue/core': path.resolve(__dirname, '../../packages/core/src'),
-    '@primevue/icons': path.resolve(__dirname, '../../packages/icons/src')
+    '@wawjs/vue-prime': path.resolve(__dirname, '../../packages/primevue/src'),
+    '@wawjs/vue-prime-core': path.resolve(__dirname, '../../packages/core/src'),
+    '@wawjs/vue-prime-icons': path.resolve(__dirname, '../../packages/icons/src')
 };
 
 let PROCESS_ENV = {};
@@ -60,7 +60,7 @@ const markdownRedirects = (() => {
 export default defineNuxtConfig({
     compatibilityDate: '2024-11-01',
     devtools: { enabled: false },
-    modules: ['@primevue/nuxt-module'],
+    modules: ['@wawjs/vue-prime-nuxt-module'],
     components: [
         {
             path: '~/components',
@@ -106,7 +106,7 @@ export default defineNuxtConfig({
                 { name: 'twitter:description', content: 'The ultimate collection of design-agnostic, flexible and accessible Vue UI Components.' },
                 { property: 'og:type', content: 'website' },
                 { property: 'og:title', content: 'PrimeVue | Vue UI Component Library' },
-                { property: 'og:url', content: 'https://primevue.org/' },
+                { property: 'og:url', content: 'https://webartwork.github.io/vue-prime/' },
                 { property: 'og:description', content: 'The ultimate collection of design-agnostic, flexible and accessible Vue UI Components.' },
                 { property: 'og:image', content: 'https://www.primefaces.org/static/social/primevue-preview.jpg' },
                 { property: 'og:ttl', content: '604800' }

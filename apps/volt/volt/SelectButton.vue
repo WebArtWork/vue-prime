@@ -13,7 +13,7 @@
 </template>
 
 <script setup lang="ts">
-import SelectButton, { type SelectButtonPassThroughOptions, type SelectButtonProps } from 'primevue/selectbutton';
+import SelectButton, { type SelectButtonPassThroughOptions, type SelectButtonProps } from '@wawjs/vue-prime/selectbutton';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

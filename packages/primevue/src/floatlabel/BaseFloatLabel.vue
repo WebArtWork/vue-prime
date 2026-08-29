@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import FloatLabelStyle from 'primevue/floatlabel/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import FloatLabelStyle from '@wawjs/vue-prime/floatlabel/style';
 
 export default {
     name: 'BaseFloatLabel',

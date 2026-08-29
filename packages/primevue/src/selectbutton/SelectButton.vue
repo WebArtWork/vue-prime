@@ -25,8 +25,8 @@
 <script>
 import { cn } from '@wawjs/css-prime-utils';
 import { equals, resolveFieldData } from '@wawjs/css-prime-utils/object';
-import Ripple from 'primevue/ripple';
-import ToggleButton from 'primevue/togglebutton';
+import Ripple from '@wawjs/vue-prime/ripple';
+import ToggleButton from '@wawjs/vue-prime/togglebutton';
 import BaseSelectButton from './BaseSelectButton.vue';
 
 export default {

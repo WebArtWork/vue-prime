@@ -246,17 +246,17 @@
         {
             "name": "Forms",
             "icon": "pi pi-check",
-            "href": "https://primevue.org/forms"
+            "href": "https://webartwork.github.io/vue-prime/forms"
         },
         {
             "name": "Figma UI Kit",
             "icon": "pi pi-pencil",
-            "href": "https://primevue.org/uikit"
+            "href": "https://webartwork.github.io/vue-prime/uikit"
         },
         {
             "name": "Templates",
             "icon": "pi pi-heart",
-            "href": "https://primevue.org/templates"
+            "href": "https://webartwork.github.io/vue-prime/templates"
         },
         {
             "name": "Support",
@@ -272,7 +272,7 @@
                 },
                 {
                     "name": "PRO Support",
-                    "href": "https://primevue.org/support"
+                    "href": "https://webartwork.github.io/vue-prime/support"
                 }
             ]
         },
@@ -282,7 +282,7 @@
             "children": [
                 {
                     "name": "About Us",
-                    "href": "https://primevue.org/team"
+                    "href": "https://webartwork.github.io/vue-prime/team"
                 },
                 {
                     "name": "Newsletter",
@@ -294,7 +294,7 @@
                 },
                 {
                     "name": "Source Code",
-                    "href": "https://github.com/primefaces/primevue/tree/master/apps/volt/volt"
+                    "href": "https://github.com/WebArtWork/vue-prime/tree/master/apps/volt/volt"
                 },
                 {
                     "name": "Store",

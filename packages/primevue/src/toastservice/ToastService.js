@@ -1,5 +1,5 @@
-import ToastEventBus from 'primevue/toasteventbus';
-import { PrimeVueToastSymbol } from 'primevue/usetoast';
+import ToastEventBus from '@wawjs/vue-prime/toasteventbus';
+import { PrimeVueToastSymbol } from '@wawjs/vue-prime/usetoast';
 
 export default {
     install: (app) => {

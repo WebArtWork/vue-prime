@@ -1,17 +1,17 @@
 {
-    "name": "@primevue/auto-import-resolver",
+    "name": "@wawjs/vue-prime-auto-import-resolver",
     "version": "4.5.5",
-    "author": "PrimeTek Informatics",
+    "author": "Web Art Work",
     "description": "",
-    "homepage": "https://primevue.org/",
+    "homepage": "https://github.com/WebArtWork/vue-prime",
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/primefaces/primevue.git",
+        "url": "https://github.com/WebArtWork/vue-prime.git",
         "directory": "packages/auto-import-resolver"
     },
     "bugs": {
-        "url": "https://github.com/primefaces/primevue/issues"
+        "url": "https://github.com/WebArtWork/vue-prime/issues"
     },
     "main": "./index.ts",
     "module": "./index.ts",
@@ -39,7 +39,7 @@
         "dev:link": "npm link"
     },
     "dependencies": {
-        "@primevue/metadata": "*"
+        "@wawjs/vue-prime-metadata": "*"
     },
     "devDependencies": {
         "tsup": "^8.1.0",

@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import IconFieldStyle from 'primevue/iconfield/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import IconFieldStyle from '@wawjs/vue-prime/iconfield/style';
 
 export default {
     name: 'BaseIconField',

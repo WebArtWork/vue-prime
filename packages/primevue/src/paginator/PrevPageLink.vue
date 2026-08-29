@@ -5,9 +5,9 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import AngleLeftIcon from '@primevue/icons/angleleft';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import AngleLeftIcon from '@wawjs/vue-prime-icons/angleleft';
+import Ripple from '@wawjs/vue-prime/ripple';
 
 export default {
     name: 'PrevPageLink',

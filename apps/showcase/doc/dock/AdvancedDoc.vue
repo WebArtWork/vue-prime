@@ -48,7 +48,7 @@
 <script>
 import { NodeService } from '@/service/NodeService';
 import { PhotoService } from '@/service/PhotoService';
-import TerminalService from 'primevue/terminalservice';
+import TerminalService from '@wawjs/vue-prime/terminalservice';
 
 export default {
     data() {
@@ -95,7 +95,7 @@ export default {
                 {
                     label: 'GitHub',
                     icon: 'https://primefaces.org/cdn/primevue/images/dock/github.svg',
-                    url: 'https://github.com/primefaces/primevue'
+                    url: 'https://github.com/WebArtWork/vue-prime'
                 },
                 {
                     label: 'Trash',
@@ -296,7 +296,7 @@ export default {
 </template>
 
 <script>
-import TerminalService from 'primevue/terminalservice';
+import TerminalService from '@wawjs/vue-prime/terminalservice';
 import { NodeService } from '@/service/NodeService';
 import { PhotoService } from '@/service/PhotoService';
 
@@ -345,7 +345,7 @@ export default {
                 {
                     label: 'GitHub',
                     icon: 'https://primefaces.org/cdn/primevue/images/dock/github.svg',
-                    url: 'https://github.com/primefaces/primevue'
+                    url: 'https://github.com/WebArtWork/vue-prime'
                 },
                 {
                     label: 'Trash',
@@ -602,8 +602,8 @@ export default {
 
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from 'vue';
-import { useToast } from 'primevue/usetoast';
-import TerminalService from 'primevue/terminalservice';
+import { useToast } from '@wawjs/vue-prime/usetoast';
+import TerminalService from '@wawjs/vue-prime/terminalservice';
 import { NodeService } from '@/service/NodeService';
 import { PhotoService } from '@/service/PhotoService';
 
@@ -660,7 +660,7 @@ const items = ref([
     {
         label: 'GitHub',
         icon: 'https://primefaces.org/cdn/primevue/images/dock/github.svg',
-        url: 'https://github.com/primefaces/primevue'
+        url: 'https://github.com/WebArtWork/vue-prime'
     },
     {
         label: 'Trash',

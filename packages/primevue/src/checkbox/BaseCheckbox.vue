@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import CheckboxStyle from 'primevue/checkbox/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import CheckboxStyle from '@wawjs/vue-prime/checkbox/style';
 
 export default {
     name: 'BaseCheckbox',

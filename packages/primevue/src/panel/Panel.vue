@@ -36,10 +36,10 @@
 
 <script>
 import { cn } from '@wawjs/css-prime-utils';
-import MinusIcon from '@primevue/icons/minus';
-import PlusIcon from '@primevue/icons/plus';
-import Button from 'primevue/button';
-import Ripple from 'primevue/ripple';
+import MinusIcon from '@wawjs/vue-prime-icons/minus';
+import PlusIcon from '@wawjs/vue-prime-icons/plus';
+import Button from '@wawjs/vue-prime/button';
+import Ripple from '@wawjs/vue-prime/ripple';
 import BasePanel from './BasePanel.vue';
 
 export default {

@@ -2,12 +2,12 @@
  *
  * PickList is used to reorder items between different lists.
  *
- * [Live Demo](https://primevue.org/picklist)
+ * [Live Demo](https://webartwork.github.io/vue-prime/picklist)
  *
  * @module pickliststyle
  *
  */
-import type { BaseStyle } from '@primevue/core/base/style';
+import type { BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 export enum PickListClasses {
     /**

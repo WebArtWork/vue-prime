@@ -9,7 +9,7 @@
 </template>
 
 <script setup lang="ts">
-import InputMask, { type InputMaskPassThroughOptions, type InputMaskProps } from 'primevue/inputmask';
+import InputMask, { type InputMaskPassThroughOptions, type InputMaskProps } from '@wawjs/vue-prime/inputmask';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

@@ -15,9 +15,9 @@
 </template>
 
 <script setup lang="ts">
-import ChevronUpIcon from '@primevue/icons/chevrondown';
-import ChevronDownIcon from '@primevue/icons/chevronup';
-import AccordionHeader, { type AccordionHeaderPassThroughOptions, type AccordionHeaderProps } from 'primevue/accordionheader';
+import ChevronUpIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevronup';
+import AccordionHeader, { type AccordionHeaderPassThroughOptions, type AccordionHeaderProps } from '@wawjs/vue-prime/accordionheader';
 import { ref } from 'vue';
 import { ptViewMerge } from './utils';
 

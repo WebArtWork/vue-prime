@@ -30,7 +30,7 @@
 
 <script>
 import { getAttribute, find, findSingle, getWidth, getOffset } from '@wawjs/css-prime-utils/dom';
-import Ripple from 'primevue/ripple';
+import Ripple from '@wawjs/vue-prime/ripple';
 import { mergeProps } from 'vue';
 import BaseTabMenu from './BaseTabMenu.vue';
 

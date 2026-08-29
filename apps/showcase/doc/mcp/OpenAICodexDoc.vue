@@ -14,12 +14,12 @@ export default {
             code: {
                 basic: `
 # Using the CLI
-codex mcp add primevue -- npx -y @primevue/mcp
+codex mcp add primevue -- npx -y @wawjs/vue-prime-mcp
 
 # Or edit ~/.codex/config.toml
 [mcp_servers.primevue]
 command = "npx"
-args = ["-y", "@primevue/mcp"]
+args = ["-y", "@wawjs/vue-prime-mcp"]
 `
             }
         };

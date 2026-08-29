@@ -1,11 +1,11 @@
 /**
  *
- * [Live Demo](https://primevue.org/)
+ * [Live Demo](https://webartwork.github.io/vue-prime/)
  *
  * @module basestyle
  *
  */
-import type { Style, StyleOptions } from '@primevue/core/usestyle';
+import type { Style, StyleOptions } from '@wawjs/vue-prime-core/usestyle';
 
 export enum BaseClasses {}
 

@@ -28,10 +28,10 @@
 </template>
 
 <script setup lang="ts">
-import TimesIcon from '@primevue/icons/times';
-import WindowMaximizeIcon from '@primevue/icons/windowmaximize';
-import WindowMinimizeIcon from '@primevue/icons/windowminimize';
-import Dialog, { type DialogPassThroughOptions, type DialogProps } from 'primevue/dialog';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import WindowMaximizeIcon from '@wawjs/vue-prime-icons/windowmaximize';
+import WindowMinimizeIcon from '@wawjs/vue-prime-icons/windowminimize';
+import Dialog, { type DialogPassThroughOptions, type DialogProps } from '@wawjs/vue-prime/dialog';
 import { ref } from 'vue';
 import SecondaryButton from './SecondaryButton.vue';
 import { ptViewMerge } from './utils';

@@ -8,7 +8,7 @@
 </template>
 
 <script>
-import BaseIcon from '@primevue/icons/baseicon';
+import BaseIcon from '@wawjs/vue-prime-icons/baseicon';
 
 export default {
     name: 'FilterFillIcon',

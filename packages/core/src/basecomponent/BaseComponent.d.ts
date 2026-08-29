@@ -1,6 +1,6 @@
 /**
  *
- * [Live Demo](https://primevue.org/)
+ * [Live Demo](https://webartwork.github.io/vue-prime/)
  *
  * @module basecomponent
  *

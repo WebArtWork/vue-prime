@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import PaginatorStyle from 'primevue/paginator/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import PaginatorStyle from '@wawjs/vue-prime/paginator/style';
 
 export default {
     name: 'BasePaginator',

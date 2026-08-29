@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ScrollPanelStyle from 'primevue/scrollpanel/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ScrollPanelStyle from '@wawjs/vue-prime/scrollpanel/style';
 
 export default {
     name: 'BaseScrollPanel',

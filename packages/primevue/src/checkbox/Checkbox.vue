@@ -33,8 +33,8 @@
 <script>
 import { cn } from '@wawjs/css-prime-utils';
 import { contains, equals } from '@wawjs/css-prime-utils/object';
-import CheckIcon from '@primevue/icons/check';
-import MinusIcon from '@primevue/icons/minus';
+import CheckIcon from '@wawjs/vue-prime-icons/check';
+import MinusIcon from '@wawjs/vue-prime-icons/minus';
 import BaseCheckbox from './BaseCheckbox.vue';
 
 export default {

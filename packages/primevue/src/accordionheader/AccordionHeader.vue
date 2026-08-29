@@ -24,9 +24,9 @@
 <script>
 import { cn } from '@wawjs/css-prime-utils';
 import { findSingle, focus, getAttribute } from '@wawjs/css-prime-utils/dom';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronUpIcon from '@primevue/icons/chevronup';
-import Ripple from 'primevue/ripple';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronUpIcon from '@wawjs/vue-prime-icons/chevronup';
+import Ripple from '@wawjs/vue-prime/ripple';
 import { mergeProps } from 'vue';
 import BaseAccordionHeader from './BaseAccordionHeader.vue';
 

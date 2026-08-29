@@ -51,8 +51,8 @@
 
 <script>
 import { getNextElementSibling, getOuterWidth, getPreviousElementSibling } from '@wawjs/css-prime-utils/dom';
-import BaseComponent from '@primevue/core/basecomponent';
-import { getVNodeProp } from '@primevue/core/utils';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import { getVNodeProp } from '@wawjs/vue-prime-core/utils';
 import { mergeProps } from 'vue';
 import ColumnFilter from './ColumnFilter.vue';
 import HeaderCheckbox from './HeaderCheckbox.vue';

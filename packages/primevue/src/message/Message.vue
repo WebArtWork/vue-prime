@@ -25,8 +25,8 @@
 
 <script>
 import { cn } from '@wawjs/css-prime-utils';
-import TimesIcon from '@primevue/icons/times';
-import Ripple from 'primevue/ripple';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import Ripple from '@wawjs/vue-prime/ripple';
 import BaseMessage from './BaseMessage.vue';
 
 export default {

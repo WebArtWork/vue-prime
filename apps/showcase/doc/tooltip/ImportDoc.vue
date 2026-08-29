@@ -9,7 +9,7 @@ export default {
         return {
             code: {
                 basic: `
-import Tooltip from 'primevue/tooltip';
+import Tooltip from '@wawjs/vue-prime/tooltip';
 
 app.directive('tooltip', Tooltip);
 `

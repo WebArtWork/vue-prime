@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ContextMenuStyle from 'primevue/contextmenu/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ContextMenuStyle from '@wawjs/vue-prime/contextmenu/style';
 
 export default {
     name: 'BaseContextMenu',

@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import CascadeSelectStyle from 'primevue/cascadeselect/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import CascadeSelectStyle from '@wawjs/vue-prime/cascadeselect/style';
 
 export default {
     name: 'BaseCascadeSelect',

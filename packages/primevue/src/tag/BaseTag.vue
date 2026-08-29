@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import TagStyle from 'primevue/tag/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import TagStyle from '@wawjs/vue-prime/tag/style';
 
 export default {
     name: 'BaseTag',

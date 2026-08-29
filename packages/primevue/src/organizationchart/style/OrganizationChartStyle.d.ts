@@ -2,12 +2,12 @@
  *
  * OrganizationChart visualizes hierarchical organization data.
  *
- * [Live Demo](https://primevue.org/organizationchart)
+ * [Live Demo](https://webartwork.github.io/vue-prime/organizationchart)
  *
  * @module organizationchartstyle
  *
  */
-import type { BaseStyle } from '@primevue/core/base/style';
+import type { BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 export enum OrganizationChartClasses {
     /**

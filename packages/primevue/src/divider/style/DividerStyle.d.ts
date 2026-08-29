@@ -2,12 +2,12 @@
  *
  * Divider is used to separate contents.
  *
- * [Live Demo](https://primevue.org/divider)
+ * [Live Demo](https://webartwork.github.io/vue-prime/divider)
  *
  * @module dividerstyle
  *
  */
-import type { BaseStyle } from '@primevue/core/base/style';
+import type { BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 export enum DividerClasses {
     /**

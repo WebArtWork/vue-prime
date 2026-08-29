@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import InputNumberStyle from 'primevue/inputnumber/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import InputNumberStyle from '@wawjs/vue-prime/inputnumber/style';
 
 export default {
     name: 'BaseInputNumber',

@@ -1,4 +1,4 @@
-import BaseStyle from '@primevue/core/base/style';
+import BaseStyle from '@wawjs/vue-prime-core/base/style';
 
 const classes = {
     root: 'p-inputicon'

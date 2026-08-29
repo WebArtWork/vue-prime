@@ -1,8 +1,8 @@
 import { Theme, ThemeService } from '@wawjs/css-prime-styled';
 import { mergeKeys } from '@wawjs/css-prime-utils';
-import { FilterMatchMode } from '@primevue/core/api';
-import BaseStyle from '@primevue/core/base/style';
-import PrimeVueService from '@primevue/core/service';
+import { FilterMatchMode } from '@wawjs/vue-prime-core/api';
+import BaseStyle from '@wawjs/vue-prime-core/base/style';
+import PrimeVueService from '@wawjs/vue-prime-core/service';
 import { inject, reactive, ref, watch } from 'vue';
 
 export const defaultOptions = {

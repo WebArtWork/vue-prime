@@ -273,7 +273,7 @@ export default {
 <script setup>
 import { reactive } from 'vue';
 import { z } from 'zod';
-import { useToast } from 'primevue/usetoast';
+import { useToast } from '@wawjs/vue-prime/usetoast';
 import DynamicForm from './dynamic/DynamicForm.vue';
 import DynamicFormControl from './dynamic/DynamicFormControl.vue';
 import DynamicFormField from './dynamic/DynamicFormField.vue';
@@ -361,7 +361,7 @@ const onFormSubmit = (text, { valid }) => {
 <script setup>
 import { ref, computed, provide } from 'vue';
 import { isNotEmpty } from '@wawjs/css-prime-utils';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
 import { z } from 'zod';
 import DynamicFormControl from './DynamicFormControl.vue';
 import DynamicFormField from './DynamicFormField.vue';
@@ -398,7 +398,7 @@ provide('$fcDynamicForm', {
 </template>
 
 <script setup>
-import * as PrimeVue from 'primevue';
+import * as PrimeVue from '@wawjs/vue-prime';
 import { computed, inject } from 'vue';
 
 const props = defineProps({
@@ -512,7 +512,7 @@ const visible = computed(() => invalid.value && (error.value || props.errorType 
 </template>
 
 <script setup>
-import Button from 'primevue/button';
+import Button from '@wawjs/vue-prime/button';
 
 const props = defineProps({
     severity: {
@@ -548,7 +548,7 @@ const props = defineProps({
 <script setup>
 import { ref, computed, provide } from 'vue';
 import { isNotEmpty } from '@wawjs/css-prime-utils';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
 import { z } from 'zod';
 import DynamicFormControl from './DynamicFormControl.vue';
 import DynamicFormField from './DynamicFormField.vue';
@@ -585,7 +585,7 @@ provide('$fcDynamicForm', {
 </template>
 
 <script setup>
-import * as PrimeVue from 'primevue';
+import * as PrimeVue from '@wawjs/vue-prime';
 import { computed, inject } from 'vue';
 
 const props = defineProps({
@@ -699,7 +699,7 @@ const visible = computed(() => invalid.value && (error.value || props.errorType 
 </template>
 
 <script setup>
-import Button from 'primevue/button';
+import Button from '@wawjs/vue-prime/button';
 
 const props = defineProps({
     severity: {

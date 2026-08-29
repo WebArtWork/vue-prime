@@ -1,195 +1,195 @@
 /***************** PrimeVue Icons (Auto-Generated) *****************/
 
 // AngleDoubleDownIcon
-export * from '@primevue/icons/angledoubledown';
-export { default as AngleDoubleDownIcon } from '@primevue/icons/angledoubledown';
+export * from '@wawjs/vue-prime-icons/angledoubledown';
+export { default as AngleDoubleDownIcon } from '@wawjs/vue-prime-icons/angledoubledown';
 
 // AngleDoubleLeftIcon
-export * from '@primevue/icons/angledoubleleft';
-export { default as AngleDoubleLeftIcon } from '@primevue/icons/angledoubleleft';
+export * from '@wawjs/vue-prime-icons/angledoubleleft';
+export { default as AngleDoubleLeftIcon } from '@wawjs/vue-prime-icons/angledoubleleft';
 
 // AngleDoubleRightIcon
-export * from '@primevue/icons/angledoubleright';
-export { default as AngleDoubleRightIcon } from '@primevue/icons/angledoubleright';
+export * from '@wawjs/vue-prime-icons/angledoubleright';
+export { default as AngleDoubleRightIcon } from '@wawjs/vue-prime-icons/angledoubleright';
 
 // AngleDoubleUpIcon
-export * from '@primevue/icons/angledoubleup';
-export { default as AngleDoubleUpIcon } from '@primevue/icons/angledoubleup';
+export * from '@wawjs/vue-prime-icons/angledoubleup';
+export { default as AngleDoubleUpIcon } from '@wawjs/vue-prime-icons/angledoubleup';
 
 // AngleDownIcon
-export * from '@primevue/icons/angledown';
-export { default as AngleDownIcon } from '@primevue/icons/angledown';
+export * from '@wawjs/vue-prime-icons/angledown';
+export { default as AngleDownIcon } from '@wawjs/vue-prime-icons/angledown';
 
 // AngleLeftIcon
-export * from '@primevue/icons/angleleft';
-export { default as AngleLeftIcon } from '@primevue/icons/angleleft';
+export * from '@wawjs/vue-prime-icons/angleleft';
+export { default as AngleLeftIcon } from '@wawjs/vue-prime-icons/angleleft';
 
 // AngleRightIcon
-export * from '@primevue/icons/angleright';
-export { default as AngleRightIcon } from '@primevue/icons/angleright';
+export * from '@wawjs/vue-prime-icons/angleright';
+export { default as AngleRightIcon } from '@wawjs/vue-prime-icons/angleright';
 
 // AngleUpIcon
-export * from '@primevue/icons/angleup';
-export { default as AngleUpIcon } from '@primevue/icons/angleup';
+export * from '@wawjs/vue-prime-icons/angleup';
+export { default as AngleUpIcon } from '@wawjs/vue-prime-icons/angleup';
 
 // ArrowDownIcon
-export * from '@primevue/icons/arrowdown';
-export { default as ArrowDownIcon } from '@primevue/icons/arrowdown';
+export * from '@wawjs/vue-prime-icons/arrowdown';
+export { default as ArrowDownIcon } from '@wawjs/vue-prime-icons/arrowdown';
 
 // ArrowUpIcon
-export * from '@primevue/icons/arrowup';
-export { default as ArrowUpIcon } from '@primevue/icons/arrowup';
+export * from '@wawjs/vue-prime-icons/arrowup';
+export { default as ArrowUpIcon } from '@wawjs/vue-prime-icons/arrowup';
 
 // BanIcon
-export * from '@primevue/icons/ban';
-export { default as BanIcon } from '@primevue/icons/ban';
+export * from '@wawjs/vue-prime-icons/ban';
+export { default as BanIcon } from '@wawjs/vue-prime-icons/ban';
 
 // BarsIcon
-export * from '@primevue/icons/bars';
-export { default as BarsIcon } from '@primevue/icons/bars';
+export * from '@wawjs/vue-prime-icons/bars';
+export { default as BarsIcon } from '@wawjs/vue-prime-icons/bars';
 
 // BaseIcon
-export * from '@primevue/icons/baseicon';
-export { default as BaseIcon } from '@primevue/icons/baseicon';
-export * from '@primevue/icons/baseicon/style';
-export { default as BaseIconStyle } from '@primevue/icons/baseicon/style';
+export * from '@wawjs/vue-prime-icons/baseicon';
+export { default as BaseIcon } from '@wawjs/vue-prime-icons/baseicon';
+export * from '@wawjs/vue-prime-icons/baseicon/style';
+export { default as BaseIconStyle } from '@wawjs/vue-prime-icons/baseicon/style';
 
 // BlankIcon
-export * from '@primevue/icons/blank';
-export { default as BlankIcon } from '@primevue/icons/blank';
+export * from '@wawjs/vue-prime-icons/blank';
+export { default as BlankIcon } from '@wawjs/vue-prime-icons/blank';
 
 // CalendarIcon
-export * from '@primevue/icons/calendar';
-export { default as CalendarIcon } from '@primevue/icons/calendar';
+export * from '@wawjs/vue-prime-icons/calendar';
+export { default as CalendarIcon } from '@wawjs/vue-prime-icons/calendar';
 
 // CheckIcon
-export * from '@primevue/icons/check';
-export { default as CheckIcon } from '@primevue/icons/check';
+export * from '@wawjs/vue-prime-icons/check';
+export { default as CheckIcon } from '@wawjs/vue-prime-icons/check';
 
 // ChevronDownIcon
-export * from '@primevue/icons/chevrondown';
-export { default as ChevronDownIcon } from '@primevue/icons/chevrondown';
+export * from '@wawjs/vue-prime-icons/chevrondown';
+export { default as ChevronDownIcon } from '@wawjs/vue-prime-icons/chevrondown';
 
 // ChevronLeftIcon
-export * from '@primevue/icons/chevronleft';
-export { default as ChevronLeftIcon } from '@primevue/icons/chevronleft';
+export * from '@wawjs/vue-prime-icons/chevronleft';
+export { default as ChevronLeftIcon } from '@wawjs/vue-prime-icons/chevronleft';
 
 // ChevronRightIcon
-export * from '@primevue/icons/chevronright';
-export { default as ChevronRightIcon } from '@primevue/icons/chevronright';
+export * from '@wawjs/vue-prime-icons/chevronright';
+export { default as ChevronRightIcon } from '@wawjs/vue-prime-icons/chevronright';
 
 // ChevronUpIcon
-export * from '@primevue/icons/chevronup';
-export { default as ChevronUpIcon } from '@primevue/icons/chevronup';
+export * from '@wawjs/vue-prime-icons/chevronup';
+export { default as ChevronUpIcon } from '@wawjs/vue-prime-icons/chevronup';
 
 // ExclamationTriangleIcon
-export * from '@primevue/icons/exclamationtriangle';
-export { default as ExclamationTriangleIcon } from '@primevue/icons/exclamationtriangle';
+export * from '@wawjs/vue-prime-icons/exclamationtriangle';
+export { default as ExclamationTriangleIcon } from '@wawjs/vue-prime-icons/exclamationtriangle';
 
 // EyeIcon
-export * from '@primevue/icons/eye';
-export { default as EyeIcon } from '@primevue/icons/eye';
+export * from '@wawjs/vue-prime-icons/eye';
+export { default as EyeIcon } from '@wawjs/vue-prime-icons/eye';
 
 // EyeSlashIcon
-export * from '@primevue/icons/eyeslash';
-export { default as EyeSlashIcon } from '@primevue/icons/eyeslash';
+export * from '@wawjs/vue-prime-icons/eyeslash';
+export { default as EyeSlashIcon } from '@wawjs/vue-prime-icons/eyeslash';
 
 // FilterIcon
-export * from '@primevue/icons/filter';
-export { default as FilterIcon } from '@primevue/icons/filter';
+export * from '@wawjs/vue-prime-icons/filter';
+export { default as FilterIcon } from '@wawjs/vue-prime-icons/filter';
 
 // FilterFillIcon
-export * from '@primevue/icons/filterfill';
-export { default as FilterFillIcon } from '@primevue/icons/filterfill';
+export * from '@wawjs/vue-prime-icons/filterfill';
+export { default as FilterFillIcon } from '@wawjs/vue-prime-icons/filterfill';
 
 // FilterSlashIcon
-export * from '@primevue/icons/filterslash';
-export { default as FilterSlashIcon } from '@primevue/icons/filterslash';
+export * from '@wawjs/vue-prime-icons/filterslash';
+export { default as FilterSlashIcon } from '@wawjs/vue-prime-icons/filterslash';
 
 // InfoCircleIcon
-export * from '@primevue/icons/infocircle';
-export { default as InfoCircleIcon } from '@primevue/icons/infocircle';
+export * from '@wawjs/vue-prime-icons/infocircle';
+export { default as InfoCircleIcon } from '@wawjs/vue-prime-icons/infocircle';
 
 // MinusIcon
-export * from '@primevue/icons/minus';
-export { default as MinusIcon } from '@primevue/icons/minus';
+export * from '@wawjs/vue-prime-icons/minus';
+export { default as MinusIcon } from '@wawjs/vue-prime-icons/minus';
 
 // PencilIcon
-export * from '@primevue/icons/pencil';
-export { default as PencilIcon } from '@primevue/icons/pencil';
+export * from '@wawjs/vue-prime-icons/pencil';
+export { default as PencilIcon } from '@wawjs/vue-prime-icons/pencil';
 
 // PlusIcon
-export * from '@primevue/icons/plus';
-export { default as PlusIcon } from '@primevue/icons/plus';
+export * from '@wawjs/vue-prime-icons/plus';
+export { default as PlusIcon } from '@wawjs/vue-prime-icons/plus';
 
 // RefreshIcon
-export * from '@primevue/icons/refresh';
-export { default as RefreshIcon } from '@primevue/icons/refresh';
+export * from '@wawjs/vue-prime-icons/refresh';
+export { default as RefreshIcon } from '@wawjs/vue-prime-icons/refresh';
 
 // SearchIcon
-export * from '@primevue/icons/search';
-export { default as SearchIcon } from '@primevue/icons/search';
+export * from '@wawjs/vue-prime-icons/search';
+export { default as SearchIcon } from '@wawjs/vue-prime-icons/search';
 
 // SearchMinusIcon
-export * from '@primevue/icons/searchminus';
-export { default as SearchMinusIcon } from '@primevue/icons/searchminus';
+export * from '@wawjs/vue-prime-icons/searchminus';
+export { default as SearchMinusIcon } from '@wawjs/vue-prime-icons/searchminus';
 
 // SearchPlusIcon
-export * from '@primevue/icons/searchplus';
-export { default as SearchPlusIcon } from '@primevue/icons/searchplus';
+export * from '@wawjs/vue-prime-icons/searchplus';
+export { default as SearchPlusIcon } from '@wawjs/vue-prime-icons/searchplus';
 
 // SortAltIcon
-export * from '@primevue/icons/sortalt';
-export { default as SortAltIcon } from '@primevue/icons/sortalt';
+export * from '@wawjs/vue-prime-icons/sortalt';
+export { default as SortAltIcon } from '@wawjs/vue-prime-icons/sortalt';
 
 // SortAmountDownIcon
-export * from '@primevue/icons/sortamountdown';
-export { default as SortAmountDownIcon } from '@primevue/icons/sortamountdown';
+export * from '@wawjs/vue-prime-icons/sortamountdown';
+export { default as SortAmountDownIcon } from '@wawjs/vue-prime-icons/sortamountdown';
 
 // SortAmountUpAltIcon
-export * from '@primevue/icons/sortamountupalt';
-export { default as SortAmountUpAltIcon } from '@primevue/icons/sortamountupalt';
+export * from '@wawjs/vue-prime-icons/sortamountupalt';
+export { default as SortAmountUpAltIcon } from '@wawjs/vue-prime-icons/sortamountupalt';
 
 // SpinnerIcon
-export * from '@primevue/icons/spinner';
-export { default as SpinnerIcon } from '@primevue/icons/spinner';
+export * from '@wawjs/vue-prime-icons/spinner';
+export { default as SpinnerIcon } from '@wawjs/vue-prime-icons/spinner';
 
 // StarIcon
-export * from '@primevue/icons/star';
-export { default as StarIcon } from '@primevue/icons/star';
+export * from '@wawjs/vue-prime-icons/star';
+export { default as StarIcon } from '@wawjs/vue-prime-icons/star';
 
 // StarFillIcon
-export * from '@primevue/icons/starfill';
-export { default as StarFillIcon } from '@primevue/icons/starfill';
+export * from '@wawjs/vue-prime-icons/starfill';
+export { default as StarFillIcon } from '@wawjs/vue-prime-icons/starfill';
 
 // ThLargeIcon
-export * from '@primevue/icons/thlarge';
-export { default as ThLargeIcon } from '@primevue/icons/thlarge';
+export * from '@wawjs/vue-prime-icons/thlarge';
+export { default as ThLargeIcon } from '@wawjs/vue-prime-icons/thlarge';
 
 // TimesIcon
-export * from '@primevue/icons/times';
-export { default as TimesIcon } from '@primevue/icons/times';
+export * from '@wawjs/vue-prime-icons/times';
+export { default as TimesIcon } from '@wawjs/vue-prime-icons/times';
 
 // TimesCircleIcon
-export * from '@primevue/icons/timescircle';
-export { default as TimesCircleIcon } from '@primevue/icons/timescircle';
+export * from '@wawjs/vue-prime-icons/timescircle';
+export { default as TimesCircleIcon } from '@wawjs/vue-prime-icons/timescircle';
 
 // TrashIcon
-export * from '@primevue/icons/trash';
-export { default as TrashIcon } from '@primevue/icons/trash';
+export * from '@wawjs/vue-prime-icons/trash';
+export { default as TrashIcon } from '@wawjs/vue-prime-icons/trash';
 
 // UndoIcon
-export * from '@primevue/icons/undo';
-export { default as UndoIcon } from '@primevue/icons/undo';
+export * from '@wawjs/vue-prime-icons/undo';
+export { default as UndoIcon } from '@wawjs/vue-prime-icons/undo';
 
 // UploadIcon
-export * from '@primevue/icons/upload';
-export { default as UploadIcon } from '@primevue/icons/upload';
+export * from '@wawjs/vue-prime-icons/upload';
+export { default as UploadIcon } from '@wawjs/vue-prime-icons/upload';
 
 // WindowMaximizeIcon
-export * from '@primevue/icons/windowmaximize';
-export { default as WindowMaximizeIcon } from '@primevue/icons/windowmaximize';
+export * from '@wawjs/vue-prime-icons/windowmaximize';
+export { default as WindowMaximizeIcon } from '@wawjs/vue-prime-icons/windowmaximize';
 
 // WindowMinimizeIcon
-export * from '@primevue/icons/windowminimize';
-export { default as WindowMinimizeIcon } from '@primevue/icons/windowminimize';
+export * from '@wawjs/vue-prime-icons/windowminimize';
+export { default as WindowMinimizeIcon } from '@wawjs/vue-prime-icons/windowminimize';

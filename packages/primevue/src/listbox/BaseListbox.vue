@@ -1,6 +1,6 @@
 <script>
-import BaseEditableHolder from '@primevue/core/baseeditableholder';
-import ListboxStyle from 'primevue/listbox/style';
+import BaseEditableHolder from '@wawjs/vue-prime-core/baseeditableholder';
+import ListboxStyle from '@wawjs/vue-prime/listbox/style';
 
 export default {
     name: 'BaseListbox',

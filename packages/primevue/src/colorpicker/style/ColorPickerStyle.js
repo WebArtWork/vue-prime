@@ -1,5 +1,5 @@
 import { style } from '@wawjs/css-prime-styles/colorpicker';
-import BaseStyle from '@primevue/core/base/style';
+import BaseStyle from '@wawjs/vue-prime-core/base/style';
 
 const classes = {
     root: 'p-colorpicker p-component',

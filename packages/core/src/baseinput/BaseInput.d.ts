@@ -1,11 +1,11 @@
 /**
  *
- * [Live Demo](https://primevue.org/)
+ * [Live Demo](https://webartwork.github.io/vue-prime/)
  *
  * @module baseinput
  *
  */
-import { BaseEditableHolderEmitsOptions, BaseEditableHolderProps } from '@primevue/core/baseeditableholder';
+import { BaseEditableHolderEmitsOptions, BaseEditableHolderProps } from '@wawjs/vue-prime-core/baseeditableholder';
 
 export interface BaseInputProps extends BaseEditableHolderProps {
     /**

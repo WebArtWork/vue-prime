@@ -25,7 +25,7 @@
 
 <script>
 import { getUserAgent } from '@wawjs/css-prime-utils/dom';
-import InputText from 'primevue/inputtext';
+import InputText from '@wawjs/vue-prime/inputtext';
 import { mergeProps } from 'vue';
 import BaseInputMask from './BaseInputMask.vue';
 

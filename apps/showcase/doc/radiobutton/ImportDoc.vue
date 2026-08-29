@@ -9,8 +9,8 @@ export default {
         return {
             code: {
                 basic: `
-import RadioButton from 'primevue/radiobutton';
-import RadioButtonGroup from 'primevue/radiobuttongroup';
+import RadioButton from '@wawjs/vue-prime/radiobutton';
+import RadioButtonGroup from '@wawjs/vue-prime/radiobuttongroup';
 `
             }
         };

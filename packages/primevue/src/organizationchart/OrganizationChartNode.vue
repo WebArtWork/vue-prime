@@ -53,9 +53,9 @@
 
 <script>
 import { isAttributeEquals } from '@wawjs/css-prime-utils/dom';
-import BaseComponent from '@primevue/core/basecomponent';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronUpIcon from '@primevue/icons/chevronup';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronUpIcon from '@wawjs/vue-prime-icons/chevronup';
 
 export default {
     name: 'OrganizationChartNode',

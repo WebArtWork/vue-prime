@@ -11,7 +11,7 @@ export default {
         return {
             code: {
                 basic: `
-import PrimeVue from 'primevue/config';
+import PrimeVue from '@wawjs/vue-prime/config';
 import { definePreset } from '@wawjs/css-prime-themes';
 import Aura from '@wawjs/css-prime-themes/aura';
 

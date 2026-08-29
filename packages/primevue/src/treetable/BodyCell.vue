@@ -43,15 +43,15 @@
 <script>
 import { getNextElementSibling, getOuterWidth, getPreviousElementSibling } from '@wawjs/css-prime-utils/dom';
 import { resolveFieldData } from '@wawjs/css-prime-utils/object';
-import BaseComponent from '@primevue/core/basecomponent';
-import { getVNodeProp } from '@primevue/core/utils';
-import CheckIcon from '@primevue/icons/check';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import MinusIcon from '@primevue/icons/minus';
-import SpinnerIcon from '@primevue/icons/spinner';
-import Checkbox from 'primevue/checkbox';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import { getVNodeProp } from '@wawjs/vue-prime-core/utils';
+import CheckIcon from '@wawjs/vue-prime-icons/check';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import MinusIcon from '@wawjs/vue-prime-icons/minus';
+import SpinnerIcon from '@wawjs/vue-prime-icons/spinner';
+import Checkbox from '@wawjs/vue-prime/checkbox';
+import Ripple from '@wawjs/vue-prime/ripple';
 import { mergeProps } from 'vue';
 
 export default {

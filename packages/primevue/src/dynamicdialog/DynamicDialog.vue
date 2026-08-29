@@ -14,8 +14,8 @@
 
 <script>
 import { uuid } from '@wawjs/css-prime-utils';
-import Dialog from 'primevue/dialog';
-import DynamicDialogEventBus from 'primevue/dynamicdialogeventbus';
+import Dialog from '@wawjs/vue-prime/dialog';
+import DynamicDialogEventBus from '@wawjs/vue-prime/dynamicdialogeventbus';
 import BaseDynamicDialog from './BaseDynamicDialog.vue';
 
 export default {

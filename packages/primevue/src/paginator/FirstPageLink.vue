@@ -5,9 +5,9 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import AngleDoubleLeftIcon from '@primevue/icons/angledoubleleft';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import AngleDoubleLeftIcon from '@wawjs/vue-prime-icons/angledoubleleft';
+import Ripple from '@wawjs/vue-prime/ripple';
 
 export default {
     name: 'FirstPageLink',

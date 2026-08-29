@@ -1,5 +1,5 @@
-import BaseDirective from '@primevue/core/basedirective';
-import StyleClassStyle from 'primevue/styleclass/style';
+import BaseDirective from '@wawjs/vue-prime-core/basedirective';
+import StyleClassStyle from '@wawjs/vue-prime/styleclass/style';
 
 const BaseStyleClass = BaseDirective.extend({
     style: StyleClassStyle

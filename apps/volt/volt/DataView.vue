@@ -42,11 +42,11 @@
 </template>
 
 <script setup lang="ts">
-import AngleDoubleLeftIcon from '@primevue/icons/angledoubleleft';
-import AngleDoubleRightIcon from '@primevue/icons/angledoubleright';
-import AngleLeftIcon from '@primevue/icons/angleleft';
-import AngleRightIcon from '@primevue/icons/angleright';
-import DataView, { type DataViewPassThroughOptions, type DataViewProps } from 'primevue/dataview';
+import AngleDoubleLeftIcon from '@wawjs/vue-prime-icons/angledoubleleft';
+import AngleDoubleRightIcon from '@wawjs/vue-prime-icons/angledoubleright';
+import AngleLeftIcon from '@wawjs/vue-prime-icons/angleleft';
+import AngleRightIcon from '@wawjs/vue-prime-icons/angleright';
+import DataView, { type DataViewPassThroughOptions, type DataViewProps } from '@wawjs/vue-prime/dataview';
 import { ref } from 'vue';
 import SecondaryButton from './SecondaryButton.vue';
 import { ptViewMerge } from './utils';

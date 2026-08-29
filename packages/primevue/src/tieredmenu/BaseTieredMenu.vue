@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import TieredMenuStyle from 'primevue/tieredmenu/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import TieredMenuStyle from '@wawjs/vue-prime/tieredmenu/style';
 
 export default {
     name: 'BaseTieredMenu',

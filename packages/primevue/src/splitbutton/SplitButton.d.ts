@@ -7,12 +7,12 @@
  * @module splitbutton
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { ButtonPassThroughOptions } from 'primevue/button';
-import type { MenuItem } from 'primevue/menuitem';
-import type { PassThroughOptions } from 'primevue/passthrough';
-import type { TieredMenuPassThroughOptions, TieredMenuRouterBindProps } from 'primevue/tieredmenu';
+import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { ButtonPassThroughOptions } from '@wawjs/vue-prime/button';
+import type { MenuItem } from '@wawjs/vue-prime/menuitem';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
+import type { TieredMenuPassThroughOptions, TieredMenuRouterBindProps } from '@wawjs/vue-prime/tieredmenu';
 import { ButtonHTMLAttributes, VNode } from 'vue';
 
 export declare type SplitButtonPassThroughOptionType = SplitButtonPassThroughAttributes | ((options: SplitButtonPassThroughMethodOptions) => SplitButtonPassThroughAttributes | string) | string | null | undefined;

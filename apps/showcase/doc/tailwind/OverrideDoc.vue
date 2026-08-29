@@ -43,7 +43,7 @@ export default {
             },
             code3: {
                 basic: `
-import PrimeVue from 'primevue/config';
+import PrimeVue from '@wawjs/vue-prime/config';
 import Aura from '@wawjs/css-prime-themes/aura';
 
 const app = createApp(App);
@@ -53,7 +53,7 @@ app.use(PrimeVue, {
         preset: Aura,
         options: {
             cssLayer: {
-                name: 'primevue',
+                name: '@wawjs/vue-prime',
                 order: 'theme, base, primevue'
             }
         }
@@ -69,7 +69,7 @@ app.use(PrimeVue, {
             },
             code5: {
                 basic: `
-import PrimeVue from 'primevue/config';
+import PrimeVue from '@wawjs/vue-prime/config';
 import Aura from '@wawjs/css-prime-themes/aura';
 
 const app = createApp(App);
@@ -79,7 +79,7 @@ app.use(PrimeVue, {
         preset: Aura,
         options: {
             cssLayer: {
-                name: 'primevue',
+                name: '@wawjs/vue-prime',
                 order: 'tailwind-base, primevue, tailwind-utilities'
             }
         }

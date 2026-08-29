@@ -61,12 +61,12 @@
 import { $dt } from '@wawjs/css-prime-styled';
 import { absolutePosition, addClass, focus, getOffset, isTouchDevice } from '@wawjs/css-prime-utils/dom';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import { ConnectedOverlayScrollHandler } from '@primevue/core/utils';
-import Button from 'primevue/button';
-import ConfirmationEventBus from 'primevue/confirmationeventbus';
-import FocusTrap from 'primevue/focustrap';
-import OverlayEventBus from 'primevue/overlayeventbus';
-import Portal from 'primevue/portal';
+import { ConnectedOverlayScrollHandler } from '@wawjs/vue-prime-core/utils';
+import Button from '@wawjs/vue-prime/button';
+import ConfirmationEventBus from '@wawjs/vue-prime/confirmationeventbus';
+import FocusTrap from '@wawjs/vue-prime/focustrap';
+import OverlayEventBus from '@wawjs/vue-prime/overlayeventbus';
+import Portal from '@wawjs/vue-prime/portal';
 import BaseConfirmPopup from './BaseConfirmPopup.vue';
 
 export default {

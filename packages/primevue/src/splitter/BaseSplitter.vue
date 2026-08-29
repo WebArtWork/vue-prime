@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import SplitterStyle from 'primevue/splitter/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import SplitterStyle from '@wawjs/vue-prime/splitter/style';
 
 export default {
     name: 'BaseSplitter',

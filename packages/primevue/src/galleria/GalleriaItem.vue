@@ -37,10 +37,10 @@
 
 <script>
 import { find, findSingle, getAttribute } from '@wawjs/css-prime-utils/dom';
-import BaseComponent from '@primevue/core/basecomponent';
-import ChevronLeftIcon from '@primevue/icons/chevronleft';
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ChevronLeftIcon from '@wawjs/vue-prime-icons/chevronleft';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import Ripple from '@wawjs/vue-prime/ripple';
 
 export default {
     name: 'GalleriaItem',

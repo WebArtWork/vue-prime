@@ -2,11 +2,11 @@
  *
  * AnimateOnScroll manages CSS classes declaratively to during enter/leave animations on scroll or on page load.
  *
- * [Live Demo](https://primevue.org/animateonscroll)
+ * [Live Demo](https://webartwork.github.io/vue-prime/animateonscroll)
  *
  * @module animateonscroll
  */
-import type { DirectiveHooks } from '@primevue/core/basedirective';
+import type { DirectiveHooks } from '@wawjs/vue-prime-core/basedirective';
 import { DirectiveBinding, ObjectDirective } from 'vue';
 
 /**

@@ -42,7 +42,7 @@ npm install @wawjs/vue-prime
 ```js
 import { createApp } from 'vue';
 import PrimeVue from '@wawjs/vue-prime/config';
-import Aura from '@wawjs/vue-prime-themes/aura';
+import Aura from '@wawjs/css-prime-themes/aura';
 
 const app = createApp(App);
 

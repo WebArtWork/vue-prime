@@ -2,16 +2,16 @@
  *
  * PickList is used to reorder items between different lists.
  *
- * [Live Demo](https://primevue.org/picklist)
+ * [Live Demo](https://webartwork.github.io/vue-prime/picklist)
  *
  * @module picklist
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { ButtonPassThroughOptions } from 'primevue/button';
-import type { ListboxPassThroughOptions } from 'primevue/listbox';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DefineComponent, DesignToken, EmitFn, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { ButtonPassThroughOptions } from '@wawjs/vue-prime/button';
+import type { ListboxPassThroughOptions } from '@wawjs/vue-prime/listbox';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { TransitionProps, VNode } from 'vue';
 
 export declare type PickListPassThroughOptionType = PickListPassThroughAttributes | ((options: PickListPassThroughMethodOptions) => PickListPassThroughAttributes | string) | string | null | undefined;

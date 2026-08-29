@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import DataTableStyle from 'primevue/datatable/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import DataTableStyle from '@wawjs/vue-prime/datatable/style';
 
 export default {
     name: 'BaseDataTable',

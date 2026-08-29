@@ -56,7 +56,7 @@ jobs:
               with:
                   designer-secret: \${{ secrets.THEME_DESIGNER_SECRET_KEY }}
                   theme-name: "acme"
-                  project: "primevue"
+                  project: "@wawjs/vue-prime"
                   font-size: "14px"
                   font-family: "Inter Var"
                   tokens-path: "tokens.json"

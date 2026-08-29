@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ImageStyle from 'primevue/image/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ImageStyle from '@wawjs/vue-prime/image/style';
 
 export default {
     name: 'BaseImage',

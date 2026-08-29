@@ -1,16 +1,16 @@
 {
-    "name": "@primevue/monorepo",
+    "name": "@wawjs/vue-prime-monorepo",
     "version": "4.5.5",
     "private": true,
-    "author": "PrimeTek Informatics",
-    "homepage": "https://primevue.org/",
+    "author": "Web Art Work",
+    "homepage": "https://github.com/WebArtWork/vue-prime",
     "repository": {
         "type": "git",
-        "url": "https://github.com/primefaces/primevue.git"
+        "url": "https://github.com/WebArtWork/vue-prime.git"
     },
     "license": "MIT",
     "bugs": {
-        "url": "https://github.com/primefaces/primevue/issues"
+        "url": "https://github.com/WebArtWork/vue-prime/issues"
     },
     "workspaces": [
         "packages/*",
@@ -65,5 +65,6 @@
     },
     "engines": {
         "node": ">=20"
-    }
+    },
+    "description": "vue-prime is an independent MIT-licensed Vue UI component library continuing from the PrimeVue v4.5.5 codebase."
 }

@@ -15,7 +15,7 @@ import Aura from '@wawjs/css-prime-themes/aura';
 
 export default defineNuxtConfig({
     modules: [
-        '@primevue/nuxt-module'
+        '@wawjs/vue-prime-nuxt-module'
     ],
     primevue: {
         options: {

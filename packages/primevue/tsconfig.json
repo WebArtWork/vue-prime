@@ -16,9 +16,9 @@
         "incremental": true,
         "baseUrl": ".",
         "paths": {
-            "primevue/*": ["./src/*"],
-            "@primevue/core/*": ["../../packages/core/src/*"],
-            "@primevue/icons/*": ["../../packages/icons/src/*"]
+            "@wawjs/vue-prime/*": ["./src/*"],
+            "@wawjs/vue-prime-core/*": ["../../packages/core/src/*"],
+            "@wawjs/vue-prime-icons/*": ["../../packages/icons/src/*"]
         }
     },
     "include": ["**/*.ts", "src/*"],

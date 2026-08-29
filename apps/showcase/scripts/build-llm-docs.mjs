@@ -1193,9 +1193,9 @@ function generateLlmsTxtWithGuides(components, guidePages) {
         const urlPath = page.fullPath || page.name;
 
         if (page.description) {
-            content += `- [${page.title}](https://primevue.org/${urlPath}): ${page.description}\n`;
+            content += `- [${page.title}](https://webartwork.github.io/vue-prime/${urlPath}): ${page.description}\n`;
         } else {
-            content += `- [${page.title}](https://primevue.org/${urlPath})\n`;
+            content += `- [${page.title}](https://webartwork.github.io/vue-prime/${urlPath})\n`;
         }
     }
 
@@ -1206,7 +1206,7 @@ function generateLlmsTxtWithGuides(components, guidePages) {
     const sorted = [...components].sort((a, b) => a.title.localeCompare(b.title));
 
     for (const comp of sorted) {
-        content += `- [${comp.title}](https://primevue.org/${comp.name}): ${comp.description}\n`;
+        content += `- [${comp.title}](https://webartwork.github.io/vue-prime/${comp.name}): ${comp.description}\n`;
     }
 
     const outputPath = path.join(OUTPUT_DIR, 'llms.txt');

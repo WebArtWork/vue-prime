@@ -28,9 +28,9 @@
 </template>
 
 <script setup lang="ts">
-import ExclamationTriangeIcon from '@primevue/icons/exclamationtriangle';
-import TimesIcon from '@primevue/icons/times';
-import ConfirmDialog, { type ConfirmDialogPassThroughOptions, type ConfirmDialogProps } from 'primevue/confirmdialog';
+import ExclamationTriangeIcon from '@wawjs/vue-prime-icons/exclamationtriangle';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import ConfirmDialog, { type ConfirmDialogPassThroughOptions, type ConfirmDialogProps } from '@wawjs/vue-prime/confirmdialog';
 import { ref } from 'vue';
 import Button from './Button.vue';
 import SecondaryButton from './SecondaryButton.vue';

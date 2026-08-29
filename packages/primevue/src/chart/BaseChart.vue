@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ChartStyle from 'primevue/chart/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ChartStyle from '@wawjs/vue-prime/chart/style';
 
 export default {
     name: 'BaseChart',

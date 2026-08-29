@@ -134,15 +134,15 @@
 import { cn } from '@wawjs/css-prime-utils';
 import { findSingle, focus, getFirstFocusableElement, isElement } from '@wawjs/css-prime-utils/dom';
 import { equals, findLastIndex, isNotEmpty, isPrintableCharacter, resolveFieldData } from '@wawjs/css-prime-utils/object';
-import { FilterService } from '@primevue/core/api';
-import BlankIcon from '@primevue/icons/blank';
-import CheckIcon from '@primevue/icons/check';
-import SearchIcon from '@primevue/icons/search';
-import IconField from 'primevue/iconfield';
-import InputIcon from 'primevue/inputicon';
-import InputText from 'primevue/inputtext';
-import Ripple from 'primevue/ripple';
-import VirtualScroller from 'primevue/virtualscroller';
+import { FilterService } from '@wawjs/vue-prime-core/api';
+import BlankIcon from '@wawjs/vue-prime-icons/blank';
+import CheckIcon from '@wawjs/vue-prime-icons/check';
+import SearchIcon from '@wawjs/vue-prime-icons/search';
+import IconField from '@wawjs/vue-prime/iconfield';
+import InputIcon from '@wawjs/vue-prime/inputicon';
+import InputText from '@wawjs/vue-prime/inputtext';
+import Ripple from '@wawjs/vue-prime/ripple';
+import VirtualScroller from '@wawjs/vue-prime/virtualscroller';
 import BaseListbox from './BaseListbox.vue';
 
 export default {

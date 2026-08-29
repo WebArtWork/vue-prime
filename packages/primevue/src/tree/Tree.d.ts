@@ -7,13 +7,13 @@
  * @module tree
  *
  */
-import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@primevue/core';
-import type { ComponentHooks } from '@primevue/core/basecomponent';
-import type { IconFieldPassThroughOptions } from 'primevue/iconfield';
-import type { InputIconPassThroughOptions } from 'primevue/inputicon';
-import type { InputTextPassThroughOptions } from 'primevue/inputtext';
-import type { PassThroughOptions } from 'primevue/passthrough';
-import type { TreeNode } from 'primevue/treenode';
+import type { DefineComponent, DesignToken, EmitFn, HintedString, PassThrough } from '@wawjs/vue-prime-core';
+import type { ComponentHooks } from '@wawjs/vue-prime-core/basecomponent';
+import type { IconFieldPassThroughOptions } from '@wawjs/vue-prime/iconfield';
+import type { InputIconPassThroughOptions } from '@wawjs/vue-prime/inputicon';
+import type { InputTextPassThroughOptions } from '@wawjs/vue-prime/inputtext';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
+import type { TreeNode } from '@wawjs/vue-prime/treenode';
 import { VNode } from 'vue';
 
 export declare type TreePassThroughOptionType<T = any> = TreePassThroughAttributes | ((options: TreePassThroughMethodOptions<T>) => TreePassThroughAttributes | string) | string | null | undefined;

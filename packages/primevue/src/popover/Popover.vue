@@ -17,11 +17,11 @@
 import { $dt } from '@wawjs/css-prime-styled';
 import { absolutePosition, addClass, addStyle, focus, getOffset, isClient, isTouchDevice, setAttribute } from '@wawjs/css-prime-utils/dom';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import { ConnectedOverlayScrollHandler } from '@primevue/core/utils';
-import FocusTrap from 'primevue/focustrap';
-import OverlayEventBus from 'primevue/overlayeventbus';
-import Portal from 'primevue/portal';
-import Ripple from 'primevue/ripple';
+import { ConnectedOverlayScrollHandler } from '@wawjs/vue-prime-core/utils';
+import FocusTrap from '@wawjs/vue-prime/focustrap';
+import OverlayEventBus from '@wawjs/vue-prime/overlayeventbus';
+import Portal from '@wawjs/vue-prime/portal';
+import Ripple from '@wawjs/vue-prime/ripple';
 import BasePopover from './BasePopover.vue';
 
 export default {

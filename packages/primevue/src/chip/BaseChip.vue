@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ChipStyle from 'primevue/chip/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ChipStyle from '@wawjs/vue-prime/chip/style';
 
 export default {
     name: 'BaseChip',

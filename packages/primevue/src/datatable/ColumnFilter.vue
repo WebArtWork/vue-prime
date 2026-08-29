@@ -155,19 +155,19 @@
 <script>
 import { absolutePosition, addStyle, focus, getAttribute, isTouchDevice } from '@wawjs/css-prime-utils/dom';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import { FilterOperator } from '@primevue/core/api';
-import BaseComponent from '@primevue/core/basecomponent';
-import { ConnectedOverlayScrollHandler } from '@primevue/core/utils';
-import FilterIcon from '@primevue/icons/filter';
-import FilterFillIcon from '@primevue/icons/filterfill';
-import FilterSlashIcon from '@primevue/icons/filterslash';
-import PlusIcon from '@primevue/icons/plus';
-import TrashIcon from '@primevue/icons/trash';
-import Button from 'primevue/button';
-import FocusTrap from 'primevue/focustrap';
-import OverlayEventBus from 'primevue/overlayeventbus';
-import Portal from 'primevue/portal';
-import Select from 'primevue/select';
+import { FilterOperator } from '@wawjs/vue-prime-core/api';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import { ConnectedOverlayScrollHandler } from '@wawjs/vue-prime-core/utils';
+import FilterIcon from '@wawjs/vue-prime-icons/filter';
+import FilterFillIcon from '@wawjs/vue-prime-icons/filterfill';
+import FilterSlashIcon from '@wawjs/vue-prime-icons/filterslash';
+import PlusIcon from '@wawjs/vue-prime-icons/plus';
+import TrashIcon from '@wawjs/vue-prime-icons/trash';
+import Button from '@wawjs/vue-prime/button';
+import FocusTrap from '@wawjs/vue-prime/focustrap';
+import OverlayEventBus from '@wawjs/vue-prime/overlayeventbus';
+import Portal from '@wawjs/vue-prime/portal';
+import Select from '@wawjs/vue-prime/select';
 import { mergeProps } from 'vue';
 
 export default {

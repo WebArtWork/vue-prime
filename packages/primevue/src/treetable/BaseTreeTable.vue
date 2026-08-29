@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import TreeTableStyle from 'primevue/treetable/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import TreeTableStyle from '@wawjs/vue-prime/treetable/style';
 
 export default {
     name: 'BaseTreeTable',

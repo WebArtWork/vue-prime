@@ -2,12 +2,12 @@
  *
  * Timeline visualizes a series of chained events.
  *
- * [Live Demo](https://primevue.org/timeline)
+ * [Live Demo](https://webartwork.github.io/vue-prime/timeline)
  *
  * @module timelinestyle
  *
  */
-import type { BaseStyle } from '@primevue/core/base/style';
+import type { BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 export enum TimelineClasses {
     /**

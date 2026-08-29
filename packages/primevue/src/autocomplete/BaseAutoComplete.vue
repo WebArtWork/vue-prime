@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import AutoCompleteStyle from 'primevue/autocomplete/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import AutoCompleteStyle from '@wawjs/vue-prime/autocomplete/style';
 
 export default {
     name: 'BaseAutoComplete',

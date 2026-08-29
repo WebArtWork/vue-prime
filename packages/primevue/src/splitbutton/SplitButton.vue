@@ -64,9 +64,9 @@
 
 <script>
 import { isEmpty } from '@wawjs/css-prime-utils/object';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import Button from 'primevue/button';
-import TieredMenu from 'primevue/tieredmenu';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import Button from '@wawjs/vue-prime/button';
+import TieredMenu from '@wawjs/vue-prime/tieredmenu';
 import BaseSplitButton from './BaseSplitButton.vue';
 
 export default {

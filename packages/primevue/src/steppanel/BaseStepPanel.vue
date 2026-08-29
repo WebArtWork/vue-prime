@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import StepPanelStyle from 'primevue/steppanel/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import StepPanelStyle from '@wawjs/vue-prime/steppanel/style';
 
 export default {
     name: 'BaseStepPanel',

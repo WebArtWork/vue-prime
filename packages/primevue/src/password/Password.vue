@@ -78,13 +78,13 @@
 import { cn } from '@wawjs/css-prime-utils';
 import { absolutePosition, addStyle, getOuterWidth, isTouchDevice, relativePosition } from '@wawjs/css-prime-utils/dom';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import { ConnectedOverlayScrollHandler } from '@primevue/core/utils';
-import EyeIcon from '@primevue/icons/eye';
-import EyeSlashIcon from '@primevue/icons/eyeslash';
-import TimesIcon from '@primevue/icons/times';
-import InputText from 'primevue/inputtext';
-import OverlayEventBus from 'primevue/overlayeventbus';
-import Portal from 'primevue/portal';
+import { ConnectedOverlayScrollHandler } from '@wawjs/vue-prime-core/utils';
+import EyeIcon from '@wawjs/vue-prime-icons/eye';
+import EyeSlashIcon from '@wawjs/vue-prime-icons/eyeslash';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import InputText from '@wawjs/vue-prime/inputtext';
+import OverlayEventBus from '@wawjs/vue-prime/overlayeventbus';
+import Portal from '@wawjs/vue-prime/portal';
 import BasePassword from './BasePassword.vue';
 
 export default {

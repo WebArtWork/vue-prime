@@ -40,9 +40,9 @@
 <script>
 import { cn } from '@wawjs/css-prime-utils';
 import { findSingle, getHeight, getOffset, getOuterHeight, getOuterWidth, getWidth, isRTL } from '@wawjs/css-prime-utils/dom';
-import ChevronLeftIcon from '@primevue/icons/chevronleft';
-import ChevronRightIcon from '@primevue/icons/chevronright';
-import Ripple from 'primevue/ripple';
+import ChevronLeftIcon from '@wawjs/vue-prime-icons/chevronleft';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
+import Ripple from '@wawjs/vue-prime/ripple';
 import BaseTabList from './BaseTabList.vue';
 
 export default {

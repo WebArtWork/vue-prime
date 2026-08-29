@@ -14,7 +14,7 @@ export default {
         return {
             code: {
                 basic: `
-import { FormField } from '@primevue/forms';
+import { FormField } from '@wawjs/vue-prime-forms';
 `
             }
         };

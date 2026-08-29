@@ -15,9 +15,9 @@ export default {
                 basic: `
 {
     "servers": {
-        "primevue": {
+        "@wawjs/vue-prime": {
             "command": "npx",
-            "args": ["-y", "@primevue/mcp"]
+            "args": ["-y", "@wawjs/vue-prime-mcp"]
         }
     }
 }

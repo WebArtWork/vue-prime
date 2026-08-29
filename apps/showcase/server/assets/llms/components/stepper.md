@@ -5,12 +5,12 @@ The Stepper component displays a wizard-like workflow by guiding users through t
 ## Import
 
 ```javascript
-import Stepper from 'primevue/stepper';
-import StepList from 'primevue/steplist';
-import StepPanels from 'primevue/steppanels';
-import StepItem from 'primevue/stepitem';
-import Step from 'primevue/step';
-import StepPanel from 'primevue/steppanel';
+import Stepper from '@wawjs/vue-prime/stepper';
+import StepList from '@wawjs/vue-prime/steplist';
+import StepPanels from '@wawjs/vue-prime/steppanels';
+import StepItem from '@wawjs/vue-prime/stepitem';
+import Step from '@wawjs/vue-prime/step';
+import StepPanel from '@wawjs/vue-prime/steppanel';
 ```
 
 ## Accessibility

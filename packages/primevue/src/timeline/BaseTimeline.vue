@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import TimelineStyle from 'primevue/timeline/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import TimelineStyle from '@wawjs/vue-prime/timeline/style';
 
 export default {
     name: 'BaseTimeline',

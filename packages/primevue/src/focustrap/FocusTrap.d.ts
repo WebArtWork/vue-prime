@@ -2,14 +2,14 @@
  *
  * Focus Trap keeps focus within a certain DOM element while tabbing.
  *
- * [Live Demo](https://primevue.org/focustrap)
+ * [Live Demo](https://webartwork.github.io/vue-prime/focustrap)
  *
  * @module focustrap
  *
  */
-import type { DesignToken, PassThrough } from '@primevue/core';
-import type { DirectiveHooks } from '@primevue/core/basedirective';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DesignToken, PassThrough } from '@wawjs/vue-prime-core';
+import type { DirectiveHooks } from '@wawjs/vue-prime-core/basedirective';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { DirectiveBinding, ObjectDirective } from 'vue';
 
 export declare type FocusTrapDirectivePassThroughOptionType = FocusTrapDirectivePassThroughAttributes | null | undefined;

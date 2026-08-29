@@ -32,7 +32,7 @@ const docs = ref([
         component: TailwindDoc
     },
     {
-        id: 'primevue',
+        id: '@wawjs/vue-prime',
         label: 'PrimeVue',
         component: PrimeVueDoc
     },

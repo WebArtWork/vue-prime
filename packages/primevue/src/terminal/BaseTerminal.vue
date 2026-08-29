@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import TerminalStyle from 'primevue/terminal/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import TerminalStyle from '@wawjs/vue-prime/terminal/style';
 
 export default {
     name: 'BaseTerminal',

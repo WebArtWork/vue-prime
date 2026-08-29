@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import FluidStyle from 'primevue/fluid/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import FluidStyle from '@wawjs/vue-prime/fluid/style';
 
 export default {
     name: 'BaseFluid',

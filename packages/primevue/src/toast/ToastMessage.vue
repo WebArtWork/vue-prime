@@ -21,13 +21,13 @@
 
 <script>
 import { cn } from '@wawjs/css-prime-utils';
-import BaseComponent from '@primevue/core/basecomponent';
-import CheckIcon from '@primevue/icons/check';
-import ExclamationTriangleIcon from '@primevue/icons/exclamationtriangle';
-import InfoCircleIcon from '@primevue/icons/infocircle';
-import TimesIcon from '@primevue/icons/times';
-import TimesCircleIcon from '@primevue/icons/timescircle';
-import Ripple from 'primevue/ripple';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import CheckIcon from '@wawjs/vue-prime-icons/check';
+import ExclamationTriangleIcon from '@wawjs/vue-prime-icons/exclamationtriangle';
+import InfoCircleIcon from '@wawjs/vue-prime-icons/infocircle';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import TimesCircleIcon from '@wawjs/vue-prime-icons/timescircle';
+import Ripple from '@wawjs/vue-prime/ripple';
 
 export default {
     name: 'ToastMessage',

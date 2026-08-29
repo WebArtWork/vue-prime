@@ -9,8 +9,8 @@ export default {
         return {
             code: {
                 basic: `
-import TreeTable from 'primevue/treetable';
-import Column from 'primevue/column';
+import TreeTable from '@wawjs/vue-prime/treetable';
+import Column from '@wawjs/vue-prime/column';
 `
             }
         };

@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import InputGroupAddonStyle from 'primevue/inputgroupaddon/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import InputGroupAddonStyle from '@wawjs/vue-prime/inputgroupaddon/style';
 
 export default {
     name: 'BaseInputGroupAddon',

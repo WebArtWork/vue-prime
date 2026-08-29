@@ -1,38 +1,38 @@
 // Api
-export * from '@primevue/core/api';
+export * from '@wawjs/vue-prime-core/api';
 
 // Base
-export { default as Base } from '@primevue/core/base';
-export { default as BaseStyle } from '@primevue/core/base/style';
+export { default as Base } from '@wawjs/vue-prime-core/base';
+export { default as BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 // BaseComponent
-export { default as BaseComponent } from '@primevue/core/basecomponent';
-export { default as BaseComponentStyle } from '@primevue/core/basecomponent/style';
+export { default as BaseComponent } from '@wawjs/vue-prime-core/basecomponent';
+export { default as BaseComponentStyle } from '@wawjs/vue-prime-core/basecomponent/style';
 
 // BaseDirective
-export { default as BaseDirective } from '@primevue/core/basedirective';
+export { default as BaseDirective } from '@wawjs/vue-prime-core/basedirective';
 
 // BaseEditableHolder
-export { default as BaseEditableHolder } from '@primevue/core/baseeditableholder';
+export { default as BaseEditableHolder } from '@wawjs/vue-prime-core/baseeditableholder';
 
 // BaseInput
-export { default as BaseInput } from '@primevue/core/baseinput';
+export { default as BaseInput } from '@wawjs/vue-prime-core/baseinput';
 
 // PrimeVue
-export * from '@primevue/core/config';
-export { default as PrimeVue } from '@primevue/core/config';
+export * from '@wawjs/vue-prime-core/config';
+export { default as PrimeVue } from '@wawjs/vue-prime-core/config';
 
 // PrimeVueService
-export { default as PrimeVueService } from '@primevue/core/service';
+export { default as PrimeVueService } from '@wawjs/vue-prime-core/service';
 
 // UseAttrSelector
-export * from '@primevue/core/useattrselector';
+export * from '@wawjs/vue-prime-core/useattrselector';
 
 // UseId
-export * from '@primevue/core/useid';
+export * from '@wawjs/vue-prime-core/useid';
 
 // UseStyle
-export * from '@primevue/core/usestyle';
+export * from '@wawjs/vue-prime-core/usestyle';
 
 // Utils
-export * from '@primevue/core/utils';
+export * from '@wawjs/vue-prime-core/utils';

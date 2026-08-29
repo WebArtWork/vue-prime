@@ -5,7 +5,7 @@ Listbox is used to select one or more values from a list of items.
 ## Import
 
 ```javascript
-import Listbox from 'primevue/listbox';
+import Listbox from '@wawjs/vue-prime/listbox';
 ```
 
 ## Accessibility
@@ -161,8 +161,8 @@ Listbox integrates seamlessly with the PrimeVue Forms library.
 
 <script setup>
 import { ref } from 'vue';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
-import { useToast } from "primevue/usetoast";
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
+import { useToast } from "@wawjs/vue-prime/usetoast";
 import { z } from 'zod';
 
 const toast = useToast();

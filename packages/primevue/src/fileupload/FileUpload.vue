@@ -88,13 +88,13 @@
 
 <script>
 import { addClass, removeClass } from '@wawjs/css-prime-utils/dom';
-import PlusIcon from '@primevue/icons/plus';
-import TimesIcon from '@primevue/icons/times';
-import UploadIcon from '@primevue/icons/upload';
-import Button from 'primevue/button';
-import Message from 'primevue/message';
-import ProgressBar from 'primevue/progressbar';
-import Ripple from 'primevue/ripple';
+import PlusIcon from '@wawjs/vue-prime-icons/plus';
+import TimesIcon from '@wawjs/vue-prime-icons/times';
+import UploadIcon from '@wawjs/vue-prime-icons/upload';
+import Button from '@wawjs/vue-prime/button';
+import Message from '@wawjs/vue-prime/message';
+import ProgressBar from '@wawjs/vue-prime/progressbar';
+import Ripple from '@wawjs/vue-prime/ripple';
 import BaseFileUpload from './BaseFileUpload.vue';
 import FileContent from './FileContent.vue';
 

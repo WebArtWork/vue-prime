@@ -10,10 +10,10 @@
 </template>
 
 <script>
-import CheckIcon from '@primevue/icons/check';
-import ExclamationTriangleIcon from '@primevue/icons/exclamationtriangle';
-import InfoCircleIcon from '@primevue/icons/infocircle';
-import TimesCircleIcon from '@primevue/icons/timescircle';
+import CheckIcon from '@wawjs/vue-prime-icons/check';
+import ExclamationTriangleIcon from '@wawjs/vue-prime-icons/exclamationtriangle';
+import InfoCircleIcon from '@wawjs/vue-prime-icons/infocircle';
+import TimesCircleIcon from '@wawjs/vue-prime-icons/timescircle';
 import BaseInlineMessage from './BaseInlineMessage.vue';
 
 export default {

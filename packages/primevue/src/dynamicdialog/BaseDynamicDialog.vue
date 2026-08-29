@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import DynamicDialogStyle from 'primevue/dynamicdialog/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import DynamicDialogStyle from '@wawjs/vue-prime/dynamicdialog/style';
 
 export default {
     name: 'BaseDynamicDialog',

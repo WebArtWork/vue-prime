@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import TabViewStyle from 'primevue/tabview/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import TabViewStyle from '@wawjs/vue-prime/tabview/style';
 
 export default {
     name: 'BaseTabView',

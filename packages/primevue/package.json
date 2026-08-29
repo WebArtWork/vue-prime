@@ -1,20 +1,20 @@
 {
-    "name": "primevue",
+    "name": "@wawjs/vue-prime",
     "version": "4.5.5",
-    "author": "PrimeTek Informatics",
-    "description": "PrimeVue is an open source UI library for Vue featuring a rich set of 80+ components, a theme designer, various theme alternatives such as Material, Bootstrap, Tailwind, premium templates and professional support. In addition, it integrates with PrimeBlock, which has 370+ ready to use UI blocks to build spectacular applications in no time.",
-    "homepage": "https://primevue.org/",
+    "author": "Web Art Work",
+    "description": "vue-prime is an independent MIT-licensed Vue 3 UI component library with 80+ components, continuing from the PrimeVue v4.5.5 codebase.",
+    "homepage": "https://github.com/WebArtWork/vue-prime",
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/primefaces/primevue.git",
+        "url": "https://github.com/WebArtWork/vue-prime.git",
         "directory": "packages/primevue"
     },
     "bugs": {
-        "url": "https://github.com/primefaces/primevue/issues"
+        "url": "https://github.com/WebArtWork/vue-prime/issues"
     },
     "keywords": [
-        "primevue",
+        "@wawjs/vue-prime",
         "vue",
         "vue.js",
         "vue2",
@@ -348,8 +348,8 @@
         "@wawjs/css-prime-styled": "^1.1.0",
         "@wawjs/css-prime-utils": "^1.1.0",
         "@wawjs/css-prime-styles": "^1.1.0",
-        "@primevue/core": "*",
-        "@primevue/icons": "*"
+        "@wawjs/vue-prime-core": "*",
+        "@wawjs/vue-prime-icons": "*"
     },
     "engines": {
         "node": ">=12.11.0"

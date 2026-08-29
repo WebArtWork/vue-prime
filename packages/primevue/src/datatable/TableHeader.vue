@@ -116,8 +116,8 @@
 </template>
 
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import { HelperSet, getVNodeProp } from '@primevue/core/utils';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import { HelperSet, getVNodeProp } from '@wawjs/vue-prime-core/utils';
 import { mergeProps } from 'vue';
 import FilterHeaderCell from './FilterHeaderCell.vue';
 import HeaderCell from './HeaderCell.vue';

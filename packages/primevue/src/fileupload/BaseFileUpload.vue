@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import FileUploadStyle from 'primevue/fileupload/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import FileUploadStyle from '@wawjs/vue-prime/fileupload/style';
 
 export default {
     name: 'BaseFileUpload',

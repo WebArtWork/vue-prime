@@ -1,7 +1,7 @@
 import { addPlugin, addPluginTemplate, addTemplate, createResolver, defineNuxtModule } from '@nuxt/kit';
 import { isNotEmpty } from '@wawjs/css-prime-utils';
-import { PrimeVueResolver } from '@primevue/auto-import-resolver';
-import type { MetaType } from '@primevue/metadata';
+import { PrimeVueResolver } from '@wawjs/vue-prime-auto-import-resolver';
+import type { MetaType } from '@wawjs/vue-prime-metadata';
 import { normalize } from 'pathe';
 import Components from 'unplugin-vue-components/nuxt';
 import { register } from './register';
@@ -9,8 +9,8 @@ import type { ModuleOptions } from './types';
 
 export default defineNuxtModule<ModuleOptions>({
     meta: {
-        name: '@primevue/nuxt-module',
-        configKey: 'primevue',
+        name: '@wawjs/vue-prime-nuxt-module',
+        configKey: '@wawjs/vue-prime',
         compatibility: {
             nuxt: '>=3.0.0'
         }
@@ -58,8 +58,8 @@ export default defineNuxtModule<ModuleOptions>({
         };
 
         //nuxt.options.build.transpile.push('nuxt');
-        nuxt.options.build.transpile.push('primevue');
-        hasTheme && nuxt.options.build.transpile.push('@primevue/themes');
+        nuxt.options.build.transpile.push('@wawjs/vue-prime');
+        hasTheme && nuxt.options.build.transpile.push('@wawjs/vue-prime-themes');
         hasTheme && nuxt.options.build.transpile.push('@wawjs/css-prime-themes');
 
         let registeredStyles: MetaType[] = registered.styles;

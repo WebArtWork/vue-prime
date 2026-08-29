@@ -57,9 +57,9 @@
 </template>
 
 <script>
-import Button from 'primevue/button';
-import ConfirmationEventBus from 'primevue/confirmationeventbus';
-import Dialog from 'primevue/dialog';
+import Button from '@wawjs/vue-prime/button';
+import ConfirmationEventBus from '@wawjs/vue-prime/confirmationeventbus';
+import Dialog from '@wawjs/vue-prime/dialog';
 import BaseConfirmDialog from './BaseConfirmDialog.vue';
 
 export default {

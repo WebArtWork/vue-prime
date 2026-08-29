@@ -15,8 +15,8 @@ const core_dependencies = {
     vite: '^4.0.0',
     primevue: pkg.version || PrimeVue.version || 'latest',
     '@wawjs/css-prime-themes': 'latest',
-    '@primevue/auto-import-resolver': pkg.version || PrimeVue.version || 'latest',
-    '@primevue/forms': pkg.version || PrimeVue.version || 'latest',
+    '@wawjs/vue-prime-auto-import-resolver': pkg.version || PrimeVue.version || 'latest',
+    '@wawjs/vue-prime-forms': pkg.version || PrimeVue.version || 'latest',
     primeicons: app_dependencies['primeicons'] || 'latest',
     tailwindcss: app_dependencies['tailwindcss'] || 'latest',
     autoprefixer: app_dependencies['autoprefixer'] || 'latest',
@@ -40,7 +40,7 @@ const getVueApp = (props = {}, sourceType) => {
         themeSwitchCode;
 
     if (deps !== null && component !== null) {
-        imports += `import ${component} from 'primevue/${component.toLowerCase()}';
+        imports += `import ${component} from '@wawjs/vue-prime/${component.toLowerCase()}';
 `;
         element += `app.component('${component}', ${component});
 `;
@@ -73,7 +73,7 @@ const getVueApp = (props = {}, sourceType) => {
 import { defineConfig } from 'vite';
 import vue from '@vitejs/plugin-vue';
 import Components from 'unplugin-vue-components/vite';
-import {PrimeVueResolver} from '@primevue/auto-import-resolver';
+import {PrimeVueResolver} from '@wawjs/vue-prime-auto-import-resolver';
 
 // https://vitejs.dev/config/
 export default defineConfig({
@@ -135,10 +135,10 @@ import "./style.css";
 import "./flags.css";
 
 import { createApp } from "vue";
-import PrimeVue from "primevue/config";
-import ConfirmationService from 'primevue/confirmationservice'
-import DialogService from 'primevue/dialogservice'
-import ToastService from 'primevue/toastservice';
+import PrimeVue from "@wawjs/vue-prime/config";
+import ConfirmationService from '@wawjs/vue-prime/confirmationservice'
+import DialogService from '@wawjs/vue-prime/dialogservice'
+import ToastService from '@wawjs/vue-prime/toastservice';
 
 import App from "./App.vue";
 import AppState from './plugins/appState.js';

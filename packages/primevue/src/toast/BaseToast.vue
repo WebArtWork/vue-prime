@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ToastStyle from 'primevue/toast/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ToastStyle from '@wawjs/vue-prime/toast/style';
 
 export default {
     name: 'BaseToast',

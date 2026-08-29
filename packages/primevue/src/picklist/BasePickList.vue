@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import PickListStyle from 'primevue/picklist/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import PickListStyle from '@wawjs/vue-prime/picklist/style';
 
 export default {
     name: 'BasePickList',

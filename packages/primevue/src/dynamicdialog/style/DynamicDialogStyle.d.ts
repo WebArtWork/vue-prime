@@ -2,12 +2,12 @@
  *
  * DynamicDialogs can be created dynamically with any component as the content using a DialogService.
  *
- * [Live Demo](https://primevue.org/dynamicdialog)
+ * [Live Demo](https://webartwork.github.io/vue-prime/dynamicdialog)
  *
  * @module dynamicdialogstyle
  *
  */
-import type { BaseStyle } from '@primevue/core/base/style';
+import type { BaseStyle } from '@wawjs/vue-prime-core/base/style';
 
 export enum DynamicDialogClasses {}
 

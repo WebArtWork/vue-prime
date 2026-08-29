@@ -10,7 +10,7 @@
                     <span>Get Started </span>
                     <i class="pi pi-arrow-right ms-4"></i>
                 </PrimeVueNuxtLink>
-                <a href="https://github.com/primefaces/primevue" target="_blank" rel="noopener noreferrer" class="linkbox">
+                <a href="https://github.com/WebArtWork/vue-prime" target="_blank" rel="noopener noreferrer" class="linkbox">
                     <span>Give a Star</span>
                     <i class="pi pi-star-fill ms-4 text-yellow-500"></i>
                 </a>
@@ -444,37 +444,37 @@ export default {
             opportunities: [
                 {
                     title: 'Apollo',
-                    link: 'https://primevue.org/templates/apollo/',
+                    link: 'https://webartwork.github.io/vue-prime/templates/apollo/',
                     image: 'https://primefaces.org/cdn/primevue/images/layouts/apollo-vue.jpg',
                     text: 'Keep your application fresh with Apollo, the newest and most modern template available.'
                 },
                 {
                     title: 'Ultima',
-                    link: 'https://primevue.org/templates/ultima/',
+                    link: 'https://webartwork.github.io/vue-prime/templates/ultima/',
                     image: 'https://primefaces.org/cdn/primevue/images/layouts/ultima-vue.jpg',
                     text: "Elevate your application's intuitiveness with Ultima's premium Material Design interface."
                 },
                 {
                     title: 'Diamond',
-                    link: 'https://primevue.org/templates/diamond/',
+                    link: 'https://webartwork.github.io/vue-prime/templates/diamond/',
                     image: 'https://primefaces.org/cdn/primevue/images/layouts/diamond-remastered-vue.jpg',
                     text: "Handle complex operations with elegance with Diamond's robust and powerful premium design."
                 },
                 {
                     title: 'Atlantis',
-                    link: 'https://primevue.org/templates/atlantis/',
+                    link: 'https://webartwork.github.io/vue-prime/templates/atlantis/',
                     image: 'https://primefaces.org/cdn/primevue/images/layouts/atlantis-vue.jpg',
                     text: "Boost your application's capabilities, customization with the Atlantis template."
                 },
                 {
                     title: 'Verona',
-                    link: 'https://primevue.org/templates/verona/',
+                    link: 'https://webartwork.github.io/vue-prime/templates/verona/',
                     image: 'https://primefaces.org/cdn/primevue/images/layouts/verona-vue.jpg',
                     text: "Achieve sophistication and subtlety with Verona's minimalistic, content-focused design."
                 },
                 {
                     title: 'Freya',
-                    link: 'https://primevue.org/templates/freya/',
+                    link: 'https://webartwork.github.io/vue-prime/templates/freya/',
                     image: 'https://primefaces.org/cdn/primevue/images/layouts/freya-vue.png',
                     text: "Give your application a sleek, updated look with Freya's chic and modern premium template."
                 }

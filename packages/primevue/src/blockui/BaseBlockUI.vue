@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import BlockUIStyle from 'primevue/blockui/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import BlockUIStyle from '@wawjs/vue-prime/blockui/style';
 
 export default {
     name: 'BaseBlockUI',

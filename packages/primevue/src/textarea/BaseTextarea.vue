@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import TextareaStyle from 'primevue/textarea/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import TextareaStyle from '@wawjs/vue-prime/textarea/style';
 
 export default {
     name: 'BaseTextarea',

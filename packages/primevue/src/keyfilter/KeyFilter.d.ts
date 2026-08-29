@@ -2,14 +2,14 @@
  *
  * A keyfilter is a directive used to block individual keystrokes based on a pattern.
  *
- * [Live Demo](https://primevue.org/keyfilter)
+ * [Live Demo](https://webartwork.github.io/vue-prime/keyfilter)
  *
  * @module keyfilter
  *
  */
-import type { DesignToken, PassThrough } from '@primevue/core';
-import type { DirectiveHooks } from '@primevue/core/basedirective';
-import type { PassThroughOptions } from 'primevue/passthrough';
+import type { DesignToken, PassThrough } from '@wawjs/vue-prime-core';
+import type { DirectiveHooks } from '@wawjs/vue-prime-core/basedirective';
+import type { PassThroughOptions } from '@wawjs/vue-prime/passthrough';
 import { DirectiveBinding, ObjectDirective } from 'vue';
 
 export declare type KeyFilterDirectivePassThroughOptionType = KeyFilterDirectivePassThroughAttributes | null | undefined;

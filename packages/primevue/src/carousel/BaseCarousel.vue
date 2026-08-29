@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import CarouselStyle from 'primevue/carousel/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import CarouselStyle from '@wawjs/vue-prime/carousel/style';
 
 export default {
     name: 'BaseCarousel',

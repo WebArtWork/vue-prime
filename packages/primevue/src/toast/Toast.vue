@@ -30,8 +30,8 @@ import { cn } from '@wawjs/css-prime-utils';
 import { setAttribute } from '@wawjs/css-prime-utils/dom';
 import { isEmpty } from '@wawjs/css-prime-utils/object';
 import { ZIndex } from '@wawjs/css-prime-utils/zindex';
-import Portal from 'primevue/portal';
-import ToastEventBus from 'primevue/toasteventbus';
+import Portal from '@wawjs/vue-prime/portal';
+import ToastEventBus from '@wawjs/vue-prime/toasteventbus';
 import BaseToast from './BaseToast.vue';
 import ToastMessage from './ToastMessage.vue';
 

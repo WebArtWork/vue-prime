@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import BadgeStyle from 'primevue/badge/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import BadgeStyle from '@wawjs/vue-prime/badge/style';
 
 export default {
     name: 'BaseBadge',

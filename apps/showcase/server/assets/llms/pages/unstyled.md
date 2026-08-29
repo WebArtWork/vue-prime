@@ -19,7 +19,7 @@ Here is a sample that styles a button component with Tailwind CSS using pass thr
 A global configuration can be created at application level to avoid repetition via the global pt option so that the styles can be shared from a single location. A particular component can still override a global configuration with its own pt property.
 
 ```vue
-import { createApp } from "vue"; import PrimeVue from "primevue/config"; const app = createApp(App); app.use(PrimeVue, { unstyled: true, pt: { button: { root: 'bg-teal-500 hover:bg-teal-700 active:bg-teal-900 cursor-pointer py-2 px-4 rounded-full
+import { createApp } from "vue"; import PrimeVue from "@wawjs/vue-prime/config"; const app = createApp(App); app.use(PrimeVue, { unstyled: true, pt: { button: { root: 'bg-teal-500 hover:bg-teal-700 active:bg-teal-900 cursor-pointer py-2 px-4 rounded-full
 border-0 flex gap-2', label: 'text-white font-bold text-lg', icon: 'text-white text-xl' }, panel: { header: 'bg-primary text-primary-contrast border-primary', content: 'border-primary text-lg text-primary-700', title: 'bg-primary
 text-primary-contrast text-xl', pcToggleButton: { root: 'bg-primary text-primary-contrast hover:text-primary hover:bg-primary-contrast' } } } });
 ```

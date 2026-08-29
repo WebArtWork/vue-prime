@@ -1,6 +1,6 @@
 <script>
-import BaseEditableHolder from '@primevue/core/baseeditableholder';
-import CheckboxGroupStyle from 'primevue/checkboxgroup/style';
+import BaseEditableHolder from '@wawjs/vue-prime-core/baseeditableholder';
+import CheckboxGroupStyle from '@wawjs/vue-prime/checkboxgroup/style';
 
 export default {
     name: 'BaseCheckboxGroup',

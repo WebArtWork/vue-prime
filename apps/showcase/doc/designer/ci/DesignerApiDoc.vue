@@ -48,7 +48,7 @@
                         </td>
                         <td>string</td>
                         <td>yes</td>
-                        <td>Name of the project, possible values are "primeng" or "primevue".</td>
+                        <td>Name of the project, possible values are "primeng" or "@wawjs/vue-prime".</td>
                     </tr>
                     <tr>
                         <td>

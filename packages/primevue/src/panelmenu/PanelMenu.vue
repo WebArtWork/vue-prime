@@ -57,8 +57,8 @@
 <script>
 import { findSingle, focus, getAttribute } from '@wawjs/css-prime-utils/dom';
 import { equals, isNotEmpty, resolve } from '@wawjs/css-prime-utils/object';
-import ChevronDownIcon from '@primevue/icons/chevrondown';
-import ChevronRightIcon from '@primevue/icons/chevronright';
+import ChevronDownIcon from '@wawjs/vue-prime-icons/chevrondown';
+import ChevronRightIcon from '@wawjs/vue-prime-icons/chevronright';
 import { mergeProps } from 'vue';
 import BasePanelMenu from './BasePanelMenu.vue';
 import PanelMenuList from './PanelMenuList.vue';

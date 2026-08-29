@@ -8,11 +8,11 @@ The auto import feature registers components automatically with tree shaking sup
 
 ## Download
 
-PrimeVue is available for download on npm registry along with the official @primevue/nuxt-module .
+PrimeVue is available for download on npm registry along with the official @wawjs/vue-prime-nuxt-module .
 
 ```vue
-# Using npm npm install primevue @wawjs/css-prime-themes npm install --save-dev @primevue/nuxt-module # Using yarn yarn add primevue @wawjs/css-prime-themes yarn add --dev @primevue/nuxt-module # Using pnpm pnpm add primevue @wawjs/css-prime-themes pnpm add -D
-@primevue/nuxt-module
+# Using npm npm install primevue @wawjs/css-prime-themes npm install --save-dev @wawjs/vue-prime-nuxt-module # Using yarn yarn add primevue @wawjs/css-prime-themes yarn add --dev @wawjs/vue-prime-nuxt-module # Using pnpm pnpm add primevue @wawjs/css-prime-themes pnpm add -D
+@wawjs/vue-prime-nuxt-module
 ```
 
 ## Examples
@@ -21,7 +21,7 @@ Nuxt based samples with different options are available at PrimeVue examples rep
 
 ## Module
 
-In nuxt.config file, add the @primevue/nuxt-module to the modules section and define primevue object for the configuration of the module.
+In nuxt.config file, add the @wawjs/vue-prime-nuxt-module to the modules section and define primevue object for the configuration of the module.
 
 ## Next Steps
 
@@ -36,7 +36,7 @@ Styled mode provides pre-skinned components, default theme is Aura with emerald 
 Configure the module to use a theme like Aura.
 
 ```vue
-import Aura from '@wawjs/css-prime-themes/aura'; export default defineNuxtConfig({ modules: [ '@primevue/nuxt-module' ], primevue: { options: { theme: { preset: Aura } } } })
+import Aura from '@wawjs/css-prime-themes/aura'; export default defineNuxtConfig({ modules: [ '@wawjs/vue-prime-nuxt-module' ], primevue: { options: { theme: { preset: Aura } } } })
 ```
 
 ## Unstyled Mode
@@ -80,7 +80,7 @@ Configures the theme configuration path for the customizations of a theme in sty
 Main configuration settings of PrimeVue, refer to the configuration documentation for details.
 
 ```vue
-import Aura from '@wawjs/css-prime-themes/aura'; export default defineNuxtConfig({ modules: [ '@primevue/nuxt-module' ], primevue: { options: { ripple: true, inputVariant: 'filled', theme: { preset: Aura, options: { prefix: 'p', darkModeSelector: 'system',
+import Aura from '@wawjs/css-prime-themes/aura'; export default defineNuxtConfig({ modules: [ '@wawjs/vue-prime-nuxt-module' ], primevue: { options: { ripple: true, inputVariant: 'filled', theme: { preset: Aura, options: { prefix: 'p', darkModeSelector: 'system',
 cssLayer: false } } } } })
 ```
 

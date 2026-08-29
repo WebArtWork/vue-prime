@@ -16,7 +16,7 @@ export default {
                 basic: `
 export default defineNuxtConfig({
     modules: [
-        '@primevue/nuxt-module'
+        '@wawjs/vue-prime-nuxt-module'
     ],
     primevue: {
         options: {

@@ -1,5 +1,5 @@
 <script>
-import DatePicker from 'primevue/datepicker';
+import DatePicker from '@wawjs/vue-prime/datepicker';
 
 export default {
     name: 'Calendar',

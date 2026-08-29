@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import MenubarStyle from 'primevue/menubar/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import MenubarStyle from '@wawjs/vue-prime/menubar/style';
 
 export default {
     name: 'BaseMenubar',

@@ -10,8 +10,8 @@
 </template>
 
 <script setup lang="ts">
-import AngleDown from '@primevue/icons/search';
-import Select from 'primevue/select';
+import AngleDown from '@wawjs/vue-prime-icons/search';
+import Select from '@wawjs/vue-prime/select';
 import { ref } from 'vue';
 
 const theme = ref({

@@ -308,8 +308,8 @@ export default {
 
 <script setup>
 import { ref } from 'vue';
-import { usePrimeVue } from 'primevue/config';
-import { useToast } from "primevue/usetoast";
+import { usePrimeVue } from '@wawjs/vue-prime/config';
+import { useToast } from "@wawjs/vue-prime/usetoast";
 
 const $primevue = usePrimeVue();
 const toast = useToast();

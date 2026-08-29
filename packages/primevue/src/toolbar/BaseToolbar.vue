@@ -1,6 +1,6 @@
 <script>
-import BaseComponent from '@primevue/core/basecomponent';
-import ToolbarStyle from 'primevue/toolbar/style';
+import BaseComponent from '@wawjs/vue-prime-core/basecomponent';
+import ToolbarStyle from '@wawjs/vue-prime/toolbar/style';
 
 export default {
     name: 'BaseToolbar',

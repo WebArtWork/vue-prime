@@ -10,7 +10,7 @@ const pkg = require(path.resolve(rootDir, 'package.json'));
 const libraryName = 'PrimeVue';
 const libraryVersion = pkg.version;
 
-const showcaseURL = 'https://primevue.org/';
+const showcaseURL = 'https://webartwork.github.io/vue-prime/';
 
 const fileModules = {},
     veturTags = {},

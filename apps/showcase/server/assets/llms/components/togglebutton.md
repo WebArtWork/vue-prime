@@ -5,7 +5,7 @@ ToggleButton is used to select a boolean value using a button.
 ## Import
 
 ```javascript
-import ToggleButton from 'primevue/togglebutton';
+import ToggleButton from '@wawjs/vue-prime/togglebutton';
 ```
 
 ## Accessibility
@@ -142,8 +142,8 @@ ToggleButton integrates seamlessly with the PrimeVue Forms library.
 
 <script setup>
 import { ref } from 'vue';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
-import { useToast } from "primevue/usetoast";
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
+import { useToast } from "@wawjs/vue-prime/usetoast";
 import { z } from 'zod';
 
 const toast = useToast();

@@ -1,6 +1,6 @@
 <script>
-import BaseInput from '@primevue/core/baseinput';
-import InputOtpStyle from 'primevue/inputotp/style';
+import BaseInput from '@wawjs/vue-prime-core/baseinput';
+import InputOtpStyle from '@wawjs/vue-prime/inputotp/style';
 
 export default {
     name: 'BaseInputOtp',

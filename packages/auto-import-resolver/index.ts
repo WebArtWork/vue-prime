@@ -1,4 +1,4 @@
-import { components, directives, MetaType } from '@primevue/metadata';
+import { components, directives, MetaType } from '@wawjs/vue-prime-metadata';
 import type { ComponentResolver, ComponentResolveResult } from 'unplugin-vue-components/types';
 
 export interface PrimeVueResolverOptions {

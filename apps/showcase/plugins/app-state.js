@@ -1,5 +1,5 @@
 import AppTheme from '@/themes/app-theme';
-import PrimeVue from 'primevue/config';
+import PrimeVue from '@wawjs/vue-prime/config';
 import { reactive } from 'vue';
 
 const $appState = {
@@ -13,7 +13,7 @@ const $appState = {
             sourceType: 'options-api',
             newsActive: false,
             announcement: null,
-            storageKey: 'primevue',
+            storageKey: '@wawjs/vue-prime',
             designer: {
                 verified: false,
                 csrfToken: null,

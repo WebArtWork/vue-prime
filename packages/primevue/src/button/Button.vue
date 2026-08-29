@@ -18,9 +18,9 @@
 <script>
 import { cn } from '@wawjs/css-prime-utils';
 import { isEmpty } from '@wawjs/css-prime-utils/object';
-import SpinnerIcon from '@primevue/icons/spinner';
-import Badge from 'primevue/badge';
-import Ripple from 'primevue/ripple';
+import SpinnerIcon from '@wawjs/vue-prime-icons/spinner';
+import Badge from '@wawjs/vue-prime/badge';
+import Ripple from '@wawjs/vue-prime/ripple';
 import { mergeProps } from 'vue';
 import BaseButton from './BaseButton.vue';
 

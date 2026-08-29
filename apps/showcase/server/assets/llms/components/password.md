@@ -5,7 +5,7 @@ Password displays strength indicator for password fields.
 ## Import
 
 ```javascript
-import Password from 'primevue/password';
+import Password from '@wawjs/vue-prime/password';
 ```
 
 ## Accessibility
@@ -226,8 +226,8 @@ InputText is used with the v-model property.
 
 <script setup>
 import { ref } from 'vue';
-import { zodResolver } from '@primevue/forms/resolvers/zod';
-import { useToast } from "primevue/usetoast";
+import { zodResolver } from '@wawjs/vue-prime-forms/resolvers/zod';
+import { useToast } from "@wawjs/vue-prime/usetoast";
 import { z } from 'zod';
 
 const toast = useToast();
