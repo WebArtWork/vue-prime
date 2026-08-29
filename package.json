@@ -46,7 +46,10 @@
         "security:check": "npm audit --omit=dev --audit-level=high",
         "typecheck": "npm run typecheck --workspace=apps/volt",
         "format": "prettier --write \"**/*.{js,mjs,jsx,ts,tsx,json,md}\"",
-        "format:check": "prettier --check \"**/*.{js,mjs,jsx,ts,tsx,json,md}\""
+        "format:check": "prettier --check \"**/*.{js,mjs,jsx,ts,tsx,json,md}\"",
+        "build:release": "cross-env NODE_ENV=production npm run build:check && npm run build:packages",
+        "release": "npm run build:release && npm run publish:packages",
+        "publish:packages": "npm publish packages/metadata/dist --access public && npm publish packages/auto-import-resolver/dist --access public && npm publish packages/core/dist --access public && npm publish packages/icons/dist --access public && npm publish packages/forms/dist --access public && npm publish packages/primevue/dist --access public && npm publish packages/mcp --access public && npm publish packages/nuxt-module --access public"
     },
     "devDependencies": {
         "@babel/core": "^7.29.7",

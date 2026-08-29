@@ -41,13 +41,34 @@ export function updatePackageJson(localPackageJson) {
     fs.writeFileSync(localPackageJson, JSON.stringify(pkg, null, 4) + '\n', { encoding: 'utf8' });
 }
 
+// npm only honours a small subset of `publishConfig` (registry/access/tag/provenance), unlike pnpm which
+// applies every field. Since we publish the built `dist` folder directly with npm, fold the entry point
+// overrides into the manifest itself and keep only the fields npm understands.
+const NPM_PUBLISH_CONFIG_KEYS = ['registry', 'access', 'tag', 'provenance'];
+
 export function clearPackageJson(localPackageJson) {
     const pkg = JSON.parse(fs.readFileSync(localPackageJson, { encoding: 'utf8', flag: 'r' }));
 
     delete pkg?.scripts;
     delete pkg?.devDependencies;
-    delete pkg?.publishConfig?.directory;
-    delete pkg?.publishConfig?.linkDirectory;
+
+    // Workspace siblings are declared as `*` for local linking; pin them to the released version.
+    if (pkg.dependencies) {
+        for (const [name, range] of Object.entries(pkg.dependencies)) {
+            if (range === '*' && name.startsWith('@wawjs/vue-prime')) pkg.dependencies[name] = `^${pkg.version}`;
+        }
+    }
+
+    if (pkg.publishConfig) {
+        const publishConfig = {};
+
+        for (const [key, value] of Object.entries(pkg.publishConfig)) {
+            if (NPM_PUBLISH_CONFIG_KEYS.includes(key)) publishConfig[key] = value;
+            else if (key !== 'directory' && key !== 'linkDirectory') pkg[key] = value;
+        }
+
+        pkg.publishConfig = publishConfig;
+    }
 
     fs.writeFileSync(localPackageJson, JSON.stringify(pkg, null, 4) + '\n', { encoding: 'utf8' });
 }
