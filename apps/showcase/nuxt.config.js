@@ -85,6 +85,7 @@ export default defineNuxtConfig({
     nitro: {
         alias,
         prerender: {
+            routes: [baseUrl],
             crawlLinks: true,
             failOnError: false
         }
