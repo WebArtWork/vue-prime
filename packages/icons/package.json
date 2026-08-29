@@ -100,7 +100,7 @@
     },
     "dependencies": {
         "@wawjs/css-prime-utils": "^1.1.0",
-        "@wawjs/vue-prime-core": "*"
+        "@wawjs/vue-prime-core": "^4.5.5"
     },
     "engines": {
         "node": ">=20"

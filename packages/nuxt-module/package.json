@@ -26,8 +26,8 @@
     ],
     "type": "module",
     "sideEffects": false,
-    "main": "./src/module.ts",
-    "types": "./src/types.d.ts",
+    "main": "./dist/module.mjs",
+    "types": "./dist/types.d.mts",
     "files": [
         "dist"
     ],
@@ -43,14 +43,6 @@
         ]
     },
     "publishConfig": {
-        "main": "./dist/module.mjs",
-        "types": "./dist/types.d.mts",
-        "exports": {
-            ".": {
-                "types": "./dist/types.d.mts",
-                "import": "./dist/module.mjs"
-            }
-        },
         "access": "public"
     },
     "scripts": {
@@ -67,10 +59,10 @@
         "@nuxt/kit": "^4.5.2",
         "@wawjs/css-prime-styled": "^1.1.0",
         "@wawjs/css-prime-utils": "^1.1.0",
-        "@wawjs/vue-prime": "*",
-        "@wawjs/vue-prime-auto-import-resolver": "*",
-        "@wawjs/vue-prime-metadata": "*",
-        "@wawjs/vue-prime-forms": "*",
+        "@wawjs/vue-prime": "^4.5.5",
+        "@wawjs/vue-prime-auto-import-resolver": "^4.5.5",
+        "@wawjs/vue-prime-metadata": "^4.5.5",
+        "@wawjs/vue-prime-forms": "^4.5.5",
         "unplugin-vue-components": "^32.1.0",
         "pathe": "^2.0.3"
     },
@@ -86,5 +78,11 @@
     },
     "engines": {
         "node": ">=20"
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/types.d.mts",
+            "import": "./dist/module.mjs"
+        }
     }
 }

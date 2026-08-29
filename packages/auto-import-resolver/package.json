@@ -39,7 +39,7 @@
         "dev:link": "npm link"
     },
     "dependencies": {
-        "@wawjs/vue-prime-metadata": "*"
+        "@wawjs/vue-prime-metadata": "^4.5.5"
     },
     "devDependencies": {
         "tsup": "^8.5.1",

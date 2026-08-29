@@ -348,8 +348,8 @@
         "@wawjs/css-prime-styled": "^1.1.0",
         "@wawjs/css-prime-utils": "^1.1.0",
         "@wawjs/css-prime-styles": "^1.1.0",
-        "@wawjs/vue-prime-core": "*",
-        "@wawjs/vue-prime-icons": "*"
+        "@wawjs/vue-prime-core": "^4.5.5",
+        "@wawjs/vue-prime-icons": "^4.5.5"
     },
     "engines": {
         "node": ">=20"
