@@ -45,13 +45,13 @@
         "LICENSE"
     ],
     "scripts": {
-        "build": "NODE_ENV=production INPUT_DIR=src/ OUTPUT_DIR=dist/ pnpm run build:package",
-        "build:package": "pnpm run build:prebuild && tsup",
+        "build": "cross-env NODE_ENV=production INPUT_DIR=src/ OUTPUT_DIR=dist/ npm run build:package",
+        "build:package": "npm run build:prebuild && tsup",
         "build:prebuild": "node ./scripts/prebuild.mjs",
-        "dev:link": "pnpm link --global && npm link"
+        "dev:link": "npm link"
     },
     "dependencies": {
-        "@primeuix/mcp": "catalog:"
+        "@primeuix/mcp": "^1.0.0"
     },
     "devDependencies": {
         "tsup": "^8.1.0"

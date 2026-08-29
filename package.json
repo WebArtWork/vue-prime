@@ -1,6 +1,7 @@
 {
     "name": "@primevue/monorepo",
     "version": "4.5.5",
+    "private": true,
     "author": "PrimeTek Informatics",
     "homepage": "https://primevue.org/",
     "repository": {
@@ -11,38 +12,39 @@
     "bugs": {
         "url": "https://github.com/primefaces/primevue/issues"
     },
+    "workspaces": [
+        "packages/*",
+        "apps/*"
+    ],
     "scripts": {
-        "setup": "pnpm run clean && pnpm run init",
-        "clean": "npx rimraf --glob **/node_modules **/dist **/.nuxt ./pnpm-lock.yaml",
-        "init": "pnpm install",
-        "link": "pnpm --filter './packages/*' dev:link",
-        "release": "pnpm run build && pnpm recursive publish --filter './packages/*' --no-git-checks --report-summary",
-        "release:beta": "pnpm run build && pnpm recursive publish --filter './packages/*' --no-git-checks --report-summary --tag beta",
-        "release:rc": "pnpm run build && pnpm recursive publish --filter './packages/*' --no-git-checks --report-summary --tag rc",
-        "build": "NODE_ENV=production pnpm run build:check && pnpm run build:packages",
-        "build:check": "pnpm run format:check && pnpm run security:check",
-        "build:packages": "pnpm run build:metadata && pnpm run build:resolver && pnpm run build:core && pnpm run build:lib && pnpm run build:module && pnpm run build:themes && pnpm run build:icons && pnpm run build:mcp && pnpm run build:forms && pnpm run build:apps",
-        "build:apps": "pnpm run build:showcase && pnpm run build:volt",
-        "build:resolver": "pnpm --filter auto-import-resolver build",
-        "build:core": "pnpm --filter core build",
-        "build:metadata": "pnpm --filter metadata build",
-        "build:module": "pnpm --filter nuxt-module build",
-        "build:lib": "pnpm --filter primevue build",
-        "build:themes": "pnpm --filter themes build",
-        "build:icons": "pnpm --filter icons build",
-        "build:mcp": "pnpm --filter mcp build",
-        "build:forms": "pnpm --filter forms build",
-        "build:showcase": "pnpm --filter showcase build",
-        "build:llm": "pnpm --filter showcase build:llmdocs",
-        "build:volt": "pnpm --filter volt build",
-        "build:apidoc": "pnpm --filter themes build:tokens && pnpm --filter showcase build:apidoc",
-        "dev": "pnpm --filter showcase dev",
-        "preview": "pnpm --filter showcase preview",
-        "hot:dev": "DEV_ENV=hot pnpm --filter showcase dev",
-        "volt:dev": "pnpm --filter volt dev",
-        "module:dev": "pnpm --filter @primevue/nuxt-module dev",
-        "security:check": "pnpm audit --prod --audit-level high",
-        "typecheck": "pnpm --filter volt typecheck",
+        "setup": "npm run clean && npm run init",
+        "clean": "npx rimraf --glob **/node_modules **/dist **/.nuxt ./package-lock.json",
+        "init": "npm install",
+        "link": "npm run dev:link --workspaces --if-present",
+        "build": "cross-env NODE_ENV=production npm run build:check && npm run build:packages",
+        "build:check": "npm run format:check && npm run security:check",
+        "build:packages": "npm run build:metadata && npm run build:resolver && npm run build:core && npm run build:lib && npm run build:module && npm run build:themes && npm run build:icons && npm run build:mcp && npm run build:forms",
+        "build:apps": "npm run build:showcase && npm run build:volt",
+        "build:resolver": "npm run build --workspace=packages/auto-import-resolver",
+        "build:core": "npm run build --workspace=packages/core",
+        "build:metadata": "npm run build --workspace=packages/metadata",
+        "build:module": "npm run build --workspace=packages/nuxt-module",
+        "build:lib": "npm run build --workspace=packages/primevue",
+        "build:themes": "npm run build --workspace=packages/themes",
+        "build:icons": "npm run build --workspace=packages/icons",
+        "build:mcp": "npm run build --workspace=packages/mcp",
+        "build:forms": "npm run build --workspace=packages/forms",
+        "build:showcase": "npm run build --workspace=apps/showcase",
+        "build:docs": "npm run generate --workspace=apps/showcase",
+        "build:llm": "npm run build:llmdocs --workspace=apps/showcase",
+        "build:volt": "npm run build --workspace=apps/volt",
+        "build:apidoc": "npm run build:tokens --workspace=packages/themes && npm run build:apidoc --workspace=apps/showcase",
+        "dev": "npm run dev --workspace=apps/showcase",
+        "preview": "npm run preview --workspace=apps/showcase",
+        "volt:dev": "npm run dev --workspace=apps/volt",
+        "module:dev": "npm run dev --workspace=packages/nuxt-module",
+        "security:check": "npm audit --omit=dev --audit-level=high",
+        "typecheck": "npm run typecheck --workspace=apps/volt",
         "format": "prettier --write \"**/*.{js,mjs,jsx,ts,tsx,json,md}\"",
         "format:check": "prettier --check \"**/*.{js,mjs,jsx,ts,tsx,json,md}\""
     },
@@ -52,8 +54,7 @@
         "@rollup/plugin-babel": "^6.0.3",
         "@rollup/plugin-node-resolve": "^15.2.3",
         "@rollup/plugin-terser": "^0.4.4",
-        "globals": "^15.14.0",
-        "pnpm": "^9.6.0",
+        "cross-env": "^7.0.3",
         "prettier": "^3.5.2",
         "rollup-plugin-postcss": "^4.0.0",
         "rollup-plugin-vue": "^6.0.0-beta.9",
@@ -62,8 +63,7 @@
     "publishConfig": {
         "access": "public"
     },
-    "packageManager": "pnpm@9.6.0",
     "engines": {
-        "node": ">=12.11.0"
+        "node": ">=20"
     }
 }
