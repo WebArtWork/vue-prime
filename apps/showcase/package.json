@@ -40,14 +40,15 @@
         "build:llmdocs": "node ./scripts/build-llm-docs.mjs"
     },
     "dependencies": {
+        "@docsearch/css": "^5.0.4",
         "@docsearch/js": "^5.0.4",
         "@wawjs/css-prime-themes": "^1.1.0",
+        "@wawjs/vue-prime": "*",
         "@wawjs/vue-prime-core": "*",
         "@wawjs/vue-prime-forms": "*",
         "@wawjs/vue-prime-nuxt-module": "*",
-        "primeicons": "^8.0.0",
-        "@wawjs/vue-prime": "*",
         "chart.js": "^4.5.1",
+        "primeicons": "^8.0.0",
         "quill": "^2.0.3",
         "superstruct": "^2.0.2",
         "valibot": "^1.4.2",

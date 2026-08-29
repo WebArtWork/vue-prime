@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 
-const baseUrl = '/';
+const baseUrl = process.env.NUXT_APP_BASE_URL || '/';
 
 const alias = {
     '@wawjs/vue-prime': path.resolve(__dirname, '../../packages/primevue/src'),
@@ -59,6 +59,11 @@ const markdownRedirects = (() => {
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
     compatibilityDate: '2024-11-01',
+    // Keep the Nuxt 3 directory layout (sources live at the app root, not in app/)
+    srcDir: '.',
+    dir: {
+        app: 'app'
+    },
     devtools: { enabled: false },
     modules: ['@wawjs/vue-prime-nuxt-module'],
     components: [
