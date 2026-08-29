@@ -1,10 +1,10 @@
 # @wawjs/vue-prime-mcp
 
-Model Context Protocol (MCP) server for PrimeVue component library. Provides AI assistants with comprehensive access to PrimeVue component documentation, props, events, slots, theming, and code examples.
+Model Context Protocol (MCP) server for vue-prime component library. Provides AI assistants with comprehensive access to vue-prime component documentation, props, events, slots, theming, and code examples.
 
 ## What is MCP?
 
-[Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open standard that enables AI models to connect with external tools and data sources. By installing this MCP server, your AI assistant gains deep knowledge of PrimeVue components and can provide accurate, up-to-date information while helping you build Vue.js applications.
+[Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open standard that enables AI models to connect with external tools and data sources. By installing this MCP server, your AI assistant gains deep knowledge of vue-prime components and can provide accurate, up-to-date information while helping you build Vue.js applications.
 
 ## Installation
 
@@ -218,7 +218,7 @@ After adding, restart Zed. Check the Agent Panel's settings view - a green indic
 
 | Tool                    | Description                                  |
 | ----------------------- | -------------------------------------------- |
-| `list_components`       | List all PrimeVue components with categories |
+| `list_components`       | List all vue-prime components with categories |
 | `get_component`         | Get detailed info about a specific component |
 | `search_components`     | Search components by name or description     |
 | `get_component_props`   | Get all props for a component                |

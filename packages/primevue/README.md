@@ -1,10 +1,41 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![npm version](https://badge.fury.io/js/primevue.svg)](https://badge.fury.io/js/primevue)
-[![Discord Chat](https://img.shields.io/discord/557940238991753223.svg?color=7289da&label=chat&logo=discord)](https://discord.gg/gzKFYnpmCY)
-[![Prime Discussions](https://img.shields.io/github/discussions-search?query=org%3Aprimefaces&logo=github&label=Prime%20Discussions&link=https%3A%2F%2Fgithub.com%2Forgs%2Fprimefaces%2Fdiscussions)](https://github.com/orgs/primefaces/discussions)
 
-[![PrimeVue Hero](https://www.primefaces.org/static/social/primevue-preview.jpg)](https://webartwork.github.io/vue-prime/)
+# @wawjs/vue-prime
 
-# PrimeVue Website
+**An MIT-licensed Vue 3 UI component library continuing from the PrimeVue v4 codebase.**
 
-PrimeVue is a rich set of open source UI Components for Vue. Visit the [PrimeVue website](https://webartwork.github.io/vue-prime/) for interactive demos, comprehensive documentation and additional resources.
+vue-prime is an independent, free and open-source Vue UI library maintained by [Web Art Work](https://github.com/WebArtWork) and contributors. It continues development from the MIT-licensed PrimeVue v4.5.5 codebase and will remain MIT licensed.
+
+Documentation and interactive demos: [webartwork.github.io/vue-prime](https://webartwork.github.io/vue-prime/)
+
+## Installation
+
+```bash
+npm install @wawjs/vue-prime
+```
+
+```js
+import { createApp } from 'vue';
+import PrimeVue from '@wawjs/vue-prime/config';
+import Aura from '@wawjs/css-prime-themes/aura';
+
+const app = createApp(App);
+
+app.use(PrimeVue, { theme: { preset: Aura } });
+```
+
+Components are imported from subpath specifiers:
+
+```js
+import Button from '@wawjs/vue-prime/button';
+```
+
+## Origin & attribution
+
+Based on [PrimeVue v4.5.5](https://github.com/primefaces/primevue). Original PrimeVue work remains attributed to its original authors and contributors, and all required copyright and license notices are retained.
+
+PrimeVue, PrimeTek, and related names and trademarks belong to their respective owners. vue-prime is an independent project and is not affiliated with, sponsored by, or endorsed by PrimeTek.
+
+## License
+
+MIT — see [LICENSE.md](./LICENSE.md).
