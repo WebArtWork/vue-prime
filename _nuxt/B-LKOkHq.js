@@ -1,0 +1,5 @@
+import{n as e}from"./hePW80VL.js";import{R as t,V as n,k as r,p as i}from"./C0jfPRRZ.js";import{r as a}from"./BEu0NvCe.js";import{t as o}from"./C5STy1Vp.js";import{t as s}from"./BDNMzG2s.js";import{t as c}from"./BivimFW1.js";var l=a.extend({name:`radiobuttongroup`,style:`
+    .p-radiobutton-group {
+        display: inline-flex;
+    }
+`,classes:{root:`p-radiobutton-group p-component`}}),u={name:`BaseRadioButtonGroup`,extends:c,style:l,provide(){return{$pcRadioButtonGroup:this,$parentInstance:this}}},d=e({default:()=>m}),f={name:`RadioButtonGroup`,extends:u,inheritAttrs:!1,data(){return{groupName:this.name}},watch:{name(e){this.groupName=e||o(`radiobutton-group-`)}},mounted(){this.groupName=this.groupName||o(`radiobutton-group-`)}};function p(e,a,o,s,c,l){return t(),i(`div`,r({class:e.cx(`root`)},e.ptmi(`root`)),[n(e.$slots,`default`)],16)}var m=s(f,[[`render`,p]]);export{d as n,l as r,m as t};

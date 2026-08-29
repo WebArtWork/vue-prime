@@ -1,0 +1,1 @@
+import{ft as e}from"./BEu0NvCe.js";var t=e();export{t};

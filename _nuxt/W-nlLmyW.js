@@ -1,0 +1,1 @@
+import{R as e,k as t,p as n}from"./C0jfPRRZ.js";import{t as r}from"./BEu0NvCe.js";import{t as i}from"./BDNMzG2s.js";var a={name:`StepperSeparator`,hostName:`Stepper`,extends:r,inject:{$pcStepper:{default:null}}};function o(r,i,a,o,s,c){return e(),n(`span`,t({class:r.cx(`separator`)},r.ptmo(c.$pcStepper.pt,`separator`)),null,16)}var s=i(a,[[`render`,o]]);export{s as t};

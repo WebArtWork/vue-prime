@@ -1,0 +1,60 @@
+import{Nt as e,Q as t,R as n,d as r,p as i,r as a,u as o,v as s,w as c,y as l}from"./C0jfPRRZ.js";import{t as u}from"./BDNMzG2s.js";import{n as d,r as f,t as p}from"./BGi-knRH.js";import{t as m}from"./BJ_cuMFF.js";import{n as h,r as g,t as _}from"./YJ0vMrr-.js";import{t as v}from"./DL-XYGXz.js";var y={name:`IntroductionDoc`};function b(i,a,l,u,d,f){let p=g;return n(),r(p,e(c(i.$attrs)),{default:t(()=>[...a[0]||=[o(`p`,null,[o(`a`,{href:`https://modelcontextprotocol.io/`,target:`_blank`,rel:`noopener noreferrer`},`Model Context Protocol (MCP)`),s(` is an open standard that enables AI models to connect with external `),o(`i`,null,`tools`),s(` and `),o(`i`,null,`data sources`),s(`. The PrimeVue MCP server provides AI assistants with comprehensive access to: `)],-1),o(`ul`,{class:`leading-loose list-disc ml-6`},[o(`li`,null,[s(`Component documentation including `),o(`i`,null,`props`),s(`, `),o(`i`,null,`events`),s(`, `),o(`i`,null,`slots`),s(`, and `),o(`i`,null,`methods`)]),o(`li`,null,[s(`Theming and styling with `),o(`i`,null,`Pass Through`),s(` and `),o(`i`,null,`design tokens`)]),o(`li`,null,`Code examples and usage patterns`),o(`li`,null,`Accessibility information`),o(`li`,null,`Installation and configuration guides`)],-1)]]),_:1},16)}var x=u(y,[[`render`,b]]),S={name:`ClaudeCodeDoc`,data(){return{cliCode:{basic:`
+# Add to user config (available in all projects)
+claude mcp add primevue -s user -- npx -y @wawjs/vue-prime-mcp
+
+# Or add to current project only
+claude mcp add primevue -- npx -y @wawjs/vue-prime-mcp
+`}}}};function C(r,u,d,f,p,m){let h=g,_=v;return n(),i(a,null,[l(h,e(c(r.$attrs)),{default:t(()=>[...u[0]||=[o(`p`,null,[s(`Add the PrimeVue MCP server using the CLI. After adding, start a new session and use `),o(`i`,null,`/mcp`),s(` to verify the connection.`)],-1)]]),_:1},16),l(_,{code:p.cliCode,hideToggle:``},null,8,[`code`]),u[1]||=o(`p`,{class:`doc-section-description`},[s(`See `),o(`a`,{href:`https://docs.anthropic.com/en/docs/claude-code/mcp`,class:`font-medium hover:underline text-primary`,target:`_blank`,rel:`noopener noreferrer`},`Claude Code MCP Documentation`),s(` for more details.`)],-1)],64)}var w=u(S,[[`render`,C]]),T={name:`VSCodeDoc`,data(){return{code:{basic:`
+{
+    "servers": {
+        "@wawjs/vue-prime": {
+            "command": "npx",
+            "args": ["-y", "@wawjs/vue-prime-mcp"]
+        }
+    }
+}
+`}}}};function E(r,u,d,f,p,m){let h=g,_=v;return n(),i(a,null,[l(h,e(c(r.$attrs)),{default:t(()=>[...u[0]||=[o(`p`,null,[s(`Create `),o(`i`,null,`.vscode/mcp.json`),s(` in your project or `),o(`i`,null,`~/Library/Application Support/Code/User/mcp.json`),s(` for global configuration.`)],-1)]]),_:1},16),l(_,{code:p.code,hideToggle:``},null,8,[`code`]),u[1]||=o(`p`,{class:`doc-section-description`},[s(`See `),o(`a`,{href:`https://code.visualstudio.com/docs/copilot/chat/mcp-servers`,class:`font-medium hover:underline text-primary`,target:`_blank`,rel:`noopener noreferrer`},`VS Code MCP Documentation`),s(` for more details.`)],-1)],64)}var D=u(T,[[`render`,E]]),O={name:`OpenAICodexDoc`,data(){return{code:{basic:`
+# Using the CLI
+codex mcp add primevue -- npx -y @wawjs/vue-prime-mcp
+
+# Or edit ~/.codex/config.toml
+[mcp_servers.primevue]
+command = "npx"
+args = ["-y", "@wawjs/vue-prime-mcp"]
+`}}}};function k(r,u,d,f,p,m){let h=g,_=v;return n(),i(a,null,[l(h,e(c(r.$attrs)),{default:t(()=>[...u[0]||=[o(`p`,null,[s(`Add the PrimeVue MCP server using the CLI or edit `),o(`i`,null,`~/.codex/config.toml`),s(` directly.`)],-1)]]),_:1},16),l(_,{code:p.code,hideToggle:``},null,8,[`code`]),u[1]||=o(`p`,{class:`doc-section-description`},[s(`See `),o(`a`,{href:`https://developers.openai.com/codex/mcp/`,class:`font-medium hover:underline text-primary`,target:`_blank`,rel:`noopener noreferrer`},`OpenAI Codex MCP Documentation`),s(` for more details.`)],-1)],64)}var A=u(O,[[`render`,k]]),j={name:`CursorDoc`,data(){return{code:{basic:`
+{
+    "mcpServers": {
+        "@wawjs/vue-prime": {
+            "command": "npx",
+            "args": ["-y", "@wawjs/vue-prime-mcp"]
+        }
+    }
+}
+`}}}};function M(r,u,d,f,p,m){let h=g,_=v;return n(),i(a,null,[l(h,e(c(r.$attrs)),{default:t(()=>[...u[0]||=[o(`p`,null,[s(`Create `),o(`i`,null,`.cursor/mcp.json`),s(` in your project or `),o(`i`,null,`~/.cursor/mcp.json`),s(` for global configuration.`)],-1)]]),_:1},16),l(_,{code:p.code,hideToggle:``},null,8,[`code`]),u[1]||=o(`p`,{class:`doc-section-description`},[s(`See `),o(`a`,{href:`https://docs.cursor.com/context/model-context-protocol`,class:`font-medium hover:underline text-primary`,target:`_blank`,rel:`noopener noreferrer`},`Cursor MCP Documentation`),s(` for more details.`)],-1)],64)}var N=u(j,[[`render`,M]]),P={name:`WindsurfDoc`,data(){return{code:{basic:`
+{
+    "mcpServers": {
+        "@wawjs/vue-prime": {
+            "command": "npx",
+            "args": ["-y", "@wawjs/vue-prime-mcp"]
+        }
+    }
+}
+`}}}};function F(r,u,d,f,p,m){let h=g,_=v;return n(),i(a,null,[l(h,e(c(r.$attrs)),{default:t(()=>[...u[0]||=[o(`p`,null,[s(`Edit `),o(`i`,null,`~/.codeium/windsurf/mcp_config.json`),s(` to add the PrimeVue MCP server.`)],-1)]]),_:1},16),l(_,{code:p.code,hideToggle:``},null,8,[`code`]),u[1]||=o(`p`,{class:`doc-section-description`},[s(`See `),o(`a`,{href:`https://docs.windsurf.com/windsurf/cascade/mcp`,class:`font-medium hover:underline text-primary`,target:`_blank`,rel:`noopener noreferrer`},`Windsurf MCP Documentation`),s(` for more details.`)],-1)],64)}var I=u(P,[[`render`,F]]),L={name:`ZedDoc`,data(){return{code:{basic:`
+{
+    "context_servers": {
+        "@wawjs/vue-prime": {
+            "command": {
+                "path": "npx",
+                "args": ["-y", "@wawjs/vue-prime-mcp"]
+            }
+        }
+    }
+}
+`}}}};function R(r,u,d,f,p,m){let h=g,_=v;return n(),i(a,null,[l(h,e(c(r.$attrs)),{default:t(()=>[...u[0]||=[o(`p`,null,[s(`Add to your Zed settings at `),o(`i`,null,`~/.config/zed/settings.json`),s(` (Linux) or `),o(`i`,null,`~/Library/Application Support/Zed/settings.json`),s(` (macOS).`)],-1)]]),_:1},16),l(_,{code:p.code,hideToggle:``},null,8,[`code`]),u[1]||=o(`p`,{class:`doc-section-description`},[s(`See `),o(`a`,{href:`https://zed.dev/docs/ai/mcp`,class:`font-medium hover:underline text-primary`,target:`_blank`,rel:`noopener noreferrer`},`Zed MCP Documentation`),s(` for more details.`)],-1)],64)}var z=u(L,[[`render`,R]]),B={name:`ToolsDoc`};function V(i,a,l,u,d,f){let p=g;return n(),r(p,e(c(i.$attrs)),{default:t(()=>[...a[0]||=[o(`h3`,null,`Component Information`,-1),o(`p`,null,`Tools for exploring and understanding PrimeVue components.`,-1),o(`ul`,{class:`leading-loose list-disc ml-6`},[o(`li`,null,[o(`i`,null,`list_components`),s(` : List all PrimeVue components with categories`)]),o(`li`,null,[o(`i`,null,`get_component`),s(` : Get detailed info about a specific component`)]),o(`li`,null,[o(`i`,null,`search_components`),s(` : Search components by name or description`)]),o(`li`,null,[o(`i`,null,`get_component_props`),s(` : Get all props for a component`)]),o(`li`,null,[o(`i`,null,`get_component_events`),s(` : Get all events for a component`)]),o(`li`,null,[o(`i`,null,`get_component_methods`),s(` : Get all methods for a component`)]),o(`li`,null,[o(`i`,null,`get_component_slots`),s(` : Get all slots for a component`)]),o(`li`,null,[o(`i`,null,`compare_components`),s(` : Compare two components side by side`)])],-1),o(`h3`,null,`Code Examples`,-1),o(`p`,null,`Tools for retrieving code samples and generating templates.`,-1),o(`ul`,{class:`leading-loose list-disc ml-6`},[o(`li`,null,[o(`i`,null,`get_usage_example`),s(` : Get code examples for a component`)]),o(`li`,null,[o(`i`,null,`list_examples`),s(` : List all available code examples`)]),o(`li`,null,[o(`i`,null,`get_example`),s(` : Get a specific example by component and section`)]),o(`li`,null,[o(`i`,null,`generate_component_template`),s(` : Generate a basic component template`)])],-1),o(`h3`,null,`Theming & Styling`,-1),o(`p`,null,`Tools for customizing component appearance and styling.`,-1),o(`ul`,{class:`leading-loose list-disc ml-6`},[o(`li`,null,[o(`i`,null,`get_component_pt`),s(` : Get Pass Through options for DOM customization`)]),o(`li`,null,[o(`i`,null,`get_component_tokens`),s(` : Get design tokens (CSS variables)`)]),o(`li`,null,[o(`i`,null,`get_component_styles`),s(` : Get CSS class names`)]),o(`li`,null,[o(`i`,null,`get_theming_guide`),s(` : Get detailed theming guide`)]),o(`li`,null,[o(`i`,null,`get_passthrough_guide`),s(` : Get Pass Through customization guide`)]),o(`li`,null,[o(`i`,null,`get_tailwind_guide`),s(` : Get Tailwind CSS integration guide`)])],-1),o(`h3`,null,`Documentation & Guides`,-1),o(`p`,null,`Tools for accessing PrimeVue documentation and guides.`,-1),o(`ul`,{class:`leading-loose list-disc ml-6`},[o(`li`,null,[o(`i`,null,`list_guides`),s(` : List all guides and documentation pages`)]),o(`li`,null,[o(`i`,null,`get_guide`),s(` : Get a specific guide by name`)]),o(`li`,null,[o(`i`,null,`get_configuration`),s(` : Get PrimeVue configuration options`)]),o(`li`,null,[o(`i`,null,`get_installation`),s(` : Get installation instructions`)]),o(`li`,null,[o(`i`,null,`get_accessibility_guide`),s(` : Get accessibility guide`)]),o(`li`,null,[o(`i`,null,`get_accessibility_info`),s(` : Get accessibility info for a component`)])],-1),o(`h3`,null,`Search & Discovery`,-1),o(`p`,null,`Tools for finding components based on various criteria.`,-1),o(`ul`,{class:`leading-loose list-disc ml-6`},[o(`li`,null,[o(`i`,null,`search_all`),s(` : Search across components, guides, and props`)]),o(`li`,null,[o(`i`,null,`suggest_component`),s(` : Suggest components based on use case`)]),o(`li`,null,[o(`i`,null,`find_by_prop`),s(` : Find components with a specific prop`)]),o(`li`,null,[o(`i`,null,`find_by_event`),s(` : Find components that emit a specific event`)]),o(`li`,null,[o(`i`,null,`find_components_with_feature`),s(` : Find components supporting a feature`)]),o(`li`,null,[o(`i`,null,`get_related_components`),s(` : Find related components`)])],-1)]]),_:1},16)}var H=u(B,[[`render`,V]]),U={name:`ExamplePromptsDoc`,data(){return{code:{basic:`
+"What are all the props available for the DataTable component?"
+"Show me how to implement row selection in DataTable"
+"How do I customize Button styles using Pass Through?"
+"What design tokens are available for the Card component?"
+"Find me a component for selecting multiple items from a list"
+"Compare AutoComplete and Select components"
+`}}}};function W(r,s,u,d,f,p){let m=g,h=v;return n(),i(a,null,[l(m,e(c(r.$attrs)),{default:t(()=>[...s[0]||=[o(`p`,null,`Once installed, try asking your AI assistant:`,-1)]]),_:1},16),l(h,{code:f.code,hideToggle:``},null,8,[`code`])],64)}var G=u(U,[[`render`,W]]),K={components:{DocCopyMarkdown:m},data(){return{docs:[{id:`introduction`,label:`Introduction`,component:x},{id:`installation`,label:`Installation`,children:[{id:`claudecode`,label:`Claude Code`,component:w},{id:`vscode`,label:`VS Code`,component:D},{id:`openaicodex`,label:`OpenAI Codex`,component:A},{id:`cursor`,label:`Cursor`,component:N},{id:`windsurf`,label:`Windsurf`,component:I},{id:`zed`,label:`Zed`,component:z}]},{id:`tools`,label:`Available Tools`,component:H},{id:`examples`,label:`Example Prompts`,component:G}]}}},q={class:`doc`},J={class:`doc-main`},Y={class:`doc-intro`},X={class:`flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 mb-4`};function Z(e,r,c,u,g,v){let y=f,b=d,x=p,S=m,C=h,w=_;return n(),i(a,null,[l(x,null,{default:t(()=>[l(y,null,{default:t(()=>[...r[0]||=[s(`MCP Server - PrimeVue`,-1)]]),_:1}),l(b,{name:`description`,content:`Model Context Protocol (MCP) server for PrimeVue component library.`})]),_:1}),o(`div`,q,[o(`div`,J,[o(`div`,Y,[o(`div`,X,[r[1]||=o(`div`,{class:`flex-1`},[o(`h1`,null,`MCP Server`),o(`p`,null,`Model Context Protocol (MCP) server for PrimeVue component library. Provides AI assistants with comprehensive access to PrimeVue component documentation.`)],-1),l(S,{docType:`page`,class:`flex-shrink-0`})])]),l(C,{docs:g.docs},null,8,[`docs`])]),l(w,{docs:g.docs},null,8,[`docs`])])],64)}var Q=u(K,[[`render`,Z]]);export{Q as default};

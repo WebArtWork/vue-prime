@@ -1,0 +1,1 @@
+import{n as e}from"./hePW80VL.js";import{t}from"./BEu0NvCe.js";var n=e({default:()=>r}),r={name:`Row`,extends:t,inject:[`$rows`],mounted(){this.$rows?.add(this.$)},unmounted(){this.$rows?.delete(this.$)},render(){return null}};export{r as n,n as t};

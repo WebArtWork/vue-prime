@@ -1,0 +1,1 @@
+function e(e,t){if(e){let n=e.props;if(n){let r=t.replace(/([a-z])([A-Z])/g,`$1-$2`).toLowerCase(),i=Object.prototype.hasOwnProperty.call(n,r)?r:t;return e.type.extends.props[t].type===Boolean&&n[i]===``||n[i]}}return null}export{e as t};

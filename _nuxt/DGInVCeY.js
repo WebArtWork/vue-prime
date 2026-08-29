@@ -1,0 +1,1 @@
+import{Z as e,at as t,f as n}from"./BEu0NvCe.js";function r(){t({variableName:n(`scrollbar.width`).name})}function i(){e({variableName:n(`scrollbar.width`).name})}export{i as n,r as t};

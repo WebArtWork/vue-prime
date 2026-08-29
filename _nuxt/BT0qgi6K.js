@@ -1,0 +1,1 @@
+import{n as e}from"./hePW80VL.js";import{t}from"./2gGc-N6A.js";var n=e({default:()=>r}),r={name:`Chips`,extends:t,mounted(){console.warn(`Deprecated since v4. Use InputChips component instead.`)}};export{r as n,n as t};

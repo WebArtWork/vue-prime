@@ -1,0 +1,1 @@
+import{R as e,V as t,p as n}from"./C0jfPRRZ.js";import{t as r}from"./BDNMzG2s.js";var i={};function a(r,i){return e(),n(`div`,null,[t(r.$slots,`default`)])}var o=r(i,[[`render`,a]]);export{o as default};

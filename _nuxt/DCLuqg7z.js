@@ -1,0 +1,1 @@
+import{n as e}from"./hePW80VL.js";import{t}from"./DG3DVdws.js";var n=e({default:()=>r}),r={name:`OverlayPanel`,extends:t,mounted(){console.warn(`Deprecated since v4. Use Popover component instead.`)}};export{r as n,n as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./hePW80VL.js";import{t}from"./Bocwy-L5.js";var n=e({default:()=>r}),r={name:`Sidebar`,extends:t,mounted(){console.warn(`Deprecated since v4. Use Drawer component instead.`)}};export{r as n,n as t};

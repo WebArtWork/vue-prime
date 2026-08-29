@@ -1,0 +1,1 @@
+import{n as e}from"./hePW80VL.js";import{t}from"./B1RdBbqO.js";var n=e({default:()=>r}),r={name:`Calendar`,extends:t,mounted(){console.warn(`Deprecated since v4. Use DatePicker component instead.`)}};export{r as n,n as t};
