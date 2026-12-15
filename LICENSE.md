@@ -1,9 +1,6 @@
 MIT License
 
-Original work:
 Copyright (c) 2018-2025 PrimeTek
-
-Modifications and ongoing development:
 Copyright (c) 2026 Web Art Work
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
