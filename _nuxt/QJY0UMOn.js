@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Gn as e,Hn as t,_ as n,lr as r,nr as i,o as a}from"#entry";var o={name:`BlankIcon`,extends:a};function s(n,a,o,s,c,l){return r(),e(`svg`,i({width:`14`,height:`14`,viewBox:`0 0 14 14`,fill:`none`,xmlns:`http://www.w3.org/2000/svg`},n.pti()),[...a[0]||=[t(`rect`,{width:`1`,height:`1`,fill:`currentColor`,"fill-opacity":`0`},null,-1)]],16)}var c=n(o,[[`render`,s]]);export{c as t};

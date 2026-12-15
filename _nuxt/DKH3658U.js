@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Gn as e,_ as t,lr as n,nr as r,s as i}from"#entry";var a={name:`StepperSeparator`,hostName:`Stepper`,extends:i,inject:{$pcStepper:{default:null}}};function o(t,i,a,o,s,c){return n(),e(`span`,r({class:t.cx(`separator`)},t.ptmo(c.$pcStepper.pt,`separator`)),null,16)}var s=t(a,[[`render`,o]]);export{s as t};

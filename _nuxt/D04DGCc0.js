@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Lt as e,W as t,kt as n}from"#entry";function r(){e({variableName:t(`scrollbar.width`).name})}function i(){n({variableName:t(`scrollbar.width`).name})}export{i as n,r as t};

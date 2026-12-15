@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e}from"./Xw-lmErm.js";import{t}from"./TzjR2OFM.js";var n=e({default:()=>r}),r={name:`OverlayPanel`,extends:t,mounted(){console.warn(`Deprecated since v4. Use Popover component instead.`)}};export{r as n,n as t};

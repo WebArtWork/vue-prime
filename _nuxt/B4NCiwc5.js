@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e}from"./Xw-lmErm.js";import{B as t,s as n}from"#entry";var r=t.extend({name:`columngroup`}),i={name:`BaseColumnGroup`,extends:n,props:{type:{type:String,default:null}},style:r,provide(){return{$pcColumnGroup:this,$parentInstance:this}}},a=e({default:()=>o}),o={name:`ColumnGroup`,extends:i,inheritAttrs:!1,inject:[`$columnGroups`],mounted(){this.$columnGroups?.add(this.$)},unmounted(){this.$columnGroups?.delete(this.$)},render(){return null}};export{o as n,r,a as t};

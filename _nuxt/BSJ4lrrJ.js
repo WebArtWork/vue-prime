@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e}from"./Xw-lmErm.js";import{B as t,Gn as n,_ as r,fr as i,lr as a,nr as o,s}from"#entry";var c=t.extend({name:`fluid`,classes:{root:`p-fluid`}}),l={name:`BaseFluid`,extends:s,style:c,provide(){return{$pcFluid:this,$parentInstance:this}}},u=e({default:()=>p}),d={name:`Fluid`,extends:l,inheritAttrs:!1};function f(e,t,r,s,c,l){return a(),n(`div`,o({class:e.cx(`root`)},e.ptmi(`root`)),[i(e.$slots,`default`)],16)}var p=r(d,[[`render`,f]]);export{u as n,c as r,p as t};

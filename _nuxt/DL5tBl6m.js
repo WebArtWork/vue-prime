@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e}from"./Xw-lmErm.js";import{t}from"./Bbl6VKL8.js";var n=e({default:()=>r}),r={name:`InputSwitch`,extends:t,mounted(){console.warn(`Deprecated since v4. Use ToggleSwitch component instead.`)}};export{r as n,n as t};

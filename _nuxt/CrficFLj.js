@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e}from"./Xw-lmErm.js";import{t}from"./Cn1GqbaV.js";var n=e({default:()=>r}),r={name:`Sidebar`,extends:t,mounted(){console.warn(`Deprecated since v4. Use Drawer component instead.`)}};export{r as n,n as t};

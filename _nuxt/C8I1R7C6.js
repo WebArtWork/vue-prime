@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Un as e,Wn as t,_ as n,fr as r,lr as i,zn as a,zt as o}from"#entry";var s={name:`Portal`,props:{appendTo:{type:[String,Object],default:`body`},disabled:{type:Boolean,default:!1}},data(){return{mounted:!1}},mounted(){this.mounted=o()},computed:{inline(){return this.disabled||this.appendTo===`self`}}};function c(n,o,s,c,l,u){return u.inline?r(n.$slots,`default`,{},void 0,void 0,0):l.mounted?(i(),e(a,{key:1,to:s.appendTo},[r(n.$slots,`default`)],8,[`to`])):t(``,!0)}var l=n(s,[[`render`,c]]);export{l as t};

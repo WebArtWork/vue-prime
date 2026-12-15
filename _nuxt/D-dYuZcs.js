@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./DG2I0Q2Z.js";var t={name:`BaseInput`,extends:e,props:{size:{type:String,default:null},fluid:{type:Boolean,default:null},variant:{type:String,default:null}},inject:{$parentInstance:{default:void 0},$pcFluid:{default:void 0}},computed:{$variant(){return this.variant??(this.$primevue.config.inputStyle||this.$primevue.config.inputVariant)},$fluid(){return this.fluid??!!this.$pcFluid},hasFluid(){return this.$fluid}}};export{t};

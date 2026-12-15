@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e}from"./Xw-lmErm.js";import{t}from"./Djgj69vt.js";var n=e({default:()=>r}),r={name:`Dropdown`,extends:t,mounted(){console.warn(`Deprecated since v4. Use Select component instead.`)}};export{r as n,n as t};
