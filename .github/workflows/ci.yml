@@ -35,7 +35,7 @@ jobs:
                   BASE_SHA: ${{ github.event.pull_request.base.sha }}
               run: |
                   changed="$(git diff --name-only "$BASE_SHA"...HEAD)"
-                  shipped="$(echo "$changed" | grep -E '^(packages/(metadata|auto-import-resolver|core|icons|forms|primevue|mcp|nuxt-module|themes)/|scripts/build-helper\.mjs$|LICENSE\.md$)' | grep -vE '/CHANGELOG\.md$|\.spec\.ts$' || true)"
+                  shipped="$(echo "$changed" | grep -E '^(packages/(metadata|auto-import-resolver|core|icons|forms|primevue|mcp|nuxt-module|themes)/|scripts/build-helper\.mjs$|LICENSE\.md$)' | grep -vE '/CHANGELOG\.md$|\.spec\.(ts|js|mjs)$' || true)"
                   changesets="$(git diff --name-only --diff-filter=A "$BASE_SHA"...HEAD -- '.changeset/*.md' | grep -v '^\.changeset/README\.md$' || true)"
                   base_version="$(git show "$BASE_SHA":packages/primevue/package.json | node -p 'JSON.parse(require("fs").readFileSync(0, "utf8")).version')"
                   head_version="$(node -p 'require("./packages/primevue/package.json").version')"

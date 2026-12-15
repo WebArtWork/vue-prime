@@ -10,8 +10,8 @@
 //    versions follow the Vue major: 3.0.0 is lower than the old 4.5.5, and npm refuses such a version without a tag;
 //    3.x is the current line, so it becomes `latest`;
 // 3. creates the git tag `<name>@<version>` and appends a `git-tag` event to the file in CHANGESETS_OUTPUT, which
-//    changesets/action reads to push the tags and create the GitHub releases. A version that is on npm without a tag
-//    on origin (a rerun after tagging failed) only gets its tag.
+//    changesets/action reads to push the tags and create the GitHub releases. On a rerun, a version that is on npm
+//    without a tag on origin gets its tag, and a pushed tag without a GitHub release is reported again.
 //
 // `--dry-run` checks what would be published without publishing or tagging; `--skip-build` uses an earlier build
 // (CI builds first).
@@ -48,10 +48,17 @@ const run = (command, args, options = {}) => {
 
 const readJson = (file) => JSON.parse(readFileSync(path.join(rootDir, file), 'utf8').replace(/^﻿/, ''));
 
+// Only a 404 means "not published": any other failure (authentication, rate limit, outage) stops the release, so a
+// version that is on npm is never published twice.
 const isPublished = (name, version) => {
     const result = run(npm, ['view', `${name}@${version}`, 'version']);
 
-    return result.status === 0 && result.stdout.trim() === version;
+    if (result.status === 0) return result.stdout.trim() === version;
+
+    if (/E404|404 Not Found/.test(result.stderr)) return false;
+
+    console.error(`npm view ${name}@${version} failed (${result.status}): ${result.stderr.trim()}`);
+    process.exit(1);
 };
 
 // Tags the release and tells changesets/action, which pushes the tag and creates the GitHub release.
@@ -77,6 +84,21 @@ const tagIsPushed = (tag) => {
     return result.stdout.trim() !== '';
 };
 
+// A pushed tag whose GitHub release is missing (release creation failed after the tag was pushed). Checked only in
+// the release workflow, where gh has a token; elsewhere the answer is "not missing".
+const releaseIsMissing = (tag) => {
+    if (!process.env.CHANGESETS_OUTPUT || !process.env.GITHUB_REPOSITORY) return false;
+
+    const result = run('gh', ['release', 'view', tag, '--repo', process.env.GITHUB_REPOSITORY, '--json', 'tagName']);
+
+    if (result.status === 0) return false;
+
+    if (/release not found/i.test(result.stderr)) return true;
+
+    console.error(`gh release view ${tag} failed (${result.status}): ${result.stderr.trim()}`);
+    process.exit(1);
+};
+
 const plan = packages.map((item) => {
     const { name, version } = readJson(`${item.source}/package.json`);
 
@@ -93,6 +115,9 @@ for (const item of plan.filter((entry) => entry.published)) {
     } else if (!tagIsPushed(tag)) {
         tagAndReport(item.name, item.version);
         console.log(`${tag} is on npm without a tag; tagged it for the GitHub release.`);
+    } else if (releaseIsMissing(tag)) {
+        tagAndReport(item.name, item.version);
+        console.log(`${tag} is tagged without a GitHub release; reported it so the release is created.`);
     }
 }
 

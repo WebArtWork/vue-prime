@@ -11,8 +11,8 @@ The auto import feature registers components automatically with tree shaking sup
 PrimeVue is available for download on npm registry along with the official @wawjs/vue-prime-nuxt-module .
 
 ```vue
-# Using npm npm install primevue @wawjs/css-prime-themes npm install --save-dev @wawjs/vue-prime-nuxt-module # Using yarn yarn add primevue @wawjs/css-prime-themes yarn add --dev @wawjs/vue-prime-nuxt-module # Using pnpm pnpm add primevue @wawjs/css-prime-themes pnpm add -D
-@wawjs/vue-prime-nuxt-module
+# Using npm npm install primevue @wawjs/css-prime-themes npm install --save-dev @wawjs/vue-prime-nuxt-module # Using yarn yarn add primevue @wawjs/css-prime-themes yarn add --dev @wawjs/vue-prime-nuxt-module # Using pnpm pnpm add primevue
+@wawjs/css-prime-themes pnpm add -D @wawjs/vue-prime-nuxt-module
 ```
 
 ## Examples
@@ -80,8 +80,8 @@ Configures the theme configuration path for the customizations of a theme in sty
 Main configuration settings of PrimeVue, refer to the configuration documentation for details.
 
 ```vue
-import Aura from '@wawjs/css-prime-themes/aura'; export default defineNuxtConfig({ modules: [ '@wawjs/vue-prime-nuxt-module' ], primevue: { options: { ripple: true, inputVariant: 'filled', theme: { preset: Aura, options: { prefix: 'p', darkModeSelector: 'system',
-cssLayer: false } } } } })
+import Aura from '@wawjs/css-prime-themes/aura'; export default defineNuxtConfig({ modules: [ '@wawjs/vue-prime-nuxt-module' ], primevue: { options: { ripple: true, inputVariant: 'filled', theme: { preset: Aura, options: { prefix: 'p',
+darkModeSelector: 'system', cssLayer: false } } } } })
 ```
 
 ## usePrimeVue

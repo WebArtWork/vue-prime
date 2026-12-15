@@ -140,7 +140,7 @@ const pkgJson = JSON.parse(fs.readFileSync(pkg, { encoding: 'utf8', flag: 'r' })
 
 pkgJson.exports = exports;
 
-fs.writeFileSync(pkg, JSON.stringify(pkgJson, null, 4));
+fs.writeFileSync(pkg, JSON.stringify(pkgJson, null, 4) + '\n');
 
 // UMD
 fs.writeFileSync(INPUT_DIR + 'umd/primevue.js', modules.umd.join(''));

@@ -30,7 +30,7 @@ export function updatePackageJson(localPackageJson) {
     const packageJson = JSON.parse(fs.readFileSync(path.resolve(__workspace, './package.json'), { encoding: 'utf8', flag: 'r' }));
     const pkg = JSON.parse(fs.readFileSync(localPackageJson, { encoding: 'utf8', flag: 'r' }));
 
-    pkg.version = packageJson.version;
+    // The version is the package's own (Changesets gives each package its own minor and patch), never the root's.
     pkg.author = packageJson.author;
     pkg.homepage = packageJson.homepage;
     pkg.license = packageJson.license;
@@ -46,16 +46,35 @@ export function updatePackageJson(localPackageJson) {
 // overrides into the manifest itself and keep only the fields npm understands.
 const NPM_PUBLISH_CONFIG_KEYS = ['registry', 'access', 'tag', 'provenance'];
 
+// The version of a workspace package, read from its source package.json.
+function workspaceVersion(name) {
+    const { __workspace } = resolvePath();
+    const packagesDir = path.resolve(__workspace, 'packages');
+
+    for (const folder of fs.readdirSync(packagesDir)) {
+        const file = path.resolve(packagesDir, folder, 'package.json');
+
+        if (!fs.existsSync(file)) continue;
+
+        const pkg = JSON.parse(fs.readFileSync(file, 'utf8'));
+
+        if (pkg.name === name) return pkg.version;
+    }
+
+    throw new Error(`${name} is not a workspace package.`);
+}
+
 export function clearPackageJson(localPackageJson) {
     const pkg = JSON.parse(fs.readFileSync(localPackageJson, { encoding: 'utf8', flag: 'r' }));
 
     delete pkg?.scripts;
     delete pkg?.devDependencies;
 
-    // Workspace siblings are declared as `*` for local linking; pin them to the released version.
+    // Workspace siblings are declared as `*` for local linking; pin each to a caret range of that sibling's own
+    // version, which may differ from this package's.
     if (pkg.dependencies) {
         for (const [name, range] of Object.entries(pkg.dependencies)) {
-            if (range === '*' && name.startsWith('@wawjs/vue-prime')) pkg.dependencies[name] = `^${pkg.version}`;
+            if (range === '*' && name.startsWith('@wawjs/vue-prime')) pkg.dependencies[name] = `^${workspaceVersion(name)}`;
         }
     }
 

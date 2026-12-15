@@ -1,6 +1,8 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { clearPackageJson, updatePackageJson } from './build-helper.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const read = (file) => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
@@ -26,5 +28,36 @@ describe('versions', () => {
                 if (name === 'vue') expect(range).toBe('^3.5.0');
             }
         }
+    });
+});
+
+describe('build manifests', () => {
+    // The package build scripts set these; the helpers resolve their paths from them.
+    process.env.INPUT_DIR ??= 'src/';
+    process.env.OUTPUT_DIR ??= 'dist/';
+
+    const tempManifest = (pkg) => {
+        const file = path.join(mkdtempSync(path.join(tmpdir(), 'vue-prime-')), 'package.json');
+
+        writeFileSync(file, JSON.stringify(pkg));
+
+        return file;
+    };
+
+    it('keep the package version instead of the root version', () => {
+        const file = tempManifest({ name: '@wawjs/vue-prime-forms', version: '3.2.1' });
+
+        updatePackageJson(file);
+
+        expect(JSON.parse(readFileSync(file, 'utf8')).version).toBe('3.2.1');
+    });
+
+    it("pin a workspace sibling to that sibling's own version", () => {
+        const core = read('packages/core/package.json');
+        const file = tempManifest({ name: '@wawjs/vue-prime-forms', version: '3.9.0', dependencies: { '@wawjs/vue-prime-core': '*' } });
+
+        clearPackageJson(file);
+
+        expect(JSON.parse(readFileSync(file, 'utf8')).dependencies['@wawjs/vue-prime-core']).toBe(`^${core.version}`);
     });
 });
