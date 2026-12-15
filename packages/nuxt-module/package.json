@@ -29,7 +29,10 @@
     "main": "./dist/module.mjs",
     "types": "./dist/types.d.mts",
     "files": [
-        "dist"
+        "dist",
+        "README.md",
+        "AI.md",
+        "LICENSE.md"
     ],
     "build": {
         "externals": [

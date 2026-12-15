@@ -42,7 +42,8 @@
     "files": [
         "dist",
         "README.md",
-        "LICENSE"
+        "AI.md",
+        "LICENSE.md"
     ],
     "scripts": {
         "build": "cross-env NODE_ENV=production INPUT_DIR=src/ OUTPUT_DIR=dist/ npm run build:package",
