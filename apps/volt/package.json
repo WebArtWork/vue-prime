@@ -1,62 +1,161 @@
 {
+
     "name": "volt",
-    "version": "4.5.5",
+
+    "version": "3.0.0",
+
     "author": "Web Art Work",
+
     "description": "",
+
     "homepage": "https://github.com/WebArtWork/vue-prime",
+
     "license": "MIT",
+
     "repository": {
-        "type": "git",
-        "url": "https://github.com/WebArtWork/vue-prime.git",
-        "directory": "apps/volt"
+
+    
+    "type": "git",
+
+    
+    "url": "https://github.com/WebArtWork/vue-prime.git",
+
+    
+    "directory": "apps/volt"
+
     },
+
     "bugs": {
-        "url": "https://github.com/WebArtWork/vue-prime/issues"
+
+    
+    "url": "https://github.com/WebArtWork/vue-prime/issues"
+
     },
+
     "keywords": [
-        "@wawjs/vue-prime",
-        "vue",
-        "vue.js",
-        "vue3",
-        "ui library",
-        "component library",
-        "tailwind",
-        "unstyled",
-        "passthrough"
+
+    
+    "@wawjs/vue-prime",
+
+    
+    "vue",
+
+    
+    "vue.js",
+
+    
+    "vue3",
+
+    
+    "ui library",
+
+    
+    "component library",
+
+    
+    "tailwind",
+
+    
+    "unstyled",
+
+    
+    "passthrough"
+
     ],
+
     "type": "module",
+
     "scripts": {
-        "build": "npm run build:prebuild && nuxt build",
-        "dev": "nuxt dev",
-        "generate": "nuxt generate",
-        "preview": "nuxt preview",
-        "postinstall": "nuxt prepare",
-        "build:prebuild": "node ./scripts/prebuild.mjs",
-        "typecheck": "vue-tsc --noEmit"
+
+    
+    "build": "npm run build:prebuild && nuxt build",
+
+    
+    "dev": "nuxt dev",
+
+    
+    "generate": "nuxt generate",
+
+    
+    "preview": "nuxt preview",
+
+    
+    "postinstall": "nuxt prepare",
+
+    
+    "build:prebuild": "node ./scripts/prebuild.mjs",
+
+    
+    "typecheck": "vue-tsc --noEmit"
+
     },
+
     "dependencies": {
-        "@docsearch/js": "^5.0.4",
-        "primeicons": "^8.0.0",
-        "@wawjs/vue-prime": "^4.5.5",
-        "chart.js": "^4.5.1",
-        "quill": "^2.0.3"
+
+    
+    "@docsearch/js": "^5.0.4",
+
+    
+    "primeicons": "^8.0.0",
+
+    
+    "@wawjs/vue-prime": "^3.0.0",
+
+    
+    "chart.js": "^4.5.1",
+
+    
+    "quill": "^2.0.3"
+
     },
+
     "devDependencies": {
-        "@stackblitz/sdk": "^1.11.1",
-        "autoprefixer": "^10.5.4",
-        "nuxt": "^4.5.2",
-        "postcss": "^8.5.26",
-        "sass": "^1.103.1",
-        "sass-loader": "^17.0.0",
-        "tailwind-merge": "^3.4.0",
-        "tailwindcss": "^4",
-        "tailwindcss-primeui": "^0.6.1",
-        "@tailwindcss/vite": "^4",
-        "typedoc": "^0.28.20",
-        "vite": "^7.3.1",
-        "vue-tsc": "^3.3.11"
+
+    
+    "@stackblitz/sdk": "^1.11.1",
+
+    
+    "autoprefixer": "^10.5.4",
+
+    
+    "nuxt": "^4.5.2",
+
+    
+    "postcss": "^8.5.26",
+
+    
+    "sass": "^1.103.1",
+
+    
+    "sass-loader": "^17.0.0",
+
+    
+    "tailwind-merge": "^3.4.0",
+
+    
+    "tailwindcss": "^4",
+
+    
+    "tailwindcss-primeui": "^0.6.1",
+
+    
+    "@tailwindcss/vite": "^4",
+
+    
+    "typedoc": "^0.28.20",
+
+    
+    "vite": "^7.3.1",
+
+    
+    "vue-tsc": "^3.3.11"
+
     },
+
     "engines": {
-        "node": ">=20"
+
+    
+    "node": ">=20"
+
     }
 }

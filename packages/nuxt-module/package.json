@@ -1,6 +1,6 @@
 {
     "name": "@wawjs/vue-prime-nuxt-module",
-    "version": "4.5.5",
+    "version": "3.0.0",
     "author": "Web Art Work",
     "description": "Nuxt module for vue-prime",
     "homepage": "https://github.com/WebArtWork/vue-prime",
@@ -59,10 +59,10 @@
         "@nuxt/kit": "^4.5.2",
         "@wawjs/css-prime-styled": "^1.1.0",
         "@wawjs/css-prime-utils": "^1.1.0",
-        "@wawjs/vue-prime": "^4.5.5",
-        "@wawjs/vue-prime-auto-import-resolver": "^4.5.5",
-        "@wawjs/vue-prime-metadata": "^4.5.5",
-        "@wawjs/vue-prime-forms": "^4.5.5",
+        "@wawjs/vue-prime": "^3.0.0",
+        "@wawjs/vue-prime-auto-import-resolver": "^3.0.0",
+        "@wawjs/vue-prime-metadata": "^3.0.0",
+        "@wawjs/vue-prime-forms": "^3.0.0",
         "unplugin-vue-components": "^32.1.0",
         "pathe": "^2.0.3"
     },
