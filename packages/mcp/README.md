@@ -216,17 +216,17 @@ After adding, restart Zed. Check the Agent Panel's settings view - a green indic
 
 ### Component Information
 
-| Tool                    | Description                                  |
-| ----------------------- | -------------------------------------------- |
+| Tool                    | Description                                   |
+| ----------------------- | --------------------------------------------- |
 | `list_components`       | List all vue-prime components with categories |
-| `get_component`         | Get detailed info about a specific component |
-| `search_components`     | Search components by name or description     |
-| `get_component_props`   | Get all props for a component                |
-| `get_component_events`  | Get all events for a component               |
-| `get_component_methods` | Get all methods for a component              |
-| `get_component_slots`   | Get all slots for a component                |
-| `compare_components`    | Compare two components side by side          |
-| `get_categories`        | Get all component categories                 |
+| `get_component`         | Get detailed info about a specific component  |
+| `search_components`     | Search components by name or description      |
+| `get_component_props`   | Get all props for a component                 |
+| `get_component_events`  | Get all events for a component                |
+| `get_component_methods` | Get all methods for a component               |
+| `get_component_slots`   | Get all slots for a component                 |
+| `compare_components`    | Compare two components side by side           |
+| `get_categories`        | Get all component categories                  |
 
 ### Code Examples
 

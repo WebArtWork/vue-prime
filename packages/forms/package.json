@@ -1,6 +1,6 @@
 {
     "name": "@wawjs/vue-prime-forms",
-    "version": "4.5.5",
+    "version": "3.0.0",
     "author": "Web Art Work",
     "description": "",
     "homepage": "https://github.com/WebArtWork/vue-prime",
@@ -54,7 +54,7 @@
     "dependencies": {
         "@wawjs/css-prime-utils": "^1.1.0",
         "@wawjs/css-prime-forms": "^1.1.0",
-        "@wawjs/vue-prime-core": "^4.5.5"
+        "@wawjs/vue-prime-core": "^3.0.0"
     },
     "engines": {
         "node": ">=20"

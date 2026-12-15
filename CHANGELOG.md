@@ -1,5 +1,16 @@
 # Changelog
 
+From 3.0.0 each package keeps its own `CHANGELOG.md` in `packages/<name>/`, written by Changesets. The entries
+below 3.0.0 are the history of the PrimeVue code vue-prime continues from.
+
+## 3.0.0 (2026-12-15)
+
+- Versions follow the Vue major: every `@wawjs/vue-prime*` package is `3.0.0` (it was `4.5.5`). The code is unchanged;
+  see the `BREAKING.md` of each package.
+- `vue` peer `^3.5.0`.
+- Releases from pull requests: Changesets, npm trusted publishing with provenance, pkg.pr.new previews.
+- Vitest specs for components, server rendering and versions.
+
 ## [4.5.5](https://github.com/primefaces/primevue/tree/4.5.5) (2026-04-08)
 
 [Full Changelog](https://github.com/primefaces/primevue/compare/4.5.4...4.5.5)

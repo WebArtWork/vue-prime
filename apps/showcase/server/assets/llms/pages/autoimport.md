@@ -11,8 +11,8 @@ A complete example using PrimeVue with auto imports is available at the playgrou
 PrimeVue components need to be imported and configured individually. In the next section, we'll cleanup the code using auto imports.
 
 ```vue
-import { createApp } from "vue"; import PrimeVue from "@wawjs/vue-prime/config"; import InputText from '@wawjs/vue-prime/inputtext'; import Button from '@wawjs/vue-prime/button'; import App from './App.vue' const app = createApp(App); app.use(PrimeVue);
-app.component('InputText', InputText); app.component('Button', Button);
+import { createApp } from "vue"; import PrimeVue from "@wawjs/vue-prime/config"; import InputText from '@wawjs/vue-prime/inputtext'; import Button from '@wawjs/vue-prime/button'; import App from './App.vue' const app = createApp(App);
+app.use(PrimeVue); app.component('InputText', InputText); app.component('Button', Button);
 ```
 
 ## Unplugin

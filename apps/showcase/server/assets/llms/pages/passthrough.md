@@ -87,8 +87,8 @@ The declarative syntax provides an alternative to the programmatic syntax. The a
 Defines the shared pass through properties per component type. For example, with the configuration below all panel headers have the bg-primary style class and all autocomplete components have a fixed width. These settings can be overridden by a particular component as components pt property has higher precedence over global pt .
 
 ```vue
-import { createApp } from "vue"; import PrimeVue from "@wawjs/vue-prime/config"; const app = createApp(App); app.use(PrimeVue, { pt: { panel: { header: { class: 'bg-primary text-primary-contrast' } }, autocomplete: { input: { root: 'w-64' // OR { class:
-'w-64' } } } } });
+import { createApp } from "vue"; import PrimeVue from "@wawjs/vue-prime/config"; const app = createApp(App); app.use(PrimeVue, { pt: { panel: { header: { class: 'bg-primary text-primary-contrast' } }, autocomplete: { input: { root: 'w-64' // OR {
+class: 'w-64' } } } } });
 ```
 
 ## Introduction

@@ -1,6 +1,6 @@
 {
     "name": "@wawjs/vue-prime",
-    "version": "4.5.5",
+    "version": "3.0.0",
     "author": "Web Art Work",
     "description": "vue-prime is an independent MIT-licensed Vue 3 UI component library with 80+ components, continuing from the PrimeVue v4.5.5 codebase.",
     "homepage": "https://github.com/WebArtWork/vue-prime",
@@ -348,8 +348,8 @@
         "@wawjs/css-prime-styled": "^1.1.0",
         "@wawjs/css-prime-utils": "^1.1.0",
         "@wawjs/css-prime-styles": "^1.1.0",
-        "@wawjs/vue-prime-core": "^4.5.5",
-        "@wawjs/vue-prime-icons": "^4.5.5"
+        "@wawjs/vue-prime-core": "^3.0.0",
+        "@wawjs/vue-prime-icons": "^3.0.0"
     },
     "engines": {
         "node": ">=20"

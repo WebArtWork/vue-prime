@@ -5,7 +5,5 @@
         "ignoreDeprecations": "6.0",
         "strict": false
     },
-    "exclude": [
-        "node_modules"
-    ]
+    "exclude": ["node_modules"]
 }

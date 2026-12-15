@@ -9,6 +9,9 @@ renameDTSFile(OUTPUT_DIR, 'index');
 
 fs.copySync(path.resolve(__dirname, '../package.json'), `${OUTPUT_DIR}/package.json`);
 fs.copySync(path.resolve(__dirname, '../README.md'), `${OUTPUT_DIR}/README.md`);
+fs.copySync(path.resolve(__dirname, '../AI.md'), `${OUTPUT_DIR}/AI.md`);
+fs.copySync(path.resolve(__dirname, '../CHANGELOG.md'), `${OUTPUT_DIR}/CHANGELOG.md`);
+fs.copySync(path.resolve(__dirname, '../BREAKING.md'), `${OUTPUT_DIR}/BREAKING.md`);
 fs.copySync(path.resolve(__workspace, './LICENSE.md'), `${OUTPUT_DIR}/LICENSE.md`);
 
 clearPackageJson(path.resolve(__dirname, `../${OUTPUT_DIR}/package.json`));

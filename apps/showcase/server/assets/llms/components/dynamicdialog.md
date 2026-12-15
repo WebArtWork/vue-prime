@@ -25,8 +25,8 @@ import { inject } from "vue"; const dialogRef = inject('dialogRef'); const close
 DynamicDialog uses the Dialog component internally, visit dialog for more information about the available props.
 
 ```vue
-import ProductListDemo from './ProductListDemo'; import { useDialog } from '@wawjs/vue-prime/usedialog'; const dialog = useDialog(); const showProducts = () => { dialog.open(ProductListDemo, { props: { header: 'Product List', style: { width: '50vw', },
-breakpoints:{ '960px': '75vw', '640px': '90vw' }, modal: true } }); }
+import ProductListDemo from './ProductListDemo'; import { useDialog } from '@wawjs/vue-prime/usedialog'; const dialog = useDialog(); const showProducts = () => { dialog.open(ProductListDemo, { props: { header: 'Product List', style: { width: '50vw',
+}, breakpoints:{ '960px': '75vw', '640px': '90vw' }, modal: true } }); }
 ```
 
 ## Dialog Service

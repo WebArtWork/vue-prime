@@ -47,8 +47,8 @@ The options property defines the how the CSS would be generated from the design 
 The theme property is used to customize the initial theme.
 
 ```vue
-import PrimeVue from '@wawjs/vue-prime/config'; import Aura from '@wawjs/css-prime-themes/aura'; const app = createApp(App); app.use(PrimeVue, { // Default theme configuration theme: { preset: Aura, options: { prefix: 'p', darkModeSelector: 'system', cssLayer:
-false } } });
+import PrimeVue from '@wawjs/vue-prime/config'; import Aura from '@wawjs/css-prime-themes/aura'; const app = createApp(App); app.use(PrimeVue, { // Default theme configuration theme: { preset: Aura, options: { prefix: 'p', darkModeSelector: 'system',
+cssLayer: false } } });
 ```
 
 ## Libraries
@@ -85,8 +85,8 @@ const MyPreset = definePreset(Aura, { components: { card: { colorScheme: { light
 The definePreset utility is used to customize an existing preset during the PrimeVue setup. The first parameter is the preset to customize and the second is the design tokens to override.
 
 ```vue
-import PrimeVue from '@wawjs/vue-prime/config'; import { definePreset } from '@wawjs/css-prime-themes'; import Aura from '@wawjs/css-prime-themes/aura'; const MyPreset = definePreset(Aura, { //Your customizations, see the following sections for examples });
-app.use(PrimeVue, { theme: { preset: MyPreset } });
+import PrimeVue from '@wawjs/vue-prime/config'; import { definePreset } from '@wawjs/css-prime-themes'; import Aura from '@wawjs/css-prime-themes/aura'; const MyPreset = definePreset(Aura, { //Your customizations, see the following sections for
+examples }); app.use(PrimeVue, { theme: { preset: MyPreset } });
 ```
 
 ## Extend
@@ -172,8 +172,8 @@ import { palette } from '@wawjs/css-prime-themes'; // custom color const values1
 Merges the provided tokens to the current preset, an example would be changing the primary color palette dynamically.
 
 ```vue
-import { updatePreset } from '@wawjs/css-prime-themes'; const changePrimaryColor() { updatePreset({ semantic: { primary: { 50: '{indigo.50}', 100: '{indigo.100}', 200: '{indigo.200}', 300: '{indigo.300}', 400: '{indigo.400}', 500: '{indigo.500}', 600:
-'{indigo.600}', 700: '{indigo.700}', 800: '{indigo.800}', 900: '{indigo.900}', 950: '{indigo.950}' } } }) }
+import { updatePreset } from '@wawjs/css-prime-themes'; const changePrimaryColor() { updatePreset({ semantic: { primary: { 50: '{indigo.50}', 100: '{indigo.100}', 200: '{indigo.200}', 300: '{indigo.300}', 400: '{indigo.400}', 500: '{indigo.500}',
+600: '{indigo.600}', 700: '{indigo.700}', 800: '{indigo.800}', 900: '{indigo.900}', 950: '{indigo.950}' } } }) }
 ```
 
 ## Update Primary Palette
@@ -190,8 +190,9 @@ import { updatePrimaryPalette } from '@wawjs/css-prime-themes'; const changePrim
 Updates the surface colors, this is a shorthand to do the same update using updatePreset .
 
 ```vue
-import { updateSurfacePalette } from '@wawjs/css-prime-themes'; const changeSurfaces() { //changes surfaces both in light and dark mode updateSurfacePalette({ 50: '{zinc.50}', // ... 950: '{zinc.950}' }); } const changeLightSurfaces() { //changes surfaces
-only in light updateSurfacePalette({ light: { 50: '{zinc.50}', // ... 950: '{zinc.950}' } }); } const changeDarkSurfaces() { //changes surfaces only in dark mode updateSurfacePalette({ dark: { 50: '{zinc.50}', // ... 950: '{zinc.950}' } }); }
+import { updateSurfacePalette } from '@wawjs/css-prime-themes'; const changeSurfaces() { //changes surfaces both in light and dark mode updateSurfacePalette({ 50: '{zinc.50}', // ... 950: '{zinc.950}' }); } const changeLightSurfaces() { //changes
+surfaces only in light updateSurfacePalette({ light: { 50: '{zinc.50}', // ... 950: '{zinc.950}' } }); } const changeDarkSurfaces() { //changes surfaces only in dark mode updateSurfacePalette({ dark: { 50: '{zinc.50}', // ... 950: '{zinc.950}' } });
+}
 ```
 
 ## Use Preset

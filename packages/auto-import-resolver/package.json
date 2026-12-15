@@ -1,6 +1,6 @@
 {
     "name": "@wawjs/vue-prime-auto-import-resolver",
-    "version": "4.5.5",
+    "version": "3.0.0",
     "author": "Web Art Work",
     "description": "",
     "homepage": "https://github.com/WebArtWork/vue-prime",
@@ -39,7 +39,7 @@
         "dev:link": "npm link"
     },
     "dependencies": {
-        "@wawjs/vue-prime-metadata": "^4.5.5"
+        "@wawjs/vue-prime-metadata": "^3.0.0"
     },
     "devDependencies": {
         "tsup": "^8.5.1",
